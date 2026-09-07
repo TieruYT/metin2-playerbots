@@ -244,7 +244,26 @@ quest web_admin begin
 								handled = true
 								local result = "done"
 
-								if cmd == "ITEM" then
+								if cmd == "RIDER_CHECK" then
+								    result = "done"
+								elseif cmd == "RIDER_ITEM" or cmd == "BULK_ITEM" or cmd == "BULK_MISSING" then
+								    local vnum = tonumber(arg1)
+								    local qty = tonumber(arg2)
+								    if vnum == nil or qty == nil or vnum < 1 or vnum > 2147483647 or qty < 1 or qty > 65535 or vnum ~= math.floor(vnum) or qty ~= math.floor(qty) then
+								        result = "bad_args"
+								    elseif cmd == "RIDER_ITEM" and pc.get_skill_level(130) < 1 then
+								        result = "no_skill"
+								    elseif cmd == "BULK_MISSING" and pc.count_item(vnum) > 0 then
+								        result = "has_item"
+								    elseif not pc.enough_inventory(vnum) then
+								        result = "full"
+								    else
+								        local item_id = pc.give_item2(vnum, qty)
+								        if item_id == nil or item_id == 0 then
+								            result = "failed"
+								        end
+								    end
+								elseif cmd == "ITEM" then
 									local vnum = tonumber(arg1)
 									local qty = tonumber(arg2) or 1
 									if vnum == nil then
@@ -337,10 +356,8 @@ quest web_admin begin
 								-- Only words from our own short list may
 								-- reach the database. Nothing a user typed
 								-- can get in here.
-								if result ~= "done" then
-									if result ~= "bad_args" then
-										result = "unknown_cmd"
-									end
+								if result ~= "done" and result ~= "bad_args" and result ~= "no_skill" and result ~= "has_item" and result ~= "full" and result ~= "failed" then
+									result = "unknown_cmd"
 								end
 
 								-- Release the row. "AND status=<our stamp>"
