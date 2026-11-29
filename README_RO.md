@@ -6,7 +6,8 @@
 [![Discord](https://img.shields.io/badge/Discord-Intră_în_comunitate-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/DyCxXdZtnV)
 [![BuyCoffee](https://img.shields.io/badge/BuyCoffee-Oferă_o_cafea-FF813F?style=for-the-badge&logo=coffeescript&logoColor=white)](https://buycoffee.to/metin2-playerbots)
 [![PayPal](https://img.shields.io/badge/PayPal-Doneaz%C4%83-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/tieruyt)
-[![Licență](https://img.shields.io/badge/Licență-CC_BY--NC--ND_4.0-EF9421?style=for-the-badge&logo=creativecommons&logoColor=white)](https://creativecommons.org/licenses/by-nc-nd/4.0/deed.ro)
+[![Patreon](https://img.shields.io/badge/Patreon-Devino_patron-FF424D?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/cw/metin2playerbots)
+[![Licență](https://img.shields.io/badge/Licen%C8%9B%C4%83-CC_BY--NC--ND_4.0-EF9421?style=for-the-badge&logo=creativecommons&logoColor=white)](https://creativecommons.org/licenses/by-nc-nd/4.0/deed.ro)
 
 > Acest fișier este o traducere a [README.md](README.md). Dacă între ele există diferențe, este valabilă versiunea poloneză.
 
@@ -38,10 +39,11 @@ Cerințele, instrucțiunile pas cu pas și răspunsurile la întrebările frecve
 
 ## 💬 Comunitatea și sprijinul pentru proiect
 
-- **[Site-ul proiectului — mt2sp.com](https://mt2sp.com)**: descrierea proiectului, instrucțiunile de instalare și FAQ, în poloneză, engleză, germană și turcă.
+- **[Site-ul proiectului — mt2sp.com](https://mt2sp.com)**: descrierea proiectului, instrucțiunile de instalare și FAQ, în treisprezece limbi.
 - **[Serverul de Discord](https://discord.gg/DyCxXdZtnV)**: pachetul complet de descărcat, ajutor, raportarea erorilor, idei și informații despre versiunile noi.
 - **[Sprijin pe buycoffee.to](https://buycoffee.to/metin2-playerbots)**: donațiile voluntare ajută la acoperirea costurilor uneltelor, ale serverului de test și ale modelelor AI folosite la dezvoltarea proiectului.
 - **[Sprijin prin PayPal](https://paypal.me/tieruyt)**: o a doua modalitate de a dona, care funcționează și din afara Poloniei.
+- **[Sprijin pe Patreon](https://www.patreon.com/cw/metin2playerbots)**: o a treia modalitate de a sprijini proiectul, inclusiv lunar.
 
 <a href="https://buycoffee.to/metin2-playerbots" target="_blank"><img src="https://buycoffee.to/btn/buycoffeeto-btn-primary.svg" style="height: 42px;" alt="Oferă o cafea pe buycoffee.to"></a>
 
@@ -56,23 +58,24 @@ Orice formă de sprijin ajută la crearea unei lumi Metin2 tot mai vii: teste, r
 - 🧠 **Personalități**: sistemul de personalități al lui Iwakura, cu stări de spirit. Boții sunt uneori Grinderi, Cuceritori, Jucători de noroc, Perfecționiști, Negustori, însoțitori, mercenari sau dropperi de pietre Metin, iar câteodată apare o personalitate rară.
 - 🛡️ **Bresle, războaie și raiduri**: boții întemeiază bresle după putere, poartă războaie de breaslă pe runde pe harta breslei (și cu breslele jucătorilor), pornesc cu toată breasla spre Turnul Demonilor, înving împreună boșii lumii și coboară în Catacomba Diavolului după Azrael.
 - 🎉 **Evenimente**: Piratul Tanaka, ploaia de Metine a lui Zuo, Cuferele Hexagonale din pietrele Metin și evenimentul de Halloween „Noaptea Lunii Palide”, toate pornite din panou. Boții pornesc singuri acolo la luptă.
-- 🏰 **Temnițe și suplimente**: Temnița Ciumei (nivelurile 45-120) și Forja Vânătorului cu arme pentru nivelul 50, ambele dezactivate implicit și pornite din panou, Beran-Setaou și beta Snakefield cu calul de asalt.
+- 🏰 **Temnițe și suplimente**: Temnița Ciumei (nivelurile 45-120) și Forja Vânătorului cu arme pentru nivelul 50, ambele dezactivate implicit și pornite din panou, Beran-Setaou și Câmpul Șerpilor (de la nivelul 50) cu povestea, misiunile zilnice și calul de asalt.
 - 🏪 **Piața boților**: magazine offline adevărate la tarabele din sate, prețuri din lista de prețuri a lui Iwakura, cu inflație, corectate după cerere, și boți care cumpără de la tarabele tuturor regatelor. **Dom Towarowy** (magazin universal, în clientul românesc „Talcioc”) arată într-o singură fereastră ofertele tuturor magazinelor, îți sugerează un preț când pui un obiect la vânzare („Auto cena” — preț automat) și are o listă de dorințe care te anunță când cineva pune la vânzare obiectul pe care îl cauți. **ItemShop**-ul, în care plătești cu Monede Dragon ce cad din pietrele Metin și din boși, are și Roata Norocului și licitații fulger.
 - 🔨 **Dezvoltarea personajului**: Fierarul cu „Îmbunătățește până la +N” și materiale luate din depozitul colecționarului, pergamentele, bonusuri, pietre spirituale, Alchimia Pietrelor Dragonului, cărți de abilitate, Combo până la 30 de puncte, Pietre de suflet, misiunile Biologului, questuri, calul până la calul de luptă, pescuitul, mineritul și culesul plantelor.
-- 💬 **Conversații**: boții răspund la șoapte, fac comerț prin chat („Kupię…” — cumpăr, „Sprzedam…” — vând), Șamanul îți spune ce dau buffurile lui, iar un bot chemat vine la tine. Boții scriu în limba cititorului: poloneză, engleză, germană, franceză, portugheză, română sau turcă (engleză pentru orice alt client).
+- 💬 **Conversații**: boții răspund la șoapte, fac comerț prin chat („Kupię…” — cumpăr, „Sprzedam…” — vând), Șamanul îți spune ce dau buffurile lui, iar un bot chemat vine la tine. Boții scriu în limba cititorului, în fiecare dintre cele treisprezece limbi ale jocului, iar acolo unde încă lipsește o traducere, în engleză.
 - 🤝 **Towarzysz (Tovarăș)**: partenerul tău permanent din grup. Luptă lângă tine, îți dă buffuri, face comerț cu tine, iar echipamentul și abilitățile lui le setezi singur. Are propriul depozit și propria Alchimie, pescuiește, se alătură unui grup condus de un prieten („Grupa” — Grup) și poate conduce el însuși un grup. Când nu ești acolo, joacă singur („Gra beze mnie” — Joacă fără mine): citește cărți, cumpără din piață, îmbunătățește la Fierar, face misiunile Biologului și questuri, iar când te întorci îți povestește ce a făcut. Îl poți juca și ca pe un personaj obișnuit.
 - 🎯 **Auto Łowy (Vânătoare automată)**: vânătoare automată pentru jucător, cu filtru de ridicare a obiectelor și mod de pescuit. În setările lumii alegi dacă este pentru oricine sau după cumpărare în ItemShop.
-- 🖥️ **Clientul jocului**: nouă limbi (poloneză, engleză, germană, franceză, spaniolă, italiană, portugheză, română și turcă), un Wiki în joc cu drop-uri, cufere și ghiduri, fereastra Comunitate, o fereastră de questuri în stil GF și marcaje [AUTO]/[AFK] deasupra jucătorilor.
+- 🖥️ **Clientul jocului**: treisprezece limbi (poloneză, engleză, germană, franceză, spaniolă, italiană, portugheză, română, turcă, cehă, maghiară, neerlandeză și daneză), un Wiki în joc cu drop-uri, cufere și ghiduri, fereastra Comunitate, o fereastră de questuri în stil GF și marcaje [AUTO]/[AFK] deasupra jucătorilor.
 - 🎛️ **Panouri și launcher**: două panouri web cu harta lumii în timp real, clasamente, echipamentul boților, glisoare pentru comportamentul AI, evenimente programate, timpii de respawn ai boșilor și un editor al bazei de date; launcher cu actualizări, copie de siguranță a lumii, nivel de dificultate, canale suplimentare, COOP (joc cu prietenii în lumea ta, gratuit) și server pe VPS.
 - 💾 **Lume persistentă**: fiecare bot are propriul cont și propriul personaj în baza de date MariaDB, așa că nivelul, obiectele și yang-ul rămân după o repornire.
 
-## 🆕 Adăugate recent (versiunile 2.2.140–2.2.146)
+## 🆕 Adăugate recent (versiunile 2.2.147–2.2.164)
 
-- **Towarzysz** se dezvoltă singur cât timp ești plecat, poate conduce un grup și pescuiește într-un mod cu totul nou, cu momeli și un rezumat al capturii.
-- **Combo** are 30 de puncte, iar cele trei cărți ale lui cad din monștri.
-- **Dom Towarowy** are o listă de dorințe, iar pergamentele, materialele de îmbunătățire și cărțile noi de pe tarabele boților așteaptă mai întâi jucătorii.
-- **Fierarul** îmbunătățește automat până la plusul ales de tine; noi sunt și fereastra Comunitate, fereastra de questuri și ghidurile de cules plante din Wiki.
-- **Boții** se antrenează în dueluri în sate, sparg pietre Metin ca dropperi, aleg mai cu cap unde să lupte și se poartă mai corect lângă jucători.
+- **Câmpul Șerpilor** a fost reconstruit: o hartă cu ziduri și porți, povestea, rangurile și misiunile zilnice ale Colților Verzi, monștri noi în deșert și boși noi, iar boții joacă acolo alături de jucători.
+- **Arcașul călare** trage din mers, lovește mai mulți monștri deodată și îi împinge înapoi.
+- **Boții** termină questurile, vânează în grup, merg împreună în Temnițele Maimuțelor mai grele și ajung la boși pe jos, ca un jucător, iar un server cu mulți boți consumă mai puțin procesor.
+- **Piața boților** scoate la vânzare cam cât se vinde cu adevărat, iar **Towarzysz** vinde obiectele pe care i le marchezi și îmbunătățește la Fierarul din Turnul Demonilor.
+- În **panou** poți crea boți proprii, reseta boții fără să-ți pierzi personajele, schimba drop-urile și pescuitul și stabili nivelul necesar pentru intrarea pe fiecare hartă.
+- **Limbi noi ale jocului**: cehă, maghiară, neerlandeză și daneză.
 - Lista completă a modificărilor se află în [CHANGELOG.md](CHANGELOG.md).
 
 ## ⌨️ Scurtături în joc
@@ -146,7 +149,7 @@ Dacă ești deținătorul unor drepturi (Ymir Interactive, Webzen, Gameforge, au
 - **Tyrion**: căutarea unui anumit obiect în magazinele offline, evenimentul de Halloween și traducerile în germană, franceză, portugheză și română.
 - **Uxìĕ [DSO]**: Dom Towarowy, Mantia Curajului, care atrage monștrii de pe tot ecranul, și panoul lateral al inventarului.
 - **Gibon**: previzualizarea conținutului cuferelor și a drop-ului monștrilor.
-- **Kiciamol**: viața țintei pe bară (inclusiv a unui jucător în luptă), panoul GM de sub F9, Wiki-ul din joc cu ghiduri, Roata Norocului, Cuferele Hexagonale, Combo până la 30 de puncte și beta Snakefield.
+- **Kiciamol**: viața țintei pe bară (inclusiv a unui jucător în luptă), panoul GM de sub F9, Wiki-ul din joc cu ghiduri, Roata Norocului, Cuferele Hexagonale, Combo până la 30 de puncte și Câmpul Șerpilor.
 - **NerrVoVy**: Temnița Ciumei, Forja Vânătorului, fereastra de questuri în stil GF, licitațiile fulger din ItemShop, previzualizarea bonusurilor țintei și steagurile regatelor în chat.
 - **Said (saido_0)**: traducerea în turcă și Calea Herboristului.
 - **blasty**: comutatorul de bonusuri.

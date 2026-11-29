@@ -6,13 +6,14 @@
 [![Discord](https://img.shields.io/badge/Discord-P%C5%99ipoj_se_ke_komunit%C4%9B-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/DyCxXdZtnV)
 [![BuyCoffee](https://img.shields.io/badge/BuyCoffee-Podpo%C5%99_projekt-FF813F?style=for-the-badge&logo=coffeescript&logoColor=white)](https://buycoffee.to/metin2-playerbots)
 [![PayPal](https://img.shields.io/badge/PayPal-P%C5%99isp%C4%9Bj-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/tieruyt)
+[![Patreon](https://img.shields.io/badge/Patreon-Sta%C5%88_se_patronem-FF424D?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/cw/metin2playerbots)
 [![Licence](https://img.shields.io/badge/Licence-CC_BY--NC--ND_4.0-EF9421?style=for-the-badge&logo=creativecommons&logoColor=white)](https://creativecommons.org/licenses/by-nc-nd/4.0/deed.cs)
 
 Lokální singleplayerový svět Metin2, ve kterém po mapách běhají samostatné postavy (Playerboti) a opravdu hrají: získávají úrovně, bojují samy i ve skupinách, obchodují mezi sebou, vylepšují si vybavení, loví kameny Metin a bossy, zakládají cechy a svůj postup ukládají do databáze serveru.
 
 Boti nejsou externí programy. Jsou to plnohodnotné postavy řízené umělou inteligencí přímo uvnitř serverového enginu, takže hráč vidí jejich pohyb, boj, dovednosti a vybavení přesně tak, jako vidí postavy ostatních hráčů.
 
-Herní klient je dostupný v polštině, angličtině, němčině, francouzštině, španělštině, italštině, portugalštině, rumunštině a turečtině. Česká verze herního rozhraní se připravuje jako komunitní překlad ([metin2-singleplayer-translations](https://github.com/TieruYT/metin2-singleplayer-translations)); do té doby můžeš hrát v angličtině.
+Herní klient je dostupný ve třinácti jazycích, včetně češtiny: česká verze herního rozhraní je komunitní překlad ([metin2-singleplayer-translations](https://github.com/TieruYT/metin2-singleplayer-translations)).
 
 > [!IMPORTANT]
 > **Od verze 2.2.17 se zdrojový kód projektu v tomto repozitáři nezveřejňuje.** Najdeš tu vydání s jejich aktualizačními balíčky, seznam změn ([CHANGELOG.md](CHANGELOG.md)) a soubory, které čte launcher a panely. Verze až do 2.2.16 včetně vyšly pod licencí MIT a jejich historie v repozitáři zůstává. Novější verze jsou sdíleny pod licencí [CC BY-NC-ND 4.0](LICENSE).
@@ -36,10 +37,11 @@ Požadavky, návod krok za krokem a odpovědi na časté otázky najdeš na [mt2
 
 ## 💬 Komunita a podpora projektu
 
-- **[Web projektu — mt2sp.com](https://mt2sp.com)**: co je to za projekt, instalační návod a FAQ, v polštině, angličtině, němčině a turečtině.
+- **[Web projektu — mt2sp.com](https://mt2sp.com)**: co je to za projekt, instalační návod a FAQ, ve třinácti jazycích.
 - **[Discord server](https://discord.gg/DyCxXdZtnV)**: plný balíček, pomoc, hlášení chyb, nápady a novinky o nových verzích.
 - **[Podpora na buycoffee.to](https://buycoffee.to/metin2-playerbots)**: dobrovolné dary pomáhají pokrýt nástroje, testovací server a AI modely, které se používají při vývoji projektu.
 - **[Podpora přes PayPal](https://paypal.me/tieruyt)**: druhá možnost, jak přispět, která funguje i mimo Polsko.
+- **[Podpora na Patreonu](https://www.patreon.com/cw/metin2playerbots)**: třetí možnost, jak projekt podpořit, i jako pravidelná měsíční podpora.
 
 <a href="https://buycoffee.to/metin2-playerbots" target="_blank"><img src="https://buycoffee.to/btn/buycoffeeto-btn-primary.svg" style="height: 42px;" alt="Podpora na buycoffee.to"></a>
 
@@ -54,23 +56,24 @@ Každá forma podpory pomáhá budovat živější svět Metin2: testování, hl
 - 🧠 **Osobnosti**: Iwakurův systém osobností s náladami. Bot může být Grinder, Dobyvatel, Hazardér, Perfekcionista, Obchodník, společník, žoldák nebo dropper kamenů Metin a tu a tam se objeví i vzácná osobnost.
 - 🛡️ **Cechy, války a raidy**: boti zakládají cechy podle síly, vedou cechovní války na kola na cechovní mapě (i proti cechům hráčů), chodí jako cech do Démonské věže, společně porážejí bossy světa a sestupují do Katakomb za Azraelem.
 - 🎉 **Eventy**: Pirát Tanaka, Zuův déšť Metinů, Šestiúhelníkové truhly z kamenů Metin a halloweenský event "Night of the Pale Moon" (Noc bledého měsíce), vše spouštěné z panelu. Boti tam sami vyrážejí bojovat.
-- 🏰 **Dungeony a doplňky**: Morový dungeon (úrovně 45-120) a Lovcova kovárna se zbraněmi pro úroveň 50, obojí ve výchozím stavu vypnuté a zapínané v panelu, Beran-Setaou a beta Snakefield s útočným koněm.
+- 🏰 **Dungeony a doplňky**: Morový dungeon (úrovně 45-120) a Lovcova kovárna se zbraněmi pro úroveň 50, obojí ve výchozím stavu vypnuté a zapínané v panelu, Beran-Setaou a Hadí pole (od úrovně 50) s příběhem, denními misemi a útočným koněm.
 - 🏪 **Trh botů**: skutečné offline obchody na stáncích ve vesnicích, ceny z Iwakurova ceníku s inflací, upravované podle poptávky, a boti nakupující z pultů všech království. **Dom Towarowy** (obchodní dům) ukazuje nabídky všech obchodů v jednom okně, při vystavení předmětu navrhne cenu ("Auto cena" — automatická cena) a má seznam přání, který ti dá vědět, když někdo vystaví předmět, který hledáš. **ItemShop**, kde se platí Dračími mincemi padajícími z kamenů Metin a bossů, má také Kolo štěstí a bleskové aukce.
 - 🔨 **Rozvoj postavy**: Kovář s funkcí "Refine up to +N" (Vylepšit až na +N) a materiály branými ze sběratelského skladu, svitky vylepšení, bonusy, kameny duše, Alchymie dračích kamenů, knihy dovedností, Combo až do 30 bodů, Duchovní kameny, mise Biologa, questy, kůň až po bojového koně, rybaření, těžba a bylinkářství.
-- 💬 **Konverzace**: boti odpovídají na šeptání a obchodují přes chat ("Kupię…" — koupím, "Sprzedam…" — prodám), Šaman ti řekne, co dávají jeho buffy, a bot, kterého zavoláš, přijde. Boti píšou v jazyce čtenáře: polsky, anglicky, německy, francouzsky, portugalsky, rumunsky nebo turecky (každému jinému klientovi anglicky).
+- 💬 **Konverzace**: boti odpovídají na šeptání a obchodují přes chat ("Kupię…" — koupím, "Sprzedam…" — prodám), Šaman ti řekne, co dávají jeho buffy, a bot, kterého zavoláš, přijde. Boti píšou v jazyce čtenáře, v každém ze třinácti jazyků hry, a tam, kde překlad ještě chybí, anglicky.
 - 🤝 **Towarzysz, tvůj společník**: stálý parťák ve tvé skupině. Bojuje po tvém boku, buffuje tě a obchoduje s tebou, a jeho vybavení i dovednosti si nastavuješ sám. Má vlastní sklad a Alchymii, rybaří, přidá se do skupiny, kterou vede kamarád ("Grupa" — skupina), a sám může skupinu vést. Když jsi pryč, hraje sám ("Gra beze mnie" — hra beze mě): čte knihy, nakupuje na trhu, vylepšuje u Kováře, plní Biologa a questy a po tvém návratu ti podá hlášení. Můžeš ho hrát i jako běžnou postavu.
 - 🎯 **Auto Hunt**: automatický lov pro hráče s filtrem sbírání a rybářským režimem. Nastavení světa rozhoduje, zda je pro všechny, nebo se kupuje v ItemShopu.
-- 🖥️ **Herní klient**: devět jazyků (polština, angličtina, němčina, francouzština, španělština, italština, portugalština, rumunština a turečtina), herní Wiki s dropy, truhlami a návody, okno Komunity, okno questů ve stylu GF a značky [AUTO]/[AFK] nad hráči.
+- 🖥️ **Herní klient**: třináct jazyků (polština, angličtina, němčina, francouzština, španělština, italština, portugalština, rumunština, turečtina, čeština, maďarština, nizozemština a dánština), herní Wiki s dropy, truhlami a návody, okno Komunity, okno questů ve stylu GF a značky [AUTO]/[AFK] nad hráči.
 - 🎛️ **Panely a launcher**: dva webové panely s živou mapou světa, žebříčky, vybavením botů, posuvníky chování AI, časovanými eventy, časy respawnu bossů a editorem databáze; launcher s aktualizacemi, zálohami světa, nastavením obtížnosti, extra kanály, COOP (přátelé hrající ve tvém světě, zdarma) a serverem na VPS.
 - 💾 **Trvalý svět**: každý bot má vlastní účet a postavu v MariaDB, takže úrovně, předměty i yang přežijí restart.
 
-## 🆕 Nedávno přidáno (verze 2.2.140–2.2.146)
+## 🆕 Nedávno přidáno (verze 2.2.147–2.2.164)
 
-- **Towarzysz** se sám rozvíjí, když jsi pryč, umí vést skupinu a rybaří úplně novým způsobem, s návnadami a souhrnem úlovku.
-- **Combo** má 30 bodů a jeho tři knihy padají z monster.
-- **Dom Towarowy** má seznam přání a nové svitky, materiály na vylepšení a knihy na pultech botů čekají nejdřív na hráče.
-- **Kovář** vylepšuje automaticky až do zvoleného plusu; nové jsou také okno Komunity, okno questů a bylinkářské návody ve Wiki.
-- **Boti** svádějí cvičné souboje ve vesnicích, rozbíjejí kameny Metin jako droppeři, rozumněji si vybírají, kde bojovat, a vedle hráčů se chovají férověji.
+- **Hadí pole** je přestavěné: mapa se zdmi a branami, příběh, hodnosti a denní mise Zelených tesáků, nová monstra pouště a noví bossové, a boti tam hrají spolu s hráči.
+- **Lukostřelec na koni** střílí za jízdy, zasáhne několik monster najednou a odhodí je.
+- **Boti** dokončují questy, loví ve skupinách, chodí společně do těžších Opičích dungeonů a k bossům dojdou pěšky jako hráč, a server s mnoha boty spotřebuje méně procesoru.
+- **Trh botů** nabízí zhruba tolik, kolik se opravdu prodá, a **Towarzysz** prodává předměty, které mu označíš, a vylepšuje u Kováře v Démonské věži.
+- V **panelu** vytvoříš vlastní boty, resetuješ boty, aniž přijdeš o své postavy, změníš drop a rybaření a nastavíš úroveň potřebnou pro vstup na každou mapu.
+- **Nové jazyky hry**: čeština, maďarština, nizozemština a dánština.
 - Úplný seznam změn je v [CHANGELOG.md](CHANGELOG.md).
 
 ## ⌨️ Klávesy ve hře
@@ -145,7 +148,7 @@ Pokud jsi držitelem práv (Ymir Interactive, Webzen, Gameforge, autor balíčku
 - **Tyrion**: vyhledávání jednoho konkrétního předmětu v offline obchodech, halloweenský event a překlady do němčiny, francouzštiny, portugalštiny a rumunštiny.
 - **Uxìĕ [DSO]**: Dom Towarowy, Plášť odvahy přitahující monstra z celé obrazovky a boční panel inventáře.
 - **Gibon**: náhledy toho, co obsahuje truhla a co padá z monstra.
-- **Kiciamol**: zdraví cíle na jeho liště (v boji i hráčovo), GM panel F9, herní Wiki s návody, Kolo štěstí, Šestiúhelníkové truhly, Combo až do 30 bodů a beta Snakefield.
+- **Kiciamol**: zdraví cíle na jeho liště (v boji i hráčovo), GM panel F9, herní Wiki s návody, Kolo štěstí, Šestiúhelníkové truhly, Combo až do 30 bodů a Hadí pole.
 - **NerrVoVy**: Morový dungeon, Lovcova kovárna, okno questů ve stylu GF, bleskové aukce ItemShopu, náhled bonusů cíle a vlajky království v chatu.
 - **Said (saido_0)**: turecký překlad a Cesta bylinkáře.
 - **blasty**: přepínač bonusů.

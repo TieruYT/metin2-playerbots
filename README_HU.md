@@ -6,13 +6,14 @@
 [![Discord](https://img.shields.io/badge/Discord-Csatlakozz_a_k%C3%B6z%C3%B6ss%C3%A9ghez-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/DyCxXdZtnV)
 [![BuyCoffee](https://img.shields.io/badge/BuyCoffee-T%C3%A1mogasd_a_projektet-FF813F?style=for-the-badge&logo=coffeescript&logoColor=white)](https://buycoffee.to/metin2-playerbots)
 [![PayPal](https://img.shields.io/badge/PayPal-Adom%C3%A1nyozz-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/tieruyt)
+[![Patreon](https://img.shields.io/badge/Patreon-L%C3%A9gy_t%C3%A1mogat%C3%B3-FF424D?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/cw/metin2playerbots)
 [![Licence](https://img.shields.io/badge/Licenc-CC_BY--NC--ND_4.0-EF9421?style=for-the-badge&logo=creativecommons&logoColor=white)](https://creativecommons.org/licenses/by-nc-nd/4.0/deed.hu)
 
 Egy helyi, egyjátékos Metin2-világ, amelyben önálló karakterek (Playerbotok) járják a térképeket, és tényleg játszanak: szintet lépnek, egyedül és csapatban harcolnak, kereskednek egymással, fejlesztik a felszerelésüket, Metin-köveket és bossokat vadásznak, céheket alapítanak, és az előrehaladásukat a szerver adatbázisában őrzik.
 
 A botok nem külső programok. Teljes értékű karakterek, amelyeket a szervermotoron belül egy MI irányít, így a játékos pontosan úgy látja a mozgásukat, a harcukat, a képességeiket és a felszerelésüket, mint más játékosok karaktereit.
 
-A játékkliens lengyel, angol, német, francia, spanyol, olasz, portugál, román és török nyelven érhető el. A játék felületének magyar változata közösségi fordításként készül ([metin2-singleplayer-translations](https://github.com/TieruYT/metin2-singleplayer-translations)); addig angolul játszhatsz.
+A játékkliens tizenhárom nyelven érhető el, köztük magyarul is: a játék felületének magyar változata közösségi fordítás ([metin2-singleplayer-translations](https://github.com/TieruYT/metin2-singleplayer-translations)).
 
 > [!IMPORTANT]
 > **A 2.2.17-es verziótól a projekt forráskódja nem jelenik meg ebben a tárolóban.** Itt találod a kiadásokat a frissítőcsomagjaikkal, a változásnaplót ([CHANGELOG.md](CHANGELOG.md)), valamint azokat a fájlokat, amelyeket a launcher és a panelek olvasnak. A 2.2.16-os verzióig (azt is beleértve) a kiadások MIT-licenc alatt jelentek meg, és ezek előzményei a tárolóban maradnak. Az újabb verziók a [CC BY-NC-ND 4.0](LICENSE) licenc alatt érhetők el.
@@ -36,10 +37,11 @@ A követelményeket, egy lépésről lépésre haladó útmutatót és a gyakori
 
 ## 💬 Közösség és a projekt támogatása
 
-- **[A projekt weboldala — mt2sp.com](https://mt2sp.com)**: mi ez a projekt, telepítési útmutató és GYIK, lengyel, angol, német és török nyelven.
+- **[A projekt weboldala — mt2sp.com](https://mt2sp.com)**: mi ez a projekt, telepítési útmutató és GYIK, tizenhárom nyelven.
 - **[Discord-szerver](https://discord.gg/DyCxXdZtnV)**: a teljes csomag, segítség, hibajelentések, ötletek és hírek az új verziókról.
 - **[Támogatás a buycoffee.to oldalon](https://buycoffee.to/metin2-playerbots)**: az önkéntes adományok segítenek fedezni az eszközöket, a tesztszervert és a projekt fejlesztéséhez használt MI-modelleket.
 - **[Támogatás PayPalon keresztül](https://paypal.me/tieruyt)**: egy második adományozási lehetőség, amely Lengyelországon kívülről is működik.
+- **[Támogatás a Patreonon](https://www.patreon.com/cw/metin2playerbots)**: egy harmadik támogatási lehetőség, havi rendszerességgel is.
 
 <a href="https://buycoffee.to/metin2-playerbots" target="_blank"><img src="https://buycoffee.to/btn/buycoffeeto-btn-primary.svg" style="height: 42px;" alt="Támogatás a buycoffee.to oldalon"></a>
 
@@ -54,23 +56,24 @@ Minden támogatás segít egy élőbb Metin2-világot építeni: a tesztelés, a
 - 🧠 **Személyiségek**: Iwakura személyiségrendszere hangulatokkal. Egy bot lehet Grinder, Hódító, Szerencsejátékos, Perfekcionista, Kereskedő, társ, zsoldos vagy Metin-kő-dropper, és időnként felbukkan egy ritka személyiség is.
 - 🛡️ **Céhek, háborúk és raidek**: a botok erő szerint alapítanak céheket, körökre osztott céhháborúkat vívnak a céhtérképen (a játékosok céheivel is), céhként mennek a Démontoronyba, közösen döntik le a világ bossait, és leszállnak a Katakombákba Azrael után.
 - 🎉 **Események**: Tanaka kalóz, Zuo Metin-esője, Hatszögletű ládák a Metin-kövekből és a "Night of the Pale Moon" (A Sápadt Hold éjszakája) Halloween-esemény, mind a panelből indítva. A botok maguktól odamennek harcolni.
-- 🏰 **Dungeonok és kiegészítők**: a Pestis-dungeon (45-120. szint) és a Vadász Kovácsműhelye 50-es szintű fegyverekkel, mindkettő alapból ki van kapcsolva, és a panelben kapcsolható be, Beran-Setaou, valamint a Snakefield béta a rohamlóval.
+- 🏰 **Dungeonok és kiegészítők**: a Pestis-dungeon (45-120. szint) és a Vadász Kovácsműhelye 50-es szintű fegyverekkel, mindkettő alapból ki van kapcsolva, és a panelben kapcsolható be, Beran-Setaou, valamint a Kígyómező (50. szinttől) a történetével, a napi küldetéseivel és a rohamlóval.
 - 🏪 **Botpiac**: valódi offline boltok a falusi standokon, Iwakura árlistájából származó árak inflációval, a kereslethez igazítva, és a botok minden birodalom pultjairól vásárolnak. A **Dom Towarowy** (áruház) egy ablakban mutatja az összes bolt ajánlatát, árat javasol, amikor kiteszel egy tárgyat ("Auto cena" — automatikus ár), és van kívánságlistája, amely szól, ha valaki kiteszi a tárgyat, amit keresel. A Metin-kövekből és bossokból eső Sárkányérmékkel fizetett **ItemShopban** a Szerencsekerék és villámaukciók is vannak.
 - 🔨 **Karakterfejlődés**: a Kovács a "Refine up to +N" (Fejlesztés +N-ig) funkcióval és a gyűjtői raktárból vett alapanyagokkal, fejlesztőtekercsek, bónuszok, lélekkövek, Sárkánykő-alkímia, képességkönyvek, Kombó 30 pontig, Szellemkövek, a Biológus küldetései, küldetések, a ló egészen a harci lóig, horgászat, bányászat és gyógynövénygyűjtés.
-- 💬 **Beszélgetések**: a botok válaszolnak a suttogásokra, és a chaten kereskednek ("Kupię…" — veszek, "Sprzedam…" — eladok), egy Sámán elmondja, mit adnak a buffjai, és a hívott bot odajön hozzád. A botok az olvasó nyelvén írnak: lengyelül, angolul, németül, franciául, portugálul, románul vagy törökül (minden más kliensnek angolul).
+- 💬 **Beszélgetések**: a botok válaszolnak a suttogásokra, és a chaten kereskednek ("Kupię…" — veszek, "Sprzedam…" — eladok), egy Sámán elmondja, mit adnak a buffjai, és a hívott bot odajön hozzád. A botok az olvasó nyelvén írnak, a játék tizenhárom nyelvének mindegyikén, és angolul ott, ahol még hiányzik a fordítás.
 - 🤝 **Towarzysz, a társad**: állandó partner a csapatodban. Melletted harcol, buffol és kereskedik veled, a felszerelését és a képességeit pedig te magad állítod be. Saját raktára és alkímiája van, horgászik, csatlakozik egy barátod által vezetett csapathoz ("Grupa" — csapat), és maga is vezethet csapatot. Amíg távol vagy, egyedül játszik ("Gra beze mnie" — játék nélkülem): könyveket olvas, vásárol a piacon, fejleszt a Kovácsnál, intézi a Biológust és a küldetéseket, és beszámol, amikor visszatérsz. Úgy is játszhatsz vele, mint egy közönséges karakterrel.
 - 🎯 **Auto Hunt**: automatikus vadászat a játékosnak, felvételi szűrővel és horgász móddal. A világ beállításai döntik el, hogy mindenki használhatja-e, vagy az ItemShopban kell megvenni.
-- 🖥️ **A játékkliens**: kilenc nyelv (lengyel, angol, német, francia, spanyol, olasz, portugál, román és török), játékon belüli Wiki dropokkal, ládákkal és útmutatókkal, a Közösség ablak, GF-stílusú küldetésablak és [AUTO]/[AFK] jelölők a játékosok fölött.
+- 🖥️ **A játékkliens**: tizenhárom nyelv (lengyel, angol, német, francia, spanyol, olasz, portugál, román, török, cseh, magyar, holland és dán), játékon belüli Wiki dropokkal, ládákkal és útmutatókkal, a Közösség ablak, GF-stílusú küldetésablak és [AUTO]/[AFK] jelölők a játékosok fölött.
 - 🎛️ **Panelek és launcher**: két webes panel élő világtérképpel, ranglistákkal, a botok felszerelésével, MI-viselkedési csúszkákkal, időzített eseményekkel, a bossok újraéledési idejével és adatbázis-szerkesztővel; launcher frissítésekkel, világmentésekkel, nehézségi beállítással, extra csatornákkal, COOP-pal (a barátaid a te világodban játszhatnak, ingyen) és VPS-en futó szerverrel.
 - 💾 **Tartós világ**: minden botnak saját fiókja és karaktere van a MariaDB-ben, így a szintek, a tárgyak és a yang túlélik az újraindítást.
 
-## 🆕 Nemrég hozzáadva (2.2.140–2.2.146 verziók)
+## 🆕 Nemrég hozzáadva (2.2.147–2.2.164 verziók)
 
-- **Towarzysz** magától fejlődik, amíg távol vagy, tud csapatot vezetni, és teljesen új módon horgászik, csalikkal és a fogás összesítésével.
-- **A Kombó** 30 pontos lett, és a három könyve szörnyekből esik.
-- **A Dom Towarowy** kívánságlistát kapott, a botok pultjaira kerülő új tekercsek, fejlesztési alapanyagok és könyvek pedig először a játékosokra várnak.
-- **A Kovács** automatikusan fejleszt a választott pluszig; a Közösség ablak, a küldetésablak és a Wiki gyógynövénygyűjtési útmutatói is újak.
-- **A botok** gyakorlópárbajokat vívnak a falvakban, dropperként törik a Metin-köveket, értelmesebben választják meg, hol harcolnak, és tisztességesebben viselkednek a játékosok mellett.
+- **A Kígyómező** újjáépült: falakkal és kapukkal tagolt térkép, a Zöld Agyarak története, rangjai és napi küldetései, új sivatagi szörnyek és bossok, a botok pedig a játékosokkal együtt játszanak ott.
+- **A lovas íjász** mozgás közben lő, egyszerre több szörnyet talál el, és visszalöki őket.
+- **A botok** befejezik a küldetéseket, csapatban vadásznak, együtt mennek a nehezebb Majom-dungeonokba, és gyalog jutnak el a bossokhoz, ahogy egy játékos, a sok botot futtató szerver pedig kevesebb processzort használ.
+- **A botok piaca** nagyjából annyit tesz ki, amennyi valóban elkel, **Towarzysz** pedig eladja a neki megjelölt tárgyakat, és a Démontorony Kovácsánál fejleszt.
+- **A panelben** saját botokat hozhatsz létre, a karaktereid elvesztése nélkül nullázhatod a botokat, módosíthatod a dropot és a horgászatot, és beállíthatod, hányas szinttől lehet belépni az egyes térképekre.
+- **Új játéknyelvek**: cseh, magyar, holland és dán.
 - A változások teljes listája a [CHANGELOG.md](CHANGELOG.md) fájlban található.
 
 ## ⌨️ Billentyűk a játékban
@@ -147,7 +150,7 @@ Ha jogtulajdonos vagy (Ymir Interactive, Webzen, Gameforge, egy szerverfájl-cso
 - **Tyrion**: egy adott tárgy keresése az offline boltokban, a Halloween-esemény, valamint a német, francia, portugál és román fordítás.
 - **Uxìĕ [DSO]**: a Dom Towarowy, a Bátorság köpenye, amely az egész képernyőről magához húzza a szörnyeket, és az inventory oldalpanelje.
 - **Gibon**: előnézet arról, mi van egy ládában, és mit dob egy szörny.
-- **Kiciamol**: a célpont életereje a sávján (harcban a játékosé is), az F9 GM-panel, a játékon belüli Wiki útmutatókkal, a Szerencsekerék, a Hatszögletű ládák, a Kombó 30 pontig és a Snakefield béta.
+- **Kiciamol**: a célpont életereje a sávján (harcban a játékosé is), az F9 GM-panel, a játékon belüli Wiki útmutatókkal, a Szerencsekerék, a Hatszögletű ládák, a Kombó 30 pontig és a Kígyómező.
 - **NerrVoVy**: a Pestis-dungeon, a Vadász Kovácsműhelye, a GF-stílusú küldetésablak, az ItemShop villámaukciói, a célpont bónusz-előnézete és a birodalmi zászlók a chatben.
 - **Said (saido_0)**: a török fordítás és a Gyógynövényész útja.
 - **blasty**: a bónuszváltó.

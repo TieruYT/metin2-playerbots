@@ -6,13 +6,14 @@
 [![Discord](https://img.shields.io/badge/Discord-Word_lid_van_de_community-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/DyCxXdZtnV)
 [![BuyCoffee](https://img.shields.io/badge/BuyCoffee-Steun_het_project-FF813F?style=for-the-badge&logo=coffeescript&logoColor=white)](https://buycoffee.to/metin2-playerbots)
 [![PayPal](https://img.shields.io/badge/PayPal-Doneer-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/tieruyt)
+[![Patreon](https://img.shields.io/badge/Patreon-Word_patron-FF424D?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/cw/metin2playerbots)
 [![Licence](https://img.shields.io/badge/Licentie-CC_BY--NC--ND_4.0-EF9421?style=for-the-badge&logo=creativecommons&logoColor=white)](https://creativecommons.org/licenses/by-nc-nd/4.0/deed.nl)
 
 Een lokale Metin2-singleplayerwereld waarin zelfstandige personages (Playerbots) over de kaarten trekken en echt spelen: ze levelen, vechten solo en in groepen, handelen met elkaar, upgraden hun uitrusting, jagen op Metin-stenen en bosses, richten gildes op en bewaren hun voortgang in de database van de server.
 
 De bots zijn geen externe programma's. Het zijn volwaardige personages die binnen de server-engine door AI worden aangestuurd, dus een speler ziet hun bewegingen, gevechten, skills en uitrusting precies zoals hij de personages van andere spelers ziet.
 
-De gameclient is beschikbaar in het Pools, Engels, Duits, Frans, Spaans, Italiaans, Portugees, Roemeens en Turks. Een Nederlandse versie van de game-interface wordt voorbereid als communityvertaling ([metin2-singleplayer-translations](https://github.com/TieruYT/metin2-singleplayer-translations)); tot die tijd kun je in het Engels spelen.
+De gameclient is beschikbaar in dertien talen, waaronder het Nederlands: de Nederlandse versie van de game-interface is een communityvertaling ([metin2-singleplayer-translations](https://github.com/TieruYT/metin2-singleplayer-translations)).
 
 > [!IMPORTANT]
 > **Vanaf versie 2.2.17 wordt de broncode van het project niet in deze repository gepubliceerd.** Hier vind je de releases met hun updatepakketten, de changelog ([CHANGELOG.md](CHANGELOG.md)) en de bestanden die de launcher en de panelen lezen. Versies tot en met 2.2.16 zijn uitgebracht onder de MIT-licentie en hun geschiedenis blijft in de repository. Nieuwere versies worden gedeeld onder de [CC BY-NC-ND 4.0](LICENSE)-licentie.
@@ -36,10 +37,11 @@ Systeemvereisten, een stapsgewijze handleiding en antwoorden op veelgestelde vra
 
 ## 💬 Community & steun voor het project
 
-- **[Website van het project — mt2sp.com](https://mt2sp.com)**: wat het project is, de installatiehandleiding en de FAQ, in het Pools, Engels, Duits en Turks.
+- **[Website van het project — mt2sp.com](https://mt2sp.com)**: wat het project is, de installatiehandleiding en de FAQ, in dertien talen.
 - **[Discord-server](https://discord.gg/DyCxXdZtnV)**: het volledige pakket, hulp, bugmeldingen, ideeën en nieuws over nieuwe versies.
 - **[Steun via buycoffee.to](https://buycoffee.to/metin2-playerbots)**: vrijwillige donaties helpen de kosten te dekken van de tools, de testserver en de AI-modellen die bij de ontwikkeling van het project worden gebruikt.
 - **[Steun via PayPal](https://paypal.me/tieruyt)**: een tweede manier om te doneren, die ook buiten Polen werkt.
+- **[Steun via Patreon](https://www.patreon.com/cw/metin2playerbots)**: een derde manier om het project te steunen, ook als maandelijks lidmaatschap.
 
 <a href="https://buycoffee.to/metin2-playerbots" target="_blank"><img src="https://buycoffee.to/btn/buycoffeeto-btn-primary.svg" style="height: 42px;" alt="Steun via buycoffee.to"></a>
 
@@ -54,23 +56,24 @@ Elke vorm van steun helpt om een levendigere Metin2-wereld te bouwen: testen, bu
 - 🧠 **Persoonlijkheden**: het persoonlijkheidssysteem van Iwakura, met stemmingen. Een bot kan een Grinder, een Veroveraar, een Gokker, een Perfectionist, een Handelaar, een metgezel, een huurling of een Metin-stenendropper zijn, en af en toe duikt er een zeldzame persoonlijkheid op.
 - 🛡️ **Gildes, oorlogen en raids**: bots richten gildes op naar sterkte, voeren gildeoorlogen in rondes op de gildekaart (ook tegen gildes van spelers), gaan als gilde naar de Demonentoren, verslaan samen de bosses van de wereld en dalen af in de Catacomben, op jacht naar Azrael.
 - 🎉 **Events**: Piraat Tanaka, Zuo's Metin-regen, Zeshoekige kisten uit Metin-stenen en het Halloween-event "Night of the Pale Moon" (Nacht van de Bleke Maan), allemaal te starten vanuit het panel. De bots gaan er uit zichzelf op af om te vechten.
-- 🏰 **Kerkers en add-ons**: de Pestkerker (levels 45-120) en de Smidse van de Jager met wapens voor level 50, beide standaard uitgeschakeld en in het panel in te schakelen, Beran-Setaou, en de Snakefield-bèta met het aanvalspaard.
+- 🏰 **Kerkers en add-ons**: de Pestkerker (levels 45-120) en de Smidse van de Jager met wapens voor level 50, beide standaard uitgeschakeld en in het panel in te schakelen, Beran-Setaou, en het Slangenveld (vanaf level 50) met zijn verhaal, dagelijkse missies en het aanvalspaard.
 - 🏪 **Een botmarkt**: echte offline winkels op de marktkramen in de dorpen, prijzen uit de prijslijst van Iwakura met inflatie, bijgesteld naar de vraag, en bots die kopen van de toonbanken van elk koninkrijk. Het **Dom Towarowy** (warenhuis) toont de aanbiedingen van alle winkels in één venster, stelt een prijs voor als je een item te koop zet ("Auto cena" — automatische prijs) en heeft een verlanglijst die je laat weten wanneer iemand het item te koop zet dat je zoekt. De **ItemShop**, waar je betaalt met Drakenmunten die uit Metin-stenen en bosses vallen, heeft ook het Rad van Fortuin en flitsveilingen.
 - 🔨 **Karakterontwikkeling**: de Smid met "Refine up to +N" (upgraden tot +N) en materialen uit het verzamelaarsmagazijn, upgradeperkamenten, bonussen, zielenstenen, Drakensteenalchemie, skillboeken, Combo tot 30 punten, Geeststenen, de missies van de Bioloog, quests, het paard tot en met het strijdpaard, vissen, mijnbouw en kruidenkunde.
-- 💬 **Gesprekken**: bots beantwoorden fluisterberichten en handelen via de chat ("Kupię…" — ik koop, "Sprzedam…" — ik verkoop), een Sjamaan vertelt je wat zijn buffs geven en een bot die je roept, komt naar je toe. De bots schrijven in de taal van de lezer: Pools, Engels, Duits, Frans, Portugees, Roemeens of Turks (Engels voor elke andere client).
+- 💬 **Gesprekken**: bots beantwoorden fluisterberichten en handelen via de chat ("Kupię…" — ik koop, "Sprzedam…" — ik verkoop), een Sjamaan vertelt je wat zijn buffs geven en een bot die je roept, komt naar je toe. De bots schrijven in de taal van de lezer, in elk van de dertien talen van de game, en in het Engels waar een vertaling nog ontbreekt.
 - 🤝 **Towarzysz, je metgezel**: een vaste partner in je groep. Hij vecht naast je, buft je en handelt met je, en jij stelt zelf zijn uitrusting en skills in. Hij heeft zijn eigen opslag en Alchemie, vist, sluit zich aan bij een groep die een vriend leidt ("Grupa" — groep) en kan zelf een groep leiden. Terwijl je weg bent, speelt hij op eigen houtje ("Gra beze mnie" — spelen zonder mij): hij leest boeken, winkelt op de markt, upgradet bij de Smid, doet de Bioloog en quests en brengt verslag uit als je terugkomt. Je kunt hem ook als een gewoon personage spelen.
 - 🎯 **Auto Hunt**: automatisch jagen voor de speler, met een opraapfilter en een vismodus. De instellingen van de wereld bepalen of het voor iedereen is of in de ItemShop wordt gekocht.
-- 🖥️ **De gameclient**: negen talen (Pools, Engels, Duits, Frans, Spaans, Italiaans, Portugees, Roemeens en Turks), een in-game Wiki met drops, kisten en handleidingen, het Community-venster, een questvenster in GF-stijl en [AUTO]/[AFK]-markeringen boven spelers.
+- 🖥️ **De gameclient**: dertien talen (Pools, Engels, Duits, Frans, Spaans, Italiaans, Portugees, Roemeens, Turks, Tsjechisch, Hongaars, Nederlands en Deens), een in-game Wiki met drops, kisten en handleidingen, het Community-venster, een questvenster in GF-stijl en [AUTO]/[AFK]-markeringen boven spelers.
 - 🎛️ **Panelen en launcher**: twee webpanelen met een live wereldkaart, ranglijsten, de uitrusting van de bots, schuifregelaars voor het AI-gedrag, getimede events, respawntijden van bosses en een database-editor; een launcher met updates, back-ups van de wereld, de moeilijkheidsinstelling, extra kanalen, COOP (vrienden die in jouw wereld spelen, gratis) en een server op een VPS.
 - 💾 **Een blijvende wereld**: elke bot heeft zijn eigen account en personage in MariaDB, dus levels, items en yang overleven een herstart.
 
-## 🆕 Recent toegevoegd (versies 2.2.140–2.2.146)
+## 🆕 Recent toegevoegd (versies 2.2.147–2.2.164)
 
-- **Towarzysz** ontwikkelt zich vanzelf terwijl je weg bent, kan een groep leiden en vist op een compleet nieuwe manier, met aas en een overzicht van de vangst.
-- **Combo** heeft 30 punten, en de drie boeken ervan vallen uit monsters.
-- **Dom Towarowy** heeft een verlanglijst, en nieuwe perkamenten, upgradematerialen en boeken op de toonbanken van de bots wachten eerst op spelers.
-- **De Smid** upgradet automatisch tot de plus die je kiest; ook het Community-venster, het questvenster en de kruidenkundehandleidingen in de Wiki zijn nieuw.
-- **Bots** houden oefengevechten in de dorpen, slaan als dropper Metin-stenen kapot, kiezen verstandiger waar ze vechten en gedragen zich eerlijker naast spelers.
+- Het **Slangenveld** is opnieuw opgebouwd: een kaart met muren en poorten, het verhaal, de rangen en de dagelijkse missies van de Groene Hoektanden, nieuwe woestijnmonsters en bosses, en de bots spelen er samen met de spelers.
+- **De boogschutter te paard** schiet in beweging, raakt meerdere monsters tegelijk en duwt ze terug.
+- **Bots** maken quests af, jagen in groepen, gaan samen naar de zwaardere Apenkerkers en lopen naar de bosses zoals een speler, en een server met veel bots gebruikt minder processorkracht.
+- **De markt van de bots** biedt ongeveer zoveel aan als er echt verkocht wordt, en **Towarzysz** verkoopt de items die je voor hem markeert en upgradet bij de Smid in de Demonentoren.
+- In **het panel** maak je eigen bots, reset je de bots zonder je personages kwijt te raken, verander je de drops en het vissen en stel je in vanaf welk level je elke kaart in mag.
+- **Nieuwe speltalen**: Tsjechisch, Hongaars, Nederlands en Deens.
 - De volledige lijst met wijzigingen staat in [CHANGELOG.md](CHANGELOG.md).
 
 ## ⌨️ Toetsen in het spel
@@ -146,7 +149,7 @@ Als je rechthebbende bent (Ymir Interactive, Webzen, Gameforge, de auteur van ee
 - **Tyrion**: het doorzoeken van de offline winkels op één bepaald item, het Halloween-event en de Duitse, Franse, Portugese en Roemeense vertalingen.
 - **Uxìĕ [DSO]**: het Dom Towarowy, de Mantel van Moed die monsters van het hele scherm aantrekt, en het zijpaneel van de inventaris.
 - **Gibon**: voorbeelden van wat een kist bevat en wat een monster dropt.
-- **Kiciamol**: de gezondheid van het doelwit op zijn balk (in een gevecht ook die van een speler), het F9-GM-panel, de in-game Wiki met handleidingen, het Rad van Fortuin, de Zeshoekige kisten, Combo tot 30 punten en de Snakefield-bèta.
+- **Kiciamol**: de gezondheid van het doelwit op zijn balk (in een gevecht ook die van een speler), het F9-GM-panel, de in-game Wiki met handleidingen, het Rad van Fortuin, de Zeshoekige kisten, Combo tot 30 punten en het Slangenveld.
 - **NerrVoVy**: de Pestkerker, de Smidse van de Jager, het questvenster in GF-stijl, de flitsveilingen van de ItemShop, de bonusvoorvertoning van het doelwit en de koninkrijksvlaggen in de chat.
 - **Said (saido_0)**: de Turkse vertaling en het Pad van de Kruidenkundige.
 - **blasty**: de bonuswisselaar.

@@ -6,6 +6,7 @@
 [![Discord](https://img.shields.io/badge/Discord-Rejoindre_la_communaut%C3%A9-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/DyCxXdZtnV)
 [![BuyCoffee](https://img.shields.io/badge/BuyCoffee-Soutenir_le_projet-FF813F?style=for-the-badge&logo=coffeescript&logoColor=white)](https://buycoffee.to/metin2-playerbots)
 [![PayPal](https://img.shields.io/badge/PayPal-Faire_un_don-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/tieruyt)
+[![Patreon](https://img.shields.io/badge/Patreon-Devenir_m%C3%A9c%C3%A8ne-FF424D?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/cw/metin2playerbots)
 [![Licence](https://img.shields.io/badge/Licence-CC_BY--NC--ND_4.0-EF9421?style=for-the-badge&logo=creativecommons&logoColor=white)](https://creativecommons.org/licenses/by-nc-nd/4.0/deed.fr)
 
 Un monde Metin2 solo en local, dans lequel des personnages autonomes (Playerbots) parcourent les cartes et jouent vraiment : ils montent de niveau, combattent seuls et en groupe, font du commerce entre eux, améliorent leur équipement, chassent les pierres Metin et les boss, fondent des guildes et conservent leur progression dans la base de données du serveur.
@@ -34,10 +35,11 @@ La configuration requise, un guide pas à pas et les réponses aux questions fr�
 
 ## 💬 Communauté et soutien au projet
 
-- **[Site du projet — mt2sp.com](https://mt2sp.com)** : ce qu'est le projet, le guide d'installation et la FAQ, en polonais, anglais, allemand et turc.
+- **[Site du projet — mt2sp.com](https://mt2sp.com)** : ce qu'est le projet, le guide d'installation et la FAQ, en treize langues.
 - **[Serveur Discord](https://discord.gg/DyCxXdZtnV)** : le paquet complet, l'aide, les rapports de bugs, les idées et les nouvelles des nouvelles versions.
 - **[Soutien sur buycoffee.to](https://buycoffee.to/metin2-playerbots)** : les dons volontaires aident à couvrir les outils, le serveur de test et les modèles d'IA utilisés pour développer le projet.
 - **[Soutien via PayPal](https://paypal.me/tieruyt)** : un second moyen de faire un don, qui fonctionne aussi hors de Pologne.
+- **[Soutien sur Patreon](https://www.patreon.com/cw/metin2playerbots)** : un troisième moyen de soutenir le projet, aussi sous forme d'abonnement mensuel.
 
 <a href="https://buycoffee.to/metin2-playerbots" target="_blank"><img src="https://buycoffee.to/btn/buycoffeeto-btn-primary.svg" style="height: 42px;" alt="Soutenir sur buycoffee.to"></a>
 
@@ -52,23 +54,24 @@ Toute forme de soutien aide à bâtir un monde Metin2 plus vivant : les tests, l
 - 🧠 **Personnalités** : le système de personnalités d'Iwakura, avec des humeurs. Un bot peut être un Farmeur (Grinder), un Conquérant, un Parieur, un Perfectionniste, un Marchand, un compagnon, un mercenaire ou un dropper de pierres Metin, et de temps en temps une personnalité rare fait son apparition.
 - 🛡️ **Guildes, guerres et raids** : les bots fondent des guildes selon leur force, mènent des guerres de guilde en manches sur la carte de guilde (y compris contre les guildes des joueurs), montent en guilde dans la Tour des Démons, abattent ensemble les boss du monde et descendent dans les Catacombes à la poursuite d'Azrael.
 - 🎉 **Événements** : le pirate Tanaka, la pluie de Metin de Zuo, les Coffres hexagonaux des pierres Metin et l'événement d'Halloween « La Nuit de la Lune pâle », tous lancés depuis le panneau. Les bots s'y rendent d'eux-mêmes pour combattre.
-- 🏰 **Donjons et extensions** : le Donjon de la Peste (niveaux 45-120) et la Forge du Chasseur avec des armes pour le niveau 50, tous deux désactivés par défaut et activables dans le panneau, Beran-Setaou, ainsi que la bêta de Snakefield avec le cheval d'assaut.
+- 🏰 **Donjons et extensions** : le Donjon de la Peste (niveaux 45-120) et la Forge du Chasseur avec des armes pour le niveau 50, tous deux désactivés par défaut et activables dans le panneau, Beran-Setaou, ainsi que le Champ des Serpents (à partir du niveau 50) avec son histoire, ses missions quotidiennes et le cheval d'assaut.
 - 🏪 **Un marché des bots** : de vraies boutiques hors ligne sur les étals des villages, des prix tirés de la liste de prix d'Iwakura avec inflation, ajustés selon la demande, et des bots qui achètent sur les comptoirs de tous les royaumes. Le **Dom Towarowy** (grand magasin) affiche les offres de toutes les boutiques dans une seule fenêtre, suggère un prix quand vous mettez un objet en vente (« Auto cena » — prix automatique) et dispose d'une liste de souhaits qui vous prévient quand quelqu'un met en vente l'objet que vous cherchez. L'**ItemShop**, payé en Pièces du Dragon qui tombent des pierres Metin et des boss, propose aussi la Roue de la Fortune et des ventes flash.
 - 🔨 **Progression du personnage** : le Forgeron avec « Améliorer jusqu'à +N » et les matériaux pris dans l'entrepôt du collectionneur, les parchemins d'amélioration, les bonus, les pierres d'âme, l'Alchimie des pierres du Dragon, les livres de compétences, le Combo jusqu'à 30 points, les Pierres spirituelles, les missions du Biologiste, les quêtes, le cheval jusqu'au cheval de combat, la pêche, l'exploitation minière et l'herboristerie.
-- 💬 **Conversations** : les bots répondent aux chuchotements et commercent via le chat (« Kupię… » — j'achète, « Sprzedam… » — je vends), un Chamane vous dira ce que donnent ses buffs, et un bot que vous appelez viendra vous rejoindre. Les bots écrivent dans la langue du lecteur : polonais, anglais, allemand, français, portugais, roumain ou turc (anglais pour tous les autres clients).
+- 💬 **Conversations** : les bots répondent aux chuchotements et commercent via le chat (« Kupię… » — j'achète, « Sprzedam… » — je vends), un Chamane vous dira ce que donnent ses buffs, et un bot que vous appelez viendra vous rejoindre. Les bots écrivent dans la langue du lecteur, dans chacune des treize langues du jeu, et en anglais là où une traduction manque encore.
 - 🤝 **Towarzysz, votre compagnon** : un partenaire permanent dans votre groupe. Il combat à vos côtés, vous donne des buffs et commerce avec vous, et c'est vous qui réglez son équipement et ses compétences. Il a son propre entrepôt et sa propre Alchimie, pêche, rejoint un groupe mené par un ami (« Grupa » — groupe) et peut lui-même mener un groupe. Pendant votre absence, il joue seul (« Gra beze mnie » — joue sans moi) : il lit des livres, fait ses achats sur le marché, améliore son équipement chez le Forgeron, s'occupe du Biologiste et des quêtes, et vous fait un compte rendu à votre retour. Vous pouvez aussi le jouer comme un personnage ordinaire.
 - 🎯 **Chasse auto** : la chasse automatique pour le joueur, avec un filtre de ramassage et un mode pêche. Les réglages du monde décident si elle est accessible à tous ou achetée dans l'ItemShop.
-- 🖥️ **Le client du jeu** : neuf langues (polonais, anglais, allemand, français, espagnol, italien, portugais, roumain et turc), un Wiki en jeu avec les drops, les coffres et des guides, la fenêtre Communauté, une fenêtre de quêtes façon GF et des marqueurs [AUTO]/[AFK] au-dessus des joueurs.
+- 🖥️ **Le client du jeu** : treize langues (polonais, anglais, allemand, français, espagnol, italien, portugais, roumain, turc, tchèque, hongrois, néerlandais et danois), un Wiki en jeu avec les drops, les coffres et des guides, la fenêtre Communauté, une fenêtre de quêtes façon GF et des marqueurs [AUTO]/[AFK] au-dessus des joueurs.
 - 🎛️ **Panneaux et launcher** : deux panneaux web avec une carte du monde en direct, des classements, l'équipement des bots, des curseurs de comportement de l'IA, des événements programmés, les temps de réapparition des boss et un éditeur de base de données ; un launcher avec les mises à jour, les sauvegardes du monde, le réglage de la difficulté, des canaux supplémentaires, le COOP (des amis qui jouent dans votre monde, gratuitement) et un serveur sur un VPS.
 - 💾 **Un monde persistant** : chaque bot a son propre compte et son propre personnage dans MariaDB, si bien que les niveaux, les objets et les yangs survivent à un redémarrage.
 
-## 🆕 Ajouts récents (versions 2.2.140–2.2.146)
+## 🆕 Ajouts récents (versions 2.2.147–2.2.164)
 
-- **Towarzysz** progresse seul pendant votre absence, peut mener un groupe et pêche d'une toute nouvelle façon, avec des appâts et un résumé des prises.
-- Le **Combo** a 30 points, et ses trois livres tombent des monstres.
-- Le **Dom Towarowy** a une liste de souhaits, et les nouveaux parchemins, matériaux d'amélioration et livres sur les comptoirs des bots attendent d'abord les joueurs.
-- **Le Forgeron** améliore automatiquement jusqu'au + que vous choisissez ; la fenêtre Communauté, la fenêtre de quêtes et les guides d'herboristerie du Wiki sont également nouveaux.
-- **Les bots** s'affrontent en duel amical dans les villages, brisent des pierres Metin en tant que droppers, choisissent plus judicieusement où combattre et se comportent plus loyalement à côté des joueurs.
+- Le **Champ des Serpents** a été reconstruit : une carte avec des murs et des portes, l'histoire, les rangs et les missions quotidiennes des Crocs Verts, de nouveaux monstres du désert et de nouveaux boss, et les bots y jouent aux côtés des joueurs.
+- **L'archer à cheval** tire en mouvement, touche plusieurs monstres à la fois et les repousse.
+- **Les bots** terminent leurs quêtes, chassent en groupe, attaquent ensemble les Donjons des Singes plus difficiles et vont aux boss à pied, comme un joueur, et un serveur avec beaucoup de bots consomme moins de processeur.
+- **Le marché des bots** met en vente à peu près ce qui se vend vraiment, et **Towarzysz** vend les objets que vous lui marquez et améliore chez le Forgeron de la Tour des Démons.
+- Dans **le panneau**, vous pouvez créer vos propres bots, réinitialiser les bots sans perdre vos personnages, modifier les drops et la pêche et fixer le niveau requis pour entrer sur chaque carte.
+- **Nouvelles langues du jeu** : tchèque, hongrois, néerlandais et danois.
 - La liste complète des modifications se trouve dans [CHANGELOG.md](CHANGELOG.md).
 
 ## ⌨️ Touches en jeu
@@ -145,7 +148,7 @@ Si vous êtes titulaire de droits (Ymir Interactive, Webzen, Gameforge, l'auteur
 - **Tyrion** : la recherche d'un objet précis dans les boutiques hors ligne, l'événement d'Halloween, et les traductions allemande, française, portugaise et roumaine.
 - **Uxìĕ [DSO]** : le Dom Towarowy, la Cape de Bravoure qui attire les monstres de tout l'écran, et le panneau latéral de l'inventaire.
 - **Gibon** : l'aperçu du contenu d'un coffre et de ce que lâche un monstre.
-- **Kiciamol** : la santé de la cible sur sa barre (y compris celle d'un joueur en combat), le panneau GM sur F9, le Wiki en jeu avec ses guides, la Roue de la Fortune, les Coffres hexagonaux, le Combo jusqu'à 30 points et la bêta de Snakefield.
+- **Kiciamol** : la santé de la cible sur sa barre (y compris celle d'un joueur en combat), le panneau GM sur F9, le Wiki en jeu avec ses guides, la Roue de la Fortune, les Coffres hexagonaux, le Combo jusqu'à 30 points et le Champ des Serpents.
 - **NerrVoVy** : le Donjon de la Peste, la Forge du Chasseur, la fenêtre de quêtes façon GF, les ventes flash de l'ItemShop, l'aperçu des bonus de la cible et les drapeaux des royaumes dans le chat.
 - **Said (saido_0)** : la traduction turque et la Voie de l'Herboriste.
 - **blasty** : le changeur de bonus.
