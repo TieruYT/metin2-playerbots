@@ -3,7 +3,7 @@
 [Polski](README.md) | **English** | [Deutsch](README_DE.md) | [Français](README_FR.md) | [Español](README_ES.md) | [Italiano](README_IT.md) | [Português](README_PT.md) | [Română](README_RO.md) | [Türkçe](README_TR.md) | [Magyar](README_HU.md) | [Čeština](README_CS.md) | [Nederlands](README_NL.md) | [Dansk](README_DA.md) | [Русский](README_RU.md) | [Ελληνικά](README_EL.md) | [العربية](README_AR.md) | [한국어](README_KO.md)
 
 [![Website](https://img.shields.io/badge/Website-mt2sp.com-2EA44F?style=for-the-badge&logo=firefoxbrowser&logoColor=white)](https://mt2sp.com)
-[![Discord](https://img.shields.io/badge/Discord-Join_Community-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/DyCxXdZtnV)
+[![Discord](https://img.shields.io/badge/Discord-Join_Community-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/mt2sp)
 [![BuyCoffee](https://img.shields.io/badge/BuyCoffee-Support_the_Project-FF813F?style=for-the-badge&logo=coffeescript&logoColor=white)](https://buycoffee.to/metin2-playerbots)
 [![PayPal](https://img.shields.io/badge/PayPal-Donate-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/tieruyt)
 [![Patreon](https://img.shields.io/badge/Patreon-Become_a_Patron-FF424D?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/cw/metin2playerbots)
@@ -18,7 +18,7 @@ The bots are not external programs. They are first-class characters driven by AI
 
 ## 📥 How to play
 
-1. Download the **full package** (server and client in one archive) from the project's Discord server: [discord.gg/DyCxXdZtnV](https://discord.gg/DyCxXdZtnV).
+1. Download the **full package** (server and client in one archive) from the project's Discord server: [discord.gg/mt2sp](https://discord.gg/mt2sp).
 2. Install Docker Desktop and wait until it shows "Engine running".
 3. Unpack the package into an ordinary folder, e.g. `C:\Games\Metin2 Singleplayer` (not the Desktop or Documents synced by OneDrive), and run `Serwer\Metin2-Launcher-GUI.bat`.
 4. When the launcher offers an update, choose **Update everything**: the full package is older than the newest release.
@@ -36,7 +36,7 @@ Requirements, a step-by-step guide and answers to common questions are on [mt2sp
 ## 💬 Community & Project Support
 
 - **[Project website — mt2sp.com](https://mt2sp.com)**: what the project is, the install guide and the FAQ, in thirteen languages.
-- **[Discord server](https://discord.gg/DyCxXdZtnV)**: the full package, help, bug reports, ideas and news about new versions.
+- **[Discord server](https://discord.gg/mt2sp)**: the full package, help, bug reports, ideas and news about new versions.
 - **[Support on buycoffee.to](https://buycoffee.to/metin2-playerbots)**: voluntary donations help cover the tools, the test server and the AI models used to develop the project.
 - **[Support via PayPal](https://paypal.me/tieruyt)**: a second way to donate that also works from outside Poland.
 - **[Support on Patreon](https://www.patreon.com/cw/metin2playerbots)**: a third way to support the project, also as a monthly membership.
@@ -133,7 +133,7 @@ Versions up to and including 2.2.16 are under the MIT licence ([LICENSE-MIT.txt]
 
 ### Removal requests
 
-If you are a rights holder (Ymir Interactive, Webzen, Gameforge, the author of a server-file package or anyone else) and want something here taken down, [open an issue](https://github.com/TieruYT/metin2-playerbots/issues) in this repository or write on the [project's Discord](https://discord.gg/DyCxXdZtnV). Naming the files or releases is enough. We will remove them promptly, without argument and without the need for a formal DMCA notice, though that is of course possible too.
+If you are a rights holder (Ymir Interactive, Webzen, Gameforge, the author of a server-file package or anyone else) and want something here taken down, [open an issue](https://github.com/TieruYT/metin2-playerbots/issues) in this repository or write on the [project's Discord](https://discord.gg/mt2sp). Naming the files or releases is enough. We will remove them promptly, without argument and without the need for a formal DMCA notice, though that is of course possible too.
 
 ## 🤝 Credits
 

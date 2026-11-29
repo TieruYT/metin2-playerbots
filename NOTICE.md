@@ -142,7 +142,7 @@ udostępnianie paczek bez zmian dotyczy tylko pracy autorów projektu.
 - Jeśli jesteś Ymir, Webzen, Gameforge, autorem pakietu plików serwerowych
   lub innym właścicielem praw i chcesz coś stąd usunąć, załóż zgłoszenie
   (https://github.com/TieruYT/metin2-playerbots/issues) albo napisz na Discordzie projektu
-  (https://discord.gg/DyCxXdZtnV). Wystarczy wskazać pliki albo wydania. Usuniemy je
+  (https://discord.gg/mt2sp). Wystarczy wskazać pliki albo wydania. Usuniemy je
   niezwłocznie, bez dyskusji i bez potrzeby formalnego zgłoszenia DMCA. To
   projekt hobbystyczny i nic tutaj nie jest warte sporu.
 
@@ -296,7 +296,7 @@ work of the project's authors.
 - If you are Ymir, Webzen, Gameforge, the author of a server-file package or
   another rights holder and want something here removed, open an issue
   (https://github.com/TieruYT/metin2-playerbots/issues) or write on the project's Discord
-  (https://discord.gg/DyCxXdZtnV). Naming the files or releases is enough. We will
+  (https://discord.gg/mt2sp). Naming the files or releases is enough. We will
   remove them promptly, without argument and without the need for a formal
   DMCA notice. This is a hobby project and nothing here is worth arguing
   about.

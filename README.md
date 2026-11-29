@@ -3,7 +3,7 @@
 **Polski** | [English](README_EN.md) | [Deutsch](README_DE.md) | [Français](README_FR.md) | [Español](README_ES.md) | [Italiano](README_IT.md) | [Português](README_PT.md) | [Română](README_RO.md) | [Türkçe](README_TR.md) | [Magyar](README_HU.md) | [Čeština](README_CS.md) | [Nederlands](README_NL.md) | [Dansk](README_DA.md) | [Русский](README_RU.md) | [Ελληνικά](README_EL.md) | [العربية](README_AR.md) | [한국어](README_KO.md)
 
 [![Strona](https://img.shields.io/badge/Strona-mt2sp.com-2EA44F?style=for-the-badge&logo=firefoxbrowser&logoColor=white)](https://mt2sp.com)
-[![Discord](https://img.shields.io/badge/Discord-Dołącz_do_społeczności-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/DyCxXdZtnV)
+[![Discord](https://img.shields.io/badge/Discord-Dołącz_do_społeczności-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/mt2sp)
 [![BuyCoffee](https://img.shields.io/badge/BuyCoffee-Postaw_kaw%C4%99-FF813F?style=for-the-badge&logo=coffeescript&logoColor=white)](https://buycoffee.to/metin2-playerbots)
 [![PayPal](https://img.shields.io/badge/PayPal-Wesprzyj_projekt-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/tieruyt)
 [![Patreon](https://img.shields.io/badge/Patreon-Zosta%C5%84_patronem-FF424D?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/cw/metin2playerbots)
@@ -18,7 +18,7 @@ Boty nie są zewnętrznymi programami. To pełnoprawne postacie sterowane przez 
 
 ## 📥 Jak zagrać
 
-1. Pobierz **pełną paczkę** (serwer i klient w jednym archiwum) z serwera Discord projektu: [discord.gg/DyCxXdZtnV](https://discord.gg/DyCxXdZtnV).
+1. Pobierz **pełną paczkę** (serwer i klient w jednym archiwum) z serwera Discord projektu: [discord.gg/mt2sp](https://discord.gg/mt2sp).
 2. Zainstaluj Docker Desktop i poczekaj, aż pokaże „Engine running”.
 3. Rozpakuj paczkę do zwykłego folderu, np. `C:\Gry\Metin2 Singleplayer` (nie na Pulpit ani do Dokumentów synchronizowanych z OneDrive), i uruchom `Serwer\Metin2-Launcher-GUI.bat`.
 4. Gdy launcher zaproponuje aktualizację, wybierz **Aktualizuj wszystko**: pełna paczka jest starsza niż najnowsze wydanie.
@@ -36,7 +36,7 @@ Wymagania, instrukcja krok po kroku i odpowiedzi na częste pytania są na stron
 ## 💬 Społeczność i wsparcie projektu
 
 - **[Strona projektu — mt2sp.com](https://mt2sp.com)**: opis projektu, instrukcja instalacji i FAQ w trzynastu językach.
-- **[Serwer Discord](https://discord.gg/DyCxXdZtnV)**: pełna paczka do pobrania, pomoc, zgłaszanie błędów, pomysły i informacje o nowych wersjach.
+- **[Serwer Discord](https://discord.gg/mt2sp)**: pełna paczka do pobrania, pomoc, zgłaszanie błędów, pomysły i informacje o nowych wersjach.
 - **[Wsparcie na buycoffee.to](https://buycoffee.to/metin2-playerbots)**: dobrowolne wpłaty pomagają pokrywać koszty narzędzi, serwera testowego i modeli AI używanych przy rozwoju projektu.
 - **[Wsparcie przez PayPal](https://paypal.me/tieruyt)**: druga możliwość wpłaty, która działa także z zagranicy.
 - **[Wsparcie na Patreonie](https://www.patreon.com/cw/metin2playerbots)**: trzecia możliwość wsparcia, także stałego, co miesiąc.
@@ -132,7 +132,7 @@ Wersje do 2.2.16 włącznie są na licencji MIT ([LICENSE-MIT.txt](LICENSE-MIT.t
 
 ### Prośby o usunięcie
 
-Jeśli jesteś właścicielem praw (Ymir Interactive, Webzen, Gameforge, autor pakietu plików serwerowych lub ktokolwiek inny) i chcesz, żeby coś stąd zniknęło, [załóż zgłoszenie](https://github.com/TieruYT/metin2-playerbots/issues) w tym repozytorium albo napisz na [Discordzie projektu](https://discord.gg/DyCxXdZtnV). Wystarczy wskazać pliki albo wydania. Usuniemy je niezwłocznie, bez dyskusji i bez potrzeby formalnego zgłoszenia DMCA, choć oczywiście i ono jest możliwe.
+Jeśli jesteś właścicielem praw (Ymir Interactive, Webzen, Gameforge, autor pakietu plików serwerowych lub ktokolwiek inny) i chcesz, żeby coś stąd zniknęło, [załóż zgłoszenie](https://github.com/TieruYT/metin2-playerbots/issues) w tym repozytorium albo napisz na [Discordzie projektu](https://discord.gg/mt2sp). Wystarczy wskazać pliki albo wydania. Usuniemy je niezwłocznie, bez dyskusji i bez potrzeby formalnego zgłoszenia DMCA, choć oczywiście i ono jest możliwe.
 
 ## 🤝 Podziękowania
 

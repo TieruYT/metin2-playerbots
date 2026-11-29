@@ -3,7 +3,7 @@
 [Polski](README.md) | [English](README_EN.md) | [Deutsch](README_DE.md) | [Français](README_FR.md) | [Español](README_ES.md) | [Italiano](README_IT.md) | [Português](README_PT.md) | **Română** | [Türkçe](README_TR.md) | [Magyar](README_HU.md) | [Čeština](README_CS.md) | [Nederlands](README_NL.md) | [Dansk](README_DA.md) | [Русский](README_RU.md) | [Ελληνικά](README_EL.md) | [العربية](README_AR.md) | [한국어](README_KO.md)
 
 [![Site](https://img.shields.io/badge/Site-mt2sp.com-2EA44F?style=for-the-badge&logo=firefoxbrowser&logoColor=white)](https://mt2sp.com)
-[![Discord](https://img.shields.io/badge/Discord-Intră_în_comunitate-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/DyCxXdZtnV)
+[![Discord](https://img.shields.io/badge/Discord-Intră_în_comunitate-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/mt2sp)
 [![BuyCoffee](https://img.shields.io/badge/BuyCoffee-Oferă_o_cafea-FF813F?style=for-the-badge&logo=coffeescript&logoColor=white)](https://buycoffee.to/metin2-playerbots)
 [![PayPal](https://img.shields.io/badge/PayPal-Doneaz%C4%83-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/tieruyt)
 [![Patreon](https://img.shields.io/badge/Patreon-Devino_patron-FF424D?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/cw/metin2playerbots)
@@ -22,7 +22,7 @@ Boții nu sunt programe externe. Sunt personaje cu drepturi depline, conduse de 
 
 Numele butoanelor sunt scrise mai jos așa cum apar în launcher (în poloneză), iar sensul lor în română este în paranteză.
 
-1. Descarcă **pachetul complet** (server și client într-o singură arhivă) de pe serverul de Discord al proiectului: [discord.gg/DyCxXdZtnV](https://discord.gg/DyCxXdZtnV).
+1. Descarcă **pachetul complet** (server și client într-o singură arhivă) de pe serverul de Discord al proiectului: [discord.gg/mt2sp](https://discord.gg/mt2sp).
 2. Instalează Docker Desktop și așteaptă până când afișează „Engine running”.
 3. Dezarhivează pachetul într-un folder obișnuit, de exemplu `C:\Jocuri\Metin2 Singleplayer` (nu pe Desktop și nici în Documentele sincronizate cu OneDrive), și pornește `Serwer\Metin2-Launcher-GUI.bat`.
 4. Când launcherul propune o actualizare, alege **Aktualizuj wszystko** (Actualizează tot): pachetul complet este mai vechi decât cea mai nouă versiune.
@@ -40,7 +40,7 @@ Cerințele, instrucțiunile pas cu pas și răspunsurile la întrebările frecve
 ## 💬 Comunitatea și sprijinul pentru proiect
 
 - **[Site-ul proiectului — mt2sp.com](https://mt2sp.com)**: descrierea proiectului, instrucțiunile de instalare și FAQ, în treisprezece limbi.
-- **[Serverul de Discord](https://discord.gg/DyCxXdZtnV)**: pachetul complet de descărcat, ajutor, raportarea erorilor, idei și informații despre versiunile noi.
+- **[Serverul de Discord](https://discord.gg/mt2sp)**: pachetul complet de descărcat, ajutor, raportarea erorilor, idei și informații despre versiunile noi.
 - **[Sprijin pe buycoffee.to](https://buycoffee.to/metin2-playerbots)**: donațiile voluntare ajută la acoperirea costurilor uneltelor, ale serverului de test și ale modelelor AI folosite la dezvoltarea proiectului.
 - **[Sprijin prin PayPal](https://paypal.me/tieruyt)**: o a doua modalitate de a dona, care funcționează și din afara Poloniei.
 - **[Sprijin pe Patreon](https://www.patreon.com/cw/metin2playerbots)**: o a treia modalitate de a sprijini proiectul, inclusiv lunar.
@@ -136,7 +136,7 @@ Versiunile până la 2.2.16 inclusiv sunt sub licența MIT ([LICENSE-MIT.txt](LI
 
 ### Cereri de eliminare
 
-Dacă ești deținătorul unor drepturi (Ymir Interactive, Webzen, Gameforge, autorul unui pachet de fișiere de server sau oricine altcineva) și vrei ca ceva de aici să fie eliminat, [deschide un issue](https://github.com/TieruYT/metin2-playerbots/issues) în acest repository sau scrie pe [Discordul proiectului](https://discord.gg/DyCxXdZtnV). Este suficient să indici fișierele sau versiunile. Le vom elimina imediat, fără discuții și fără să fie nevoie de o notificare DMCA formală, deși și aceasta este, desigur, posibilă.
+Dacă ești deținătorul unor drepturi (Ymir Interactive, Webzen, Gameforge, autorul unui pachet de fișiere de server sau oricine altcineva) și vrei ca ceva de aici să fie eliminat, [deschide un issue](https://github.com/TieruYT/metin2-playerbots/issues) în acest repository sau scrie pe [Discordul proiectului](https://discord.gg/mt2sp). Este suficient să indici fișierele sau versiunile. Le vom elimina imediat, fără discuții și fără să fie nevoie de o notificare DMCA formală, deși și aceasta este, desigur, posibilă.
 
 ## 🤝 Mulțumiri
 

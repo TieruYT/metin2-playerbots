@@ -3,7 +3,7 @@
 [Polski](README.md) | [English](README_EN.md) | [Deutsch](README_DE.md) | [Français](README_FR.md) | [Español](README_ES.md) | [Italiano](README_IT.md) | [Português](README_PT.md) | [Română](README_RO.md) | [Türkçe](README_TR.md) | **Magyar** | [Čeština](README_CS.md) | [Nederlands](README_NL.md) | [Dansk](README_DA.md) | [Русский](README_RU.md) | [Ελληνικά](README_EL.md) | [العربية](README_AR.md) | [한국어](README_KO.md)
 
 [![Website](https://img.shields.io/badge/Weboldal-mt2sp.com-2EA44F?style=for-the-badge&logo=firefoxbrowser&logoColor=white)](https://mt2sp.com)
-[![Discord](https://img.shields.io/badge/Discord-Csatlakozz_a_k%C3%B6z%C3%B6ss%C3%A9ghez-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/DyCxXdZtnV)
+[![Discord](https://img.shields.io/badge/Discord-Csatlakozz_a_k%C3%B6z%C3%B6ss%C3%A9ghez-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/mt2sp)
 [![BuyCoffee](https://img.shields.io/badge/BuyCoffee-T%C3%A1mogasd_a_projektet-FF813F?style=for-the-badge&logo=coffeescript&logoColor=white)](https://buycoffee.to/metin2-playerbots)
 [![PayPal](https://img.shields.io/badge/PayPal-Adom%C3%A1nyozz-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/tieruyt)
 [![Patreon](https://img.shields.io/badge/Patreon-L%C3%A9gy_t%C3%A1mogat%C3%B3-FF424D?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/cw/metin2playerbots)
@@ -20,7 +20,7 @@ A játékkliens tizenhárom nyelven érhető el, köztük magyarul is: a játék
 
 ## 📥 Hogyan játssz
 
-1. Töltsd le a **teljes csomagot** (szerver és kliens egy archívumban) a projekt Discord-szerveréről: [discord.gg/DyCxXdZtnV](https://discord.gg/DyCxXdZtnV).
+1. Töltsd le a **teljes csomagot** (szerver és kliens egy archívumban) a projekt Discord-szerveréről: [discord.gg/mt2sp](https://discord.gg/mt2sp).
 2. Telepítsd a Docker Desktopot, és várd meg, amíg megjelenik az "Engine running" felirat.
 3. Csomagold ki a csomagot egy közönséges mappába, pl. `C:\Games\Metin2 Singleplayer` (ne az Asztalra vagy a OneDrive által szinkronizált Dokumentumok mappába), és indítsd el a `Serwer\Metin2-Launcher-GUI.bat` fájlt.
 4. Amikor a launcher frissítést ajánl fel, válaszd az **Update everything** (Minden frissítése) lehetőséget: a teljes csomag régebbi a legújabb kiadásnál.
@@ -38,7 +38,7 @@ A követelményeket, egy lépésről lépésre haladó útmutatót és a gyakori
 ## 💬 Közösség és a projekt támogatása
 
 - **[A projekt weboldala — mt2sp.com](https://mt2sp.com)**: mi ez a projekt, telepítési útmutató és GYIK, tizenhárom nyelven.
-- **[Discord-szerver](https://discord.gg/DyCxXdZtnV)**: a teljes csomag, segítség, hibajelentések, ötletek és hírek az új verziókról.
+- **[Discord-szerver](https://discord.gg/mt2sp)**: a teljes csomag, segítség, hibajelentések, ötletek és hírek az új verziókról.
 - **[Támogatás a buycoffee.to oldalon](https://buycoffee.to/metin2-playerbots)**: az önkéntes adományok segítenek fedezni az eszközöket, a tesztszervert és a projekt fejlesztéséhez használt MI-modelleket.
 - **[Támogatás PayPalon keresztül](https://paypal.me/tieruyt)**: egy második adományozási lehetőség, amely Lengyelországon kívülről is működik.
 - **[Támogatás a Patreonon](https://www.patreon.com/cw/metin2playerbots)**: egy harmadik támogatási lehetőség, havi rendszerességgel is.
@@ -137,7 +137,7 @@ A 2.2.16-os verzióig (azt is beleértve) a verziók MIT-licenc alatt állnak ([
 
 ### Eltávolítási kérelmek
 
-Ha jogtulajdonos vagy (Ymir Interactive, Webzen, Gameforge, egy szerverfájl-csomag szerzője vagy bárki más), és szeretnéd, hogy valamit eltávolítsunk innen, [nyiss egy issue-t](https://github.com/TieruYT/metin2-playerbots/issues) ebben a tárolóban, vagy írj a [projekt Discordjára](https://discord.gg/DyCxXdZtnV). Elég megnevezni a fájlokat vagy a kiadásokat. Gyorsan, vita nélkül és hivatalos DMCA-értesítés nélkül eltávolítjuk őket, bár természetesen az is lehetséges.
+Ha jogtulajdonos vagy (Ymir Interactive, Webzen, Gameforge, egy szerverfájl-csomag szerzője vagy bárki más), és szeretnéd, hogy valamit eltávolítsunk innen, [nyiss egy issue-t](https://github.com/TieruYT/metin2-playerbots/issues) ebben a tárolóban, vagy írj a [projekt Discordjára](https://discord.gg/mt2sp). Elég megnevezni a fájlokat vagy a kiadásokat. Gyorsan, vita nélkül és hivatalos DMCA-értesítés nélkül eltávolítjuk őket, bár természetesen az is lehetséges.
 
 ## 🤝 Köszönetnyilvánítás
 
