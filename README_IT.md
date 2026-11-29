@@ -3,7 +3,7 @@
 [Polski](README.md) | [English](README_EN.md) | [Deutsch](README_DE.md) | [Français](README_FR.md) | [Español](README_ES.md) | **Italiano** | [Português](README_PT.md) | [Română](README_RO.md) | [Türkçe](README_TR.md) | [Magyar](README_HU.md) | [Čeština](README_CS.md) | [Nederlands](README_NL.md) | [Dansk](README_DA.md) | [Русский](README_RU.md) | [Ελληνικά](README_EL.md) | [العربية](README_AR.md) | [한국어](README_KO.md)
 
 [![Sito web](https://img.shields.io/badge/Sito_web-mt2sp.com-2EA44F?style=for-the-badge&logo=firefoxbrowser&logoColor=white)](https://mt2sp.com)
-[![Discord](https://img.shields.io/badge/Discord-Unisciti_alla_community-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/DyCxXdZtnV)
+[![Discord](https://img.shields.io/badge/Discord-Unisciti_alla_community-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/mt2sp)
 [![BuyCoffee](https://img.shields.io/badge/BuyCoffee-Sostieni_il_progetto-FF813F?style=for-the-badge&logo=coffeescript&logoColor=white)](https://buycoffee.to/metin2-playerbots)
 [![PayPal](https://img.shields.io/badge/PayPal-Fai_una_donazione-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/tieruyt)
 [![Patreon](https://img.shields.io/badge/Patreon-Diventa_un_sostenitore-FF424D?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/cw/metin2playerbots)
@@ -18,7 +18,7 @@ I bot non sono programmi esterni. Sono personaggi a tutti gli effetti, guidati d
 
 ## 📥 Come giocare
 
-1. Scarica il **pacchetto completo** (server e client in un unico archivio) dal server Discord del progetto: [discord.gg/DyCxXdZtnV](https://discord.gg/DyCxXdZtnV).
+1. Scarica il **pacchetto completo** (server e client in un unico archivio) dal server Discord del progetto: [discord.gg/mt2sp](https://discord.gg/mt2sp).
 2. Installa Docker Desktop e aspetta che mostri "Engine running".
 3. Estrai il pacchetto in una cartella normale, ad esempio `C:\Games\Metin2 Singleplayer` (non sul Desktop né nei Documenti sincronizzati da OneDrive), e avvia `Serwer\Metin2-Launcher-GUI.bat`.
 4. Quando il launcher propone un aggiornamento, scegli **Update everything** (aggiorna tutto): il pacchetto completo è più vecchio dell'ultima release.
@@ -36,7 +36,7 @@ Requisiti, una guida passo passo e le risposte alle domande frequenti si trovano
 ## 💬 Community e supporto al progetto
 
 - **[Sito del progetto — mt2sp.com](https://mt2sp.com)**: che cos'è il progetto, la guida all'installazione e le FAQ, in tredici lingue.
-- **[Server Discord](https://discord.gg/DyCxXdZtnV)**: il pacchetto completo, aiuto, segnalazioni di bug, idee e novità sulle nuove versioni.
+- **[Server Discord](https://discord.gg/mt2sp)**: il pacchetto completo, aiuto, segnalazioni di bug, idee e novità sulle nuove versioni.
 - **[Supporto su buycoffee.to](https://buycoffee.to/metin2-playerbots)**: le donazioni volontarie aiutano a coprire gli strumenti, il server di test e i modelli di IA usati per sviluppare il progetto.
 - **[Supporto tramite PayPal](https://paypal.me/tieruyt)**: un secondo modo per donare che funziona anche fuori dalla Polonia.
 - **[Supporto su Patreon](https://www.patreon.com/cw/metin2playerbots)**: un terzo modo per sostenere il progetto, anche con un abbonamento mensile.
@@ -133,7 +133,7 @@ Le versioni fino alla 2.2.16 inclusa sono sotto licenza MIT ([LICENSE-MIT.txt](L
 
 ### Richieste di rimozione
 
-Se sei titolare di diritti (Ymir Interactive, Webzen, Gameforge, l'autore di un pacchetto di file server o chiunque altro) e vuoi che qualcosa venga rimosso da qui, [apri una issue](https://github.com/TieruYT/metin2-playerbots/issues) in questo repository o scrivi sul [Discord del progetto](https://discord.gg/DyCxXdZtnV). Basta indicare i file o le release. Li rimuoveremo prontamente, senza discussioni e senza bisogno di una notifica DMCA formale, anche se naturalmente è possibile anche quella.
+Se sei titolare di diritti (Ymir Interactive, Webzen, Gameforge, l'autore di un pacchetto di file server o chiunque altro) e vuoi che qualcosa venga rimosso da qui, [apri una issue](https://github.com/TieruYT/metin2-playerbots/issues) in questo repository o scrivi sul [Discord del progetto](https://discord.gg/mt2sp). Basta indicare i file o le release. Li rimuoveremo prontamente, senza discussioni e senza bisogno di una notifica DMCA formale, anche se naturalmente è possibile anche quella.
 
 ## 🤝 Ringraziamenti
 

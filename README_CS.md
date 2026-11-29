@@ -3,7 +3,7 @@
 [Polski](README.md) | [English](README_EN.md) | [Deutsch](README_DE.md) | [Français](README_FR.md) | [Español](README_ES.md) | [Italiano](README_IT.md) | [Português](README_PT.md) | [Română](README_RO.md) | [Türkçe](README_TR.md) | [Magyar](README_HU.md) | **Čeština** | [Nederlands](README_NL.md) | [Dansk](README_DA.md) | [Русский](README_RU.md) | [Ελληνικά](README_EL.md) | [العربية](README_AR.md) | [한국어](README_KO.md)
 
 [![Website](https://img.shields.io/badge/Web-mt2sp.com-2EA44F?style=for-the-badge&logo=firefoxbrowser&logoColor=white)](https://mt2sp.com)
-[![Discord](https://img.shields.io/badge/Discord-P%C5%99ipoj_se_ke_komunit%C4%9B-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/DyCxXdZtnV)
+[![Discord](https://img.shields.io/badge/Discord-P%C5%99ipoj_se_ke_komunit%C4%9B-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/mt2sp)
 [![BuyCoffee](https://img.shields.io/badge/BuyCoffee-Podpo%C5%99_projekt-FF813F?style=for-the-badge&logo=coffeescript&logoColor=white)](https://buycoffee.to/metin2-playerbots)
 [![PayPal](https://img.shields.io/badge/PayPal-P%C5%99isp%C4%9Bj-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/tieruyt)
 [![Patreon](https://img.shields.io/badge/Patreon-Sta%C5%88_se_patronem-FF424D?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/cw/metin2playerbots)
@@ -20,7 +20,7 @@ Herní klient je dostupný ve třinácti jazycích, včetně češtiny: česká 
 
 ## 📥 Jak hrát
 
-1. Stáhni si **plný balíček** (server a klient v jednom archivu) z Discord serveru projektu: [discord.gg/DyCxXdZtnV](https://discord.gg/DyCxXdZtnV).
+1. Stáhni si **plný balíček** (server a klient v jednom archivu) z Discord serveru projektu: [discord.gg/mt2sp](https://discord.gg/mt2sp).
 2. Nainstaluj Docker Desktop a počkej, až zobrazí "Engine running".
 3. Rozbal balíček do obyčejné složky, např. `C:\Games\Metin2 Singleplayer` (ne na Plochu ani do Dokumentů synchronizovaných přes OneDrive), a spusť `Serwer\Metin2-Launcher-GUI.bat`.
 4. Když launcher nabídne aktualizaci, zvol **Update everything** (Aktualizovat vše): plný balíček je starší než nejnovější vydání.
@@ -38,7 +38,7 @@ Požadavky, návod krok za krokem a odpovědi na časté otázky najdeš na [mt2
 ## 💬 Komunita a podpora projektu
 
 - **[Web projektu — mt2sp.com](https://mt2sp.com)**: co je to za projekt, instalační návod a FAQ, ve třinácti jazycích.
-- **[Discord server](https://discord.gg/DyCxXdZtnV)**: plný balíček, pomoc, hlášení chyb, nápady a novinky o nových verzích.
+- **[Discord server](https://discord.gg/mt2sp)**: plný balíček, pomoc, hlášení chyb, nápady a novinky o nových verzích.
 - **[Podpora na buycoffee.to](https://buycoffee.to/metin2-playerbots)**: dobrovolné dary pomáhají pokrýt nástroje, testovací server a AI modely, které se používají při vývoji projektu.
 - **[Podpora přes PayPal](https://paypal.me/tieruyt)**: druhá možnost, jak přispět, která funguje i mimo Polsko.
 - **[Podpora na Patreonu](https://www.patreon.com/cw/metin2playerbots)**: třetí možnost, jak projekt podpořit, i jako pravidelná měsíční podpora.
@@ -135,7 +135,7 @@ Verze až do 2.2.16 včetně jsou pod licencí MIT ([LICENSE-MIT.txt](LICENSE-MI
 
 ### Žádosti o odstranění
 
-Pokud jsi držitelem práv (Ymir Interactive, Webzen, Gameforge, autor balíčku serverových souborů nebo kdokoli jiný) a chceš, aby odsud bylo něco staženo, [založ issue](https://github.com/TieruYT/metin2-playerbots/issues) v tomto repozitáři nebo napiš na [Discord projektu](https://discord.gg/DyCxXdZtnV). Stačí uvést soubory nebo vydání. Odstraníme je rychle, bez diskuse a bez nutnosti formálního oznámení DMCA, i když i to je samozřejmě možné.
+Pokud jsi držitelem práv (Ymir Interactive, Webzen, Gameforge, autor balíčku serverových souborů nebo kdokoli jiný) a chceš, aby odsud bylo něco staženo, [založ issue](https://github.com/TieruYT/metin2-playerbots/issues) v tomto repozitáři nebo napiš na [Discord projektu](https://discord.gg/mt2sp). Stačí uvést soubory nebo vydání. Odstraníme je rychle, bez diskuse a bez nutnosti formálního oznámení DMCA, i když i to je samozřejmě možné.
 
 ## 🤝 Poděkování
 

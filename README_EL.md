@@ -3,7 +3,7 @@
 [Polski](README.md) | [English](README_EN.md) | [Deutsch](README_DE.md) | [Français](README_FR.md) | [Español](README_ES.md) | [Italiano](README_IT.md) | [Português](README_PT.md) | [Română](README_RO.md) | [Türkçe](README_TR.md) | [Magyar](README_HU.md) | [Čeština](README_CS.md) | [Nederlands](README_NL.md) | [Dansk](README_DA.md) | [Русский](README_RU.md) | **Ελληνικά** | [العربية](README_AR.md) | [한국어](README_KO.md)
 
 [![Ιστότοπος](https://img.shields.io/badge/%CE%99%CF%83%CF%84%CF%8C%CF%84%CE%BF%CF%80%CE%BF%CF%82-mt2sp.com-2EA44F?style=for-the-badge&logo=firefoxbrowser&logoColor=white)](https://mt2sp.com)
-[![Discord](https://img.shields.io/badge/Discord-%CE%93%CE%AF%CE%BD%CE%B5_%CE%BC%CE%AD%CE%BB%CE%BF%CF%82_%CF%84%CE%B7%CF%82_%CE%BA%CE%BF%CE%B9%CE%BD%CF%8C%CF%84%CE%B7%CF%84%CE%B1%CF%82-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/DyCxXdZtnV)
+[![Discord](https://img.shields.io/badge/Discord-%CE%93%CE%AF%CE%BD%CE%B5_%CE%BC%CE%AD%CE%BB%CE%BF%CF%82_%CF%84%CE%B7%CF%82_%CE%BA%CE%BF%CE%B9%CE%BD%CF%8C%CF%84%CE%B7%CF%84%CE%B1%CF%82-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/mt2sp)
 [![BuyCoffee](https://img.shields.io/badge/BuyCoffee-%CE%A3%CF%84%CE%AE%CF%81%CE%B9%CE%BE%CE%B5_%CF%84%CE%BF_%CE%AD%CF%81%CE%B3%CE%BF-FF813F?style=for-the-badge&logo=coffeescript&logoColor=white)](https://buycoffee.to/metin2-playerbots)
 [![PayPal](https://img.shields.io/badge/PayPal-%CE%9A%CE%AC%CE%BD%CE%B5_%CE%B4%CF%89%CF%81%CE%B5%CE%AC-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/tieruyt)
 [![Patreon](https://img.shields.io/badge/Patreon-%CE%93%CE%AF%CE%BD%CE%B5_%CF%85%CF%80%CE%BF%CF%83%CF%84%CE%B7%CF%81%CE%B9%CE%BA%CF%84%CE%AE%CF%82-FF424D?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/cw/metin2playerbots)
@@ -20,7 +20,7 @@
 
 ## 📥 Πώς να παίξεις
 
-1. Κατέβασε το **πλήρες πακέτο** (server και client σε ένα αρχείο) από τον Discord server του project: [discord.gg/DyCxXdZtnV](https://discord.gg/DyCxXdZtnV).
+1. Κατέβασε το **πλήρες πακέτο** (server και client σε ένα αρχείο) από τον Discord server του project: [discord.gg/mt2sp](https://discord.gg/mt2sp).
 2. Εγκατάστησε το Docker Desktop και περίμενε μέχρι να δείξει «Engine running».
 3. Αποσυμπίεσε το πακέτο σε έναν συνηθισμένο φάκελο, π.χ. `C:\Games\Metin2 Singleplayer` (όχι στην Επιφάνεια εργασίας ή στα Έγγραφα που συγχρονίζει το OneDrive), και τρέξε το `Serwer\Metin2-Launcher-GUI.bat`.
 4. Όταν ο launcher προτείνει ενημέρωση, διάλεξε **Update everything** (ενημέρωση όλων): το πλήρες πακέτο είναι παλαιότερο από την πιο πρόσφατη έκδοση.
@@ -38,7 +38,7 @@
 ## 💬 Κοινότητα & υποστήριξη του project
 
 - **[Ιστότοπος του project — mt2sp.com](https://mt2sp.com)**: τι είναι το project, ο οδηγός εγκατάστασης και οι συχνές ερωτήσεις, σε δεκατρείς γλώσσες.
-- **[Discord server](https://discord.gg/DyCxXdZtnV)**: το πλήρες πακέτο, βοήθεια, αναφορές σφαλμάτων, ιδέες και νέα για καινούριες εκδόσεις.
+- **[Discord server](https://discord.gg/mt2sp)**: το πλήρες πακέτο, βοήθεια, αναφορές σφαλμάτων, ιδέες και νέα για καινούριες εκδόσεις.
 - **[Υποστήριξη στο buycoffee.to](https://buycoffee.to/metin2-playerbots)**: οι εθελοντικές δωρεές βοηθούν να καλυφθούν τα εργαλεία, ο δοκιμαστικός server και τα μοντέλα τεχνητής νοημοσύνης που χρησιμοποιούνται για την ανάπτυξη του project.
 - **[Υποστήριξη μέσω PayPal](https://paypal.me/tieruyt)**: ένας δεύτερος τρόπος δωρεάς, που λειτουργεί και εκτός Πολωνίας.
 - **[Υποστήριξη στο Patreon](https://www.patreon.com/cw/metin2playerbots)**: ένας τρίτος τρόπος να στηρίξεις το project, και με μηνιαία συνδρομή.
@@ -136,7 +136,7 @@ server και ορίζει στους λογαριασμούς `metin2` και `
 
 ### Αιτήματα αφαίρεσης
 
-Αν είσαι κάτοχος δικαιωμάτων (Ymir Interactive, Webzen, Gameforge, ο δημιουργός ενός πακέτου αρχείων server ή οποιοσδήποτε άλλος) και θέλεις να αφαιρεθεί κάτι από εδώ, [άνοιξε ένα issue](https://github.com/TieruYT/metin2-playerbots/issues) σε αυτό το αποθετήριο ή γράψε στο [Discord του project](https://discord.gg/DyCxXdZtnV). Αρκεί να αναφέρεις τα αρχεία ή τις εκδόσεις. Θα τα αφαιρέσουμε άμεσα, χωρίς αντιρρήσεις και χωρίς να χρειάζεται επίσημη ειδοποίηση DMCA, αν και αυτή είναι φυσικά επίσης δυνατή.
+Αν είσαι κάτοχος δικαιωμάτων (Ymir Interactive, Webzen, Gameforge, ο δημιουργός ενός πακέτου αρχείων server ή οποιοσδήποτε άλλος) και θέλεις να αφαιρεθεί κάτι από εδώ, [άνοιξε ένα issue](https://github.com/TieruYT/metin2-playerbots/issues) σε αυτό το αποθετήριο ή γράψε στο [Discord του project](https://discord.gg/mt2sp). Αρκεί να αναφέρεις τα αρχεία ή τις εκδόσεις. Θα τα αφαιρέσουμε άμεσα, χωρίς αντιρρήσεις και χωρίς να χρειάζεται επίσημη ειδοποίηση DMCA, αν και αυτή είναι φυσικά επίσης δυνατή.
 
 ## 🤝 Ευχαριστίες
 

@@ -3,7 +3,7 @@
 [Polski](README.md) | [English](README_EN.md) | [Deutsch](README_DE.md) | [Français](README_FR.md) | [Español](README_ES.md) | [Italiano](README_IT.md) | [Português](README_PT.md) | [Română](README_RO.md) | [Türkçe](README_TR.md) | [Magyar](README_HU.md) | [Čeština](README_CS.md) | [Nederlands](README_NL.md) | [Dansk](README_DA.md) | [Русский](README_RU.md) | [Ελληνικά](README_EL.md) | **العربية** | [한국어](README_KO.md)
 
 [![الموقع](https://img.shields.io/badge/%D8%A7%D9%84%D9%85%D9%88%D9%82%D8%B9-mt2sp.com-2EA44F?style=for-the-badge&logo=firefoxbrowser&logoColor=white)](https://mt2sp.com)
-[![Discord](https://img.shields.io/badge/Discord-%D8%A7%D9%86%D8%B6%D9%85_%D8%A5%D9%84%D9%89_%D8%A7%D9%84%D9%85%D8%AC%D8%AA%D9%85%D8%B9-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/DyCxXdZtnV)
+[![Discord](https://img.shields.io/badge/Discord-%D8%A7%D9%86%D8%B6%D9%85_%D8%A5%D9%84%D9%89_%D8%A7%D9%84%D9%85%D8%AC%D8%AA%D9%85%D8%B9-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/mt2sp)
 [![BuyCoffee](https://img.shields.io/badge/BuyCoffee-%D8%A7%D8%AF%D8%B9%D9%85_%D8%A7%D9%84%D9%85%D8%B4%D8%B1%D9%88%D8%B9-FF813F?style=for-the-badge&logo=coffeescript&logoColor=white)](https://buycoffee.to/metin2-playerbots)
 [![PayPal](https://img.shields.io/badge/PayPal-%D8%AA%D8%A8%D8%B1%D8%B9_%D9%84%D9%84%D9%85%D8%B4%D8%B1%D9%88%D8%B9-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/tieruyt)
 [![Patreon](https://img.shields.io/badge/Patreon-%D9%83%D9%86_%D8%AF%D8%A7%D8%B9%D9%85%D9%8B%D8%A7-FF424D?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/cw/metin2playerbots)
@@ -20,7 +20,7 @@
 
 ## 📥 كيف تبدأ اللعب
 
-1. نزّل **الحزمة الكاملة** (الخادم والعميل في أرشيف واحد) من خادم Discord الخاص بالمشروع: [discord.gg/DyCxXdZtnV](https://discord.gg/DyCxXdZtnV).
+1. نزّل **الحزمة الكاملة** (الخادم والعميل في أرشيف واحد) من خادم Discord الخاص بالمشروع: [discord.gg/mt2sp](https://discord.gg/mt2sp).
 2. ثبّت Docker Desktop وانتظر حتى يظهر «Engine running».
 3. فكّ ضغط الحزمة في مجلد عادي، مثل `C:\Games\Metin2 Singleplayer` (وليس سطح المكتب أو المستندات التي يزامنها OneDrive)، وشغّل `Serwer\Metin2-Launcher-GUI.bat`.
 4. عندما يعرض المشغّل تحديثًا، اختر **Update everything** (تحديث الكل): فالحزمة الكاملة أقدم من أحدث إصدار.
@@ -38,7 +38,7 @@
 ## 💬 المجتمع ودعم المشروع
 
 - **[موقع المشروع — mt2sp.com](https://mt2sp.com)**: ما هو المشروع، ودليل التثبيت، والأسئلة الشائعة، بثلاث عشرة لغة.
-- **[خادم Discord](https://discord.gg/DyCxXdZtnV)**: الحزمة الكاملة، والمساعدة، وبلاغات الأخطاء، والأفكار، وأخبار الإصدارات الجديدة.
+- **[خادم Discord](https://discord.gg/mt2sp)**: الحزمة الكاملة، والمساعدة، وبلاغات الأخطاء، والأفكار، وأخبار الإصدارات الجديدة.
 - **[الدعم عبر buycoffee.to](https://buycoffee.to/metin2-playerbots)**: التبرعات الطوعية تساعد في تغطية تكاليف الأدوات وخادم الاختبار ونماذج الذكاء الاصطناعي المستخدمة في تطوير المشروع.
 - **[الدعم عبر PayPal](https://paypal.me/tieruyt)**: طريقة ثانية للتبرع تعمل أيضًا من خارج بولندا.
 - **[الدعم عبر Patreon](https://www.patreon.com/cw/metin2playerbots)**: طريقة ثالثة لدعم المشروع، ومنها الدعم الشهري.
@@ -135,7 +135,7 @@
 
 ### طلبات الإزالة
 
-إذا كنت صاحب حقوق (Ymir Interactive أو Webzen أو Gameforge أو مؤلف حزمة ملفات خادم أو أي جهة أخرى) وتريد إزالة شيء من هنا، [افتح issue](https://github.com/TieruYT/metin2-playerbots/issues) في هذا المستودع أو اكتب على [Discord المشروع](https://discord.gg/DyCxXdZtnV). يكفي أن تذكر الملفات أو الإصدارات. سنزيلها فورًا، دون جدال ودون الحاجة إلى إشعار DMCA رسمي، وإن كان ذلك ممكنًا أيضًا بطبيعة الحال.
+إذا كنت صاحب حقوق (Ymir Interactive أو Webzen أو Gameforge أو مؤلف حزمة ملفات خادم أو أي جهة أخرى) وتريد إزالة شيء من هنا، [افتح issue](https://github.com/TieruYT/metin2-playerbots/issues) في هذا المستودع أو اكتب على [Discord المشروع](https://discord.gg/mt2sp). يكفي أن تذكر الملفات أو الإصدارات. سنزيلها فورًا، دون جدال ودون الحاجة إلى إشعار DMCA رسمي، وإن كان ذلك ممكنًا أيضًا بطبيعة الحال.
 
 ## 🤝 شكر وتقدير
 

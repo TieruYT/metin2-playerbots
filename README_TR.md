@@ -3,7 +3,7 @@
 [Polski](README.md) | [English](README_EN.md) | [Deutsch](README_DE.md) | [Français](README_FR.md) | [Español](README_ES.md) | [Italiano](README_IT.md) | [Português](README_PT.md) | [Română](README_RO.md) | **Türkçe** | [Magyar](README_HU.md) | [Čeština](README_CS.md) | [Nederlands](README_NL.md) | [Dansk](README_DA.md) | [Русский](README_RU.md) | [Ελληνικά](README_EL.md) | [العربية](README_AR.md) | [한국어](README_KO.md)
 
 [![Web Sitesi](https://img.shields.io/badge/Web_Sitesi-mt2sp.com-2EA44F?style=for-the-badge&logo=firefoxbrowser&logoColor=white)](https://mt2sp.com)
-[![Discord](https://img.shields.io/badge/Discord-Topluluğa_katıl-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/DyCxXdZtnV)
+[![Discord](https://img.shields.io/badge/Discord-Topluluğa_katıl-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/mt2sp)
 [![BuyCoffee](https://img.shields.io/badge/BuyCoffee-Bir_kahve_ısmarla-FF813F?style=for-the-badge&logo=coffeescript&logoColor=white)](https://buycoffee.to/metin2-playerbots)
 [![PayPal](https://img.shields.io/badge/PayPal-Ba%C4%9F%C4%B1%C5%9F_yap-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/tieruyt)
 [![Patreon](https://img.shields.io/badge/Patreon-Destek_ol-FF424D?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/cw/metin2playerbots)
@@ -20,7 +20,7 @@ Botlar harici programlar değildir. Sunucu motorunun içinde yapay zekâ tarafı
 
 ## 📥 Nasıl oynanır
 
-1. **Tam paketi** (sunucu ve istemci tek arşivde) projenin Discord sunucusundan indir: [discord.gg/DyCxXdZtnV](https://discord.gg/DyCxXdZtnV).
+1. **Tam paketi** (sunucu ve istemci tek arşivde) projenin Discord sunucusundan indir: [discord.gg/mt2sp](https://discord.gg/mt2sp).
 2. Docker Desktop'ı kur ve „Engine running” yazısını görene kadar bekle.
 3. Paketi sıradan bir klasöre çıkar, örneğin `C:\Oyunlar\Metin2 Singleplayer` (Masaüstüne ya da OneDrive ile eşitlenen Belgeler klasörüne değil) ve `Serwer\Metin2-Launcher-GUI.bat` dosyasını çalıştır.
 4. Launcher güncelleme önerdiğinde **Tümünü güncelle** (Lehçe arayüzde: Aktualizuj wszystko) seçeneğini seç: tam paket en yeni sürümden daha eskidir.
@@ -38,7 +38,7 @@ Sistem gereksinimleri, adım adım kurulum rehberi ve sık sorulan soruların ya
 ## 💬 Topluluk ve projeye destek
 
 - **[Proje sitesi — mt2sp.com](https://mt2sp.com)**: projenin tanıtımı, kurulum rehberi ve SSS; on üç dilde.
-- **[Discord sunucusu](https://discord.gg/DyCxXdZtnV)**: indirilebilir tam paket, yardım, hata bildirimleri, fikirler ve yeni sürüm duyuruları.
+- **[Discord sunucusu](https://discord.gg/mt2sp)**: indirilebilir tam paket, yardım, hata bildirimleri, fikirler ve yeni sürüm duyuruları.
 - **[buycoffee.to üzerinden destek](https://buycoffee.to/metin2-playerbots)**: gönüllü bağışlar; araçların, test sunucusunun ve projenin geliştirilmesinde kullanılan yapay zekâ modellerinin masraflarını karşılamaya yardımcı olur.
 - **[PayPal üzerinden destek](https://paypal.me/tieruyt)**: Polonya dışından da çalışan ikinci bir bağış yolu.
 - **[Patreon üzerinden destek](https://www.patreon.com/cw/metin2playerbots)**: projeyi desteklemenin üçüncü yolu; aylık destek de mümkün.
@@ -134,7 +134,7 @@ eşyalara ve botlara dokunulmaz. Ardından OYNA düğmesine tıkla ve yeniden gi
 
 ### Kaldırma talepleri
 
-Hak sahibiysen (Ymir Interactive, Webzen, Gameforge, bir sunucu dosyası paketinin yazarı ya da başka biri) ve buradaki bir şeyin kaldırılmasını istiyorsan, bu depoda [bir issue aç](https://github.com/TieruYT/metin2-playerbots/issues) ya da [projenin Discord sunucusuna](https://discord.gg/DyCxXdZtnV) yaz. Dosyaları ya da sürümleri belirtmen yeterli. Bunları tartışmadan ve resmî bir DMCA bildirimi gerekmeden hemen kaldırırız; elbette o da mümkündür.
+Hak sahibiysen (Ymir Interactive, Webzen, Gameforge, bir sunucu dosyası paketinin yazarı ya da başka biri) ve buradaki bir şeyin kaldırılmasını istiyorsan, bu depoda [bir issue aç](https://github.com/TieruYT/metin2-playerbots/issues) ya da [projenin Discord sunucusuna](https://discord.gg/mt2sp) yaz. Dosyaları ya da sürümleri belirtmen yeterli. Bunları tartışmadan ve resmî bir DMCA bildirimi gerekmeden hemen kaldırırız; elbette o da mümkündür.
 
 ## 🤝 Teşekkürler
 

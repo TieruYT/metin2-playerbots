@@ -3,7 +3,7 @@
 [Polski](README.md) | [English](README_EN.md) | [Deutsch](README_DE.md) | [Français](README_FR.md) | [Español](README_ES.md) | [Italiano](README_IT.md) | [Português](README_PT.md) | [Română](README_RO.md) | [Türkçe](README_TR.md) | [Magyar](README_HU.md) | [Čeština](README_CS.md) | [Nederlands](README_NL.md) | [Dansk](README_DA.md) | [Русский](README_RU.md) | [Ελληνικά](README_EL.md) | [العربية](README_AR.md) | **한국어**
 
 [![웹사이트](https://img.shields.io/badge/%EC%9B%B9%EC%82%AC%EC%9D%B4%ED%8A%B8-mt2sp.com-2EA44F?style=for-the-badge&logo=firefoxbrowser&logoColor=white)](https://mt2sp.com)
-[![Discord](https://img.shields.io/badge/Discord-%EC%BB%A4%EB%AE%A4%EB%8B%88%ED%8B%B0_%EC%B0%B8%EC%97%AC-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/DyCxXdZtnV)
+[![Discord](https://img.shields.io/badge/Discord-%EC%BB%A4%EB%AE%A4%EB%8B%88%ED%8B%B0_%EC%B0%B8%EC%97%AC-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/mt2sp)
 [![BuyCoffee](https://img.shields.io/badge/BuyCoffee-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8_%ED%9B%84%EC%9B%90-FF813F?style=for-the-badge&logo=coffeescript&logoColor=white)](https://buycoffee.to/metin2-playerbots)
 [![PayPal](https://img.shields.io/badge/PayPal-%ED%9B%84%EC%9B%90%ED%95%98%EA%B8%B0-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/tieruyt)
 [![Patreon](https://img.shields.io/badge/Patreon-%ED%9B%84%EC%9B%90%EC%9E%90_%EB%90%98%EA%B8%B0-FF424D?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/cw/metin2playerbots)
@@ -20,7 +20,7 @@
 
 ## 📥 플레이 방법
 
-1. 프로젝트의 Discord 서버에서 **전체 패키지**(서버와 클라이언트가 하나의 압축 파일에 포함)를 다운로드하세요: [discord.gg/DyCxXdZtnV](https://discord.gg/DyCxXdZtnV).
+1. 프로젝트의 Discord 서버에서 **전체 패키지**(서버와 클라이언트가 하나의 압축 파일에 포함)를 다운로드하세요: [discord.gg/mt2sp](https://discord.gg/mt2sp).
 2. Docker Desktop을 설치하고 "Engine running"이 표시될 때까지 기다리세요.
 3. 패키지를 일반 폴더에 압축 해제하세요. 예: `C:\Games\Metin2 Singleplayer` (OneDrive가 동기화하는 바탕 화면이나 문서 폴더는 피하세요). 그런 다음 `Serwer\Metin2-Launcher-GUI.bat`을 실행하세요.
 4. 런처가 업데이트를 제안하면 **Update everything**(모두 업데이트)을 선택하세요. 전체 패키지는 최신 릴리스보다 오래되었기 때문입니다.
@@ -38,7 +38,7 @@
 ## 💬 커뮤니티 및 프로젝트 후원
 
 - **[프로젝트 웹사이트 — mt2sp.com](https://mt2sp.com)**: 프로젝트 소개, 설치 가이드, FAQ를 13개 언어로 제공합니다.
-- **[Discord 서버](https://discord.gg/DyCxXdZtnV)**: 전체 패키지, 도움말, 버그 신고, 아이디어, 새 버전 소식.
+- **[Discord 서버](https://discord.gg/mt2sp)**: 전체 패키지, 도움말, 버그 신고, 아이디어, 새 버전 소식.
 - **[buycoffee.to에서 후원하기](https://buycoffee.to/metin2-playerbots)**: 자발적인 후원은 프로젝트 개발에 쓰이는 도구, 테스트 서버, AI 모델 비용을 충당하는 데 도움이 됩니다.
 - **[PayPal로 후원하기](https://paypal.me/tieruyt)**: 폴란드 밖에서도 사용할 수 있는 두 번째 후원 방법입니다.
 - **[Patreon에서 후원하기](https://www.patreon.com/cw/metin2playerbots)**: 프로젝트를 후원하는 세 번째 방법으로, 매월 정기 후원도 가능합니다.
@@ -135,7 +135,7 @@
 
 ### 삭제 요청
 
-권리 보유자(Ymir Interactive, Webzen, Gameforge, 서버 파일 패키지의 제작자 또는 그 밖의 누구든)로서 여기 있는 무언가의 삭제를 원하신다면, 이 저장소에 [issue를 열거나](https://github.com/TieruYT/metin2-playerbots/issues) [프로젝트의 Discord](https://discord.gg/DyCxXdZtnV)에 글을 남겨 주세요. 파일이나 릴리스를 알려 주시는 것으로 충분합니다. 이의 없이, 공식 DMCA 통지 없이도 신속하게 삭제하겠습니다. 물론 DMCA 통지도 가능합니다.
+권리 보유자(Ymir Interactive, Webzen, Gameforge, 서버 파일 패키지의 제작자 또는 그 밖의 누구든)로서 여기 있는 무언가의 삭제를 원하신다면, 이 저장소에 [issue를 열거나](https://github.com/TieruYT/metin2-playerbots/issues) [프로젝트의 Discord](https://discord.gg/mt2sp)에 글을 남겨 주세요. 파일이나 릴리스를 알려 주시는 것으로 충분합니다. 이의 없이, 공식 DMCA 통지 없이도 신속하게 삭제하겠습니다. 물론 DMCA 통지도 가능합니다.
 
 ## 🤝 감사의 말
 
