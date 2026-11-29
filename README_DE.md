@@ -6,6 +6,7 @@
 [![Discord](https://img.shields.io/badge/Discord-Community_beitreten-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/DyCxXdZtnV)
 [![BuyCoffee](https://img.shields.io/badge/BuyCoffee-Spendier_einen_Kaffee-FF813F?style=for-the-badge&logo=coffeescript&logoColor=white)](https://buycoffee.to/metin2-playerbots)
 [![PayPal](https://img.shields.io/badge/PayPal-Spenden-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/tieruyt)
+[![Patreon](https://img.shields.io/badge/Patreon-Werde_Patron-FF424D?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/cw/metin2playerbots)
 [![Lizenz](https://img.shields.io/badge/Lizenz-CC_BY--NC--ND_4.0-EF9421?style=for-the-badge&logo=creativecommons&logoColor=white)](https://creativecommons.org/licenses/by-nc-nd/4.0/deed.de)
 
 > Diese Datei ist eine Übersetzung von [README.md](README.md). Bei Abweichungen gilt die polnische Fassung.
@@ -38,10 +39,11 @@ Systemanforderungen, eine Schritt-für-Schritt-Anleitung und Antworten auf häuf
 
 ## 💬 Community und Unterstützung des Projekts
 
-- **[Projektseite — mt2sp.com](https://mt2sp.com)**: Beschreibung des Projekts, Installationsanleitung und FAQ, auf Polnisch, Englisch, Deutsch und Türkisch.
+- **[Projektseite — mt2sp.com](https://mt2sp.com)**: Beschreibung des Projekts, Installationsanleitung und FAQ, in dreizehn Sprachen.
 - **[Discord-Server](https://discord.gg/DyCxXdZtnV)**: das vollständige Paket zum Herunterladen, Hilfe, Fehlermeldungen, Ideen und Informationen über neue Versionen.
 - **[Unterstützung über buycoffee.to](https://buycoffee.to/metin2-playerbots)**: Freiwillige Spenden helfen, die Kosten für die Werkzeuge, den Testserver und die KI-Modelle zu decken, die bei der Entwicklung des Projekts verwendet werden.
 - **[Unterstützung über PayPal](https://paypal.me/tieruyt)**: Eine zweite Möglichkeit zu spenden, die auch außerhalb Polens funktioniert.
+- **[Unterstützung über Patreon](https://www.patreon.com/cw/metin2playerbots)**: Eine dritte Möglichkeit, das Projekt zu unterstützen, auch als monatliche Mitgliedschaft.
 
 <a href="https://buycoffee.to/metin2-playerbots" target="_blank"><img src="https://buycoffee.to/btn/buycoffeeto-btn-primary.svg" style="height: 42px;" alt="Spendier einen Kaffee über buycoffee.to"></a>
 
@@ -56,23 +58,24 @@ Jede Form der Unterstützung hilft, eine immer lebendigere Metin2-Welt zu schaff
 - 🧠 **Persönlichkeiten**: Iwakuras Persönlichkeitssystem mit Stimmungen. Bots sind mal Grinder, Eroberer, Glücksspieler, Perfektionisten, Händler, Begleiter, Söldner oder Metinstein-Dropper, und manchmal taucht eine seltene Persönlichkeit auf.
 - 🛡️ **Gilden, Kriege und Raids**: Die Bots gründen Gilden nach ihrer Stärke, führen Gildenkriege in Runden auf der Gildenkarte (auch gegen Gilden von Spielern), ziehen als ganze Gilde in den Dämonenturm, besiegen gemeinsam die Bosse der Welt und steigen in die Teufelskatakombe hinab, um Azrael zu holen.
 - 🎉 **Events**: Pirat Tanaka, Zuos Metinregen, Sechseckige Truhen aus Metinsteinen und das Halloween-Event „Nacht des Bleichen Mondes“, alle aus dem Panel gestartet. Die Bots ziehen von selbst dorthin in den Kampf.
-- 🏰 **Dungeons und Erweiterungen**: der Seuchen-Dungeon (Level 45-120) und die Schmiede des Jägers mit Waffen für Level 50, beide standardmäßig ausgeschaltet und im Panel einschaltbar, Beran-Setaou und die Snakefield-Beta mit dem Angriffspferd.
+- 🏰 **Dungeons und Erweiterungen**: der Seuchen-Dungeon (Level 45-120) und die Schmiede des Jägers mit Waffen für Level 50, beide standardmäßig ausgeschaltet und im Panel einschaltbar, Beran-Setaou und das Schlangenfeld (ab Level 50) mit seiner Geschichte, täglichen Missionen und dem Angriffspferd.
 - 🏪 **Markt der Bots**: echte Offline-Shops an den Ständen in den Dörfern, Preise aus Iwakuras Preisliste mit Inflation, angepasst an die Nachfrage, und Bots, die an den Ständen aller Reiche einkaufen. Das **Dom Towarowy** (Kaufhaus, im deutschen Client „Flohmarkt“) zeigt in einem Fenster die Angebote aller Shops, schlägt beim Einstellen eines Gegenstands einen Preis vor („Auto cena“ — automatischer Preis) und hat eine Wunschliste, die dir Bescheid gibt, wenn jemand den gesuchten Gegenstand anbietet. Der **ItemShop**, in dem du mit Drachenmünzen bezahlst, die von Metinsteinen und Bossen fallen, hat außerdem das Glücksrad und Blitzauktionen.
 - 🔨 **Charakterentwicklung**: der Schmied mit „Verbessern bis +N“ und Materialien aus dem Sammlerlager, Schriftrollen, Boni, Geiststeine, Drachenstein-Alchemie, Fertigkeitsbücher, Combo bis 30 Punkte, Seelensteine, die Missionen des Biologen, Quests, das Pferd bis zum Schlachtross, Angeln, Bergbau und Kräuterkunde.
-- 💬 **Gespräche**: Die Bots antworten auf Flüstern, handeln über den Chat („Kupię…“ — ich kaufe, „Sprzedam…“ — ich verkaufe), ein Schamane sagt dir, was seine Buffs bringen, und ein gerufener Bot kommt zu dir. Die Bots schreiben in der Sprache des Lesers: Polnisch, Englisch, Deutsch, Französisch, Portugiesisch, Rumänisch oder Türkisch (Englisch für jeden anderen Client).
+- 💬 **Gespräche**: Die Bots antworten auf Flüstern, handeln über den Chat („Kupię…“ — ich kaufe, „Sprzedam…“ — ich verkaufe), ein Schamane sagt dir, was seine Buffs bringen, und ein gerufener Bot kommt zu dir. Die Bots schreiben in der Sprache des Lesers, in jeder der dreizehn Sprachen des Spiels, und auf Englisch, wo eine Übersetzung noch fehlt.
 - 🤝 **Towarzysz (Begleiter)**: dein fester Gefährte in der Gruppe. Er kämpft an deiner Seite, bufft dich und handelt mit dir, seine Ausrüstung und Fertigkeiten stellst du selbst ein. Er hat ein eigenes Lager und eine eigene Alchemie, angelt, tritt einer Gruppe bei, die ein Freund führt („Grupa“ — Gruppe), und kann selbst eine Gruppe führen. Wenn du nicht da bist, spielt er allein („Gra beze mnie“ — Spiel ohne mich): Er liest Bücher, kauft auf dem Markt ein, verbessert beim Schmied, erledigt die Aufgaben des Biologen und Quests und erstattet dir Bericht, wenn du zurückkommst. Du kannst ihn auch wie einen gewöhnlichen Charakter spielen.
 - 🎯 **Auto Łowy (Autojagd)**: automatisches Jagen für den Spieler, mit Aufhebefilter und Angelmodus. In den Welteinstellungen wählst du, ob es für jeden ist oder nach einem Kauf im ItemShop.
-- 🖥️ **Der Spiel-Client**: neun Sprachen (Polnisch, Englisch, Deutsch, Französisch, Spanisch, Italienisch, Portugiesisch, Rumänisch und Türkisch), ein Wiki im Spiel mit Drops, Truhen und Anleitungen, das Community-Fenster, ein Quest-Fenster im GF-Stil und [AUTO]/[AFK]-Markierungen über Spielern.
+- 🖥️ **Der Spiel-Client**: dreizehn Sprachen (Polnisch, Englisch, Deutsch, Französisch, Spanisch, Italienisch, Portugiesisch, Rumänisch, Türkisch, Tschechisch, Ungarisch, Niederländisch und Dänisch), ein Wiki im Spiel mit Drops, Truhen und Anleitungen, das Community-Fenster, ein Quest-Fenster im GF-Stil und [AUTO]/[AFK]-Markierungen über Spielern.
 - 🎛️ **Panels und Launcher**: zwei Web-Panels mit Live-Weltkarte, Ranglisten, der Ausrüstung der Bots, Reglern für das Verhalten der KI, zeitgesteuerten Events, Respawn-Zeiten der Bosse und einem Datenbank-Editor; ein Launcher mit Updates, Weltsicherung, Schwierigkeitsgrad, zusätzlichen Kanälen, COOP (mit Freunden in deiner Welt spielen, kostenlos) und Server auf einem VPS.
 - 💾 **Dauerhafte Welt**: Jeder Bot hat ein eigenes Konto und einen eigenen Charakter in der MariaDB-Datenbank, deshalb bleiben Level, Gegenstände und Yang nach einem Neustart erhalten.
 
-## 🆕 Neu hinzugekommen (Versionen 2.2.140–2.2.146)
+## 🆕 Neu hinzugekommen (Versionen 2.2.147–2.2.164)
 
-- Der **Towarzysz** entwickelt sich weiter, während du weg bist, kann eine Gruppe führen und angelt auf eine ganz neue Art, mit Ködern und einer Übersicht über den Fang.
-- **Combo** hat 30 Punkte, und seine drei Bücher fallen von Monstern.
-- Das **Dom Towarowy** hat eine Wunschliste, und neue Schriftrollen, Verbesserungsmaterialien und Bücher an den Ständen der Bots warten zuerst auf Spieler.
-- **Der Schmied** verbessert automatisch bis zum gewählten Plus; neu sind auch das Community-Fenster, das Quest-Fenster und die Kräuterkunde-Anleitungen im Wiki.
-- **Die Bots** liefern sich Übungskämpfe in den Dörfern, zerschlagen als Dropper Metinsteine, wählen vernünftiger aus, wo sie kämpfen, und verhalten sich neben Spielern fairer.
+- Das **Schlangenfeld** ist neu aufgebaut: eine Karte mit Mauern und Toren, die Geschichte, Ränge und täglichen Missionen der Grünen Fänge, neue Monster der Wüste und neue Bosse, und die Bots spielen dort zusammen mit den Spielern.
+- **Der Bogenschütze zu Pferd** schießt in der Bewegung, trifft mehrere Monster auf einmal und stößt sie zurück.
+- **Die Bots** schließen Quests ab, jagen in Gruppen, ziehen gemeinsam in die schwereren Affen-Dungeons und laufen wie ein Spieler zu den Bossen, und ein Server mit vielen Bots braucht weniger Prozessorleistung.
+- **Der Markt der Bots** bietet ungefähr so viel an, wie sich wirklich verkauft, und der **Towarzysz** verkauft die Gegenstände, die du für ihn markierst, und verbessert beim Schmied im Dämonenturm.
+- Im **Panel** erstellst du eigene Bots, setzt die Bots zurück, ohne deine Charaktere zu verlieren, änderst Drops und Angeln und legst fest, ab welchem Level man jede Karte betreten kann.
+- **Neue Spielsprachen**: Tschechisch, Ungarisch, Niederländisch und Dänisch.
 - Die vollständige Liste der Änderungen steht in [CHANGELOG.md](CHANGELOG.md).
 
 ## ⌨️ Tastenkürzel im Spiel
@@ -146,7 +149,7 @@ Wenn du Rechteinhaber bist (Ymir Interactive, Webzen, Gameforge, der Autor eines
 - **Tyrion**: die Suche nach einem bestimmten Gegenstand in den Offline-Shops, das Halloween-Event sowie die deutsche, französische, portugiesische und rumänische Übersetzung.
 - **Uxìĕ [DSO]**: das Dom Towarowy, der Tapferkeitsumhang, der Monster vom ganzen Bildschirm anzieht, und das Seitenpanel des Inventars.
 - **Gibon**: die Vorschau auf den Inhalt von Truhen und den Drop von Monstern.
-- **Kiciamol**: das Leben des Ziels auf der Leiste (auch das eines Spielers im Kampf), das GM-Panel unter F9, das Wiki im Spiel mit Anleitungen, das Glücksrad, die Sechseckigen Truhen, Combo bis 30 Punkte und die Snakefield-Beta.
+- **Kiciamol**: das Leben des Ziels auf der Leiste (auch das eines Spielers im Kampf), das GM-Panel unter F9, das Wiki im Spiel mit Anleitungen, das Glücksrad, die Sechseckigen Truhen, Combo bis 30 Punkte und das Schlangenfeld.
 - **NerrVoVy**: der Seuchen-Dungeon, die Schmiede des Jägers, das Quest-Fenster im GF-Stil, die Blitzauktionen im ItemShop, die Bonusvorschau des Ziels und die Reichsflaggen im Chat.
 - **Said (saido_0)**: die türkische Übersetzung und der Pfad des Kräuterkundigen.
 - **blasty**: der Bonus-Umschalter.

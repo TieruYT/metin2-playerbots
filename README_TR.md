@@ -6,6 +6,7 @@
 [![Discord](https://img.shields.io/badge/Discord-Topluluğa_katıl-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/DyCxXdZtnV)
 [![BuyCoffee](https://img.shields.io/badge/BuyCoffee-Bir_kahve_ısmarla-FF813F?style=for-the-badge&logo=coffeescript&logoColor=white)](https://buycoffee.to/metin2-playerbots)
 [![PayPal](https://img.shields.io/badge/PayPal-Ba%C4%9F%C4%B1%C5%9F_yap-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/tieruyt)
+[![Patreon](https://img.shields.io/badge/Patreon-Destek_ol-FF424D?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/cw/metin2playerbots)
 [![Lisans](https://img.shields.io/badge/Lisans-CC_BY--NC--ND_4.0-EF9421?style=for-the-badge&logo=creativecommons&logoColor=white)](https://creativecommons.org/licenses/by-nc-nd/4.0/deed.tr)
 
 > Bu dosya [README.md](README.md) dosyasının Türkçe çevirisidir. Aralarında bir fark olursa Lehçe sürüm geçerlidir. Launcher düğmeleri, launcher'ın Türkçe arayüzündeki adlarıyla yazılmıştır; ilk geçtikleri yerde Lehçe arayüzdeki adları da parantez içinde verilmiştir.
@@ -36,10 +37,11 @@ Sistem gereksinimleri, adım adım kurulum rehberi ve sık sorulan soruların ya
 
 ## 💬 Topluluk ve projeye destek
 
-- **[Proje sitesi — mt2sp.com](https://mt2sp.com)**: projenin tanıtımı, kurulum rehberi ve SSS; Lehçe, İngilizce, Almanca ve Türkçe.
+- **[Proje sitesi — mt2sp.com](https://mt2sp.com)**: projenin tanıtımı, kurulum rehberi ve SSS; on üç dilde.
 - **[Discord sunucusu](https://discord.gg/DyCxXdZtnV)**: indirilebilir tam paket, yardım, hata bildirimleri, fikirler ve yeni sürüm duyuruları.
 - **[buycoffee.to üzerinden destek](https://buycoffee.to/metin2-playerbots)**: gönüllü bağışlar; araçların, test sunucusunun ve projenin geliştirilmesinde kullanılan yapay zekâ modellerinin masraflarını karşılamaya yardımcı olur.
 - **[PayPal üzerinden destek](https://paypal.me/tieruyt)**: Polonya dışından da çalışan ikinci bir bağış yolu.
+- **[Patreon üzerinden destek](https://www.patreon.com/cw/metin2playerbots)**: projeyi desteklemenin üçüncü yolu; aylık destek de mümkün.
 
 <a href="https://buycoffee.to/metin2-playerbots" target="_blank"><img src="https://buycoffee.to/btn/buycoffeeto-btn-primary.svg" style="height: 42px;" alt="buycoffee.to üzerinden bir kahve ısmarla"></a>
 
@@ -54,23 +56,24 @@ Testler, hata bildirimleri, fikirler ve bağışlar: her türlü destek giderek 
 - 🧠 **Kişilikler**: Iwakura'nın ruh hâllerini de içeren kişilik sistemi. Botlar Grinder (kasıcı), Fatih, Kumarbaz, Mükemmeliyetçi, Tüccar, yoldaş, paralı asker ya da Metin Taşı dropçusu olabilir; arada bir de nadir bir kişilik çıkar.
 - 🛡️ **Loncalar, savaşlar ve baskınlar**: botlar güçlerine göre lonca kurar, lonca haritasında raunt usulü lonca savaşları yapar (oyuncuların loncalarına karşı da), tüm loncayla Şeytan Kulesi'ne çıkar, dünya bosslarını birlikte keser ve Azrail için Şeytan Katakombu'na iner.
 - 🎉 **Etkinlikler**: Korsan Tanaka, Zuo'nun Metin yağmuru, Metin Taşlarından düşen Altıgen Sandıklar ve „Soluk Ay Gecesi” Cadılar Bayramı etkinliği; hepsi panelden başlatılır. Botlar da bu etkinliklere kendiliğinden savaşmaya gider.
-- 🏰 **Zindanlar ve eklentiler**: Veba Zindanı (45-120. seviyeler) ve 50. seviye silahlarıyla Avcı Demirhanesi (ikisi de varsayılan olarak kapalıdır ve panelden açılır), Beran-Setaou ve saldırı atıyla birlikte Snakefield betası.
+- 🏰 **Zindanlar ve eklentiler**: Veba Zindanı (45-120. seviyeler) ve 50. seviye silahlarıyla Avcı Demirhanesi (ikisi de varsayılan olarak kapalıdır ve panelden açılır), Beran-Setaou ve hikâyesi, günlük görevleri ve saldırı atıyla Yılan Vadisi (50. seviyeden itibaren).
 - 🏪 **Bot pazarı**: köylerdeki tezgâhlarda gerçek çevrimdışı dükkânlar (offline shop), Iwakura'nın enflasyonlu ve talebe göre ayarlanan fiyat listesinden gelen fiyatlar ve tüm krallıkların tezgâhlarından alışveriş yapan botlar. **Dom Towarowy** (Büyük Mağaza) tüm dükkânların tekliflerini tek pencerede gösterir, bir eşyayı satışa koyarken fiyat önerir („Auto cena” — otomatik fiyat) ve aradığın eşyayı biri satışa koyduğunda sana haber veren bir istek listesi sunar. Metin taşlarından ve bosslardan düşen Ejderha Paralarıyla ödeme yapılan **ItemShop**'ta ayrıca Şans Çarkı ve flaş açık artırmalar da var.
 - 🔨 **Karakter gelişimi**: „+N'ye kadar yükselt” seçeneği ve koleksiyoncu deposundan alınan malzemelerle Demirci, yükseltme kâğıtları, bonuslar, ruh taşları, Ejderha Taşı Simyası, beceri kitapları, 30 puana kadar Kombo, eşyalara takılan taşlar (Spirit Stones), Biyolog görevleri, görevler (quest), savaş atına kadar at, balıkçılık, madencilik ve şifalı bitki toplama.
-- 💬 **Sohbetler**: botlar fısıltılara yanıt verir, sohbet üzerinden ticaret yapar („Kupię…” — alırım, „Sprzedam…” — satarım), Şaman bufflarının ne işe yaradığını söyler, çağırdığın bot yanına gelir. Botlar okuyucunun dilinde yazar: Lehçe, İngilizce, Almanca, Fransızca, Portekizce, Rumence veya Türkçe (diğer tüm istemcilerde İngilizce).
+- 💬 **Sohbetler**: botlar fısıltılara yanıt verir, sohbet üzerinden ticaret yapar („Kupię…” — alırım, „Sprzedam…” — satarım), Şaman bufflarının ne işe yaradığını söyler, çağırdığın bot yanına gelir. Botlar okuyucunun dilinde, oyunun on üç dilinin her birinde yazar; çevirisi henüz olmayan yerlerde İngilizce yazar.
 - 🤝 **Towarzysz (Yoldaş)**: gruptaki kalıcı yol arkadaşın. Yanında savaşır, seni bufflar, seninle ticaret yapar; ekipmanını ve becerilerini sen ayarlarsın. Kendi deposu ve Simyası vardır, balık tutar, bir arkadaşının lideri olduğu gruba katılır („Grupa” — Grup) ve kendisi de grup liderliği yapabilir. Sen yokken kendi başına oynar („Gra beze mnie” — Bensiz oyna): kitap okur, pazardan alışveriş yapar, Demirci'de yükseltme yapar, Biyolog görevlerini ve diğer görevleri yapar, döndüğünde de sana neler yaptığını anlatır. Onu sıradan bir karakter gibi de oynayabilirsin.
 - 🎯 **Auto Łowy (Otomatik Av)**: oyuncu için otomatik avlanma; toplama filtresi ve balıkçılık modu da var. Dünya ayarlarından herkese açık mı olacağını, yoksa ItemShop'tan satın alınarak mı kullanılacağını seçersin.
-- 🖥️ **Oyun istemcisi**: dokuz dil (Lehçe, İngilizce, Almanca, Fransızca, İspanyolca, İtalyanca, Portekizce, Rumence ve Türkçe), dropları, sandıkları ve rehberleri içeren oyun içi Wiki, Topluluk penceresi, GF tarzı görev penceresi ve oyuncuların üstünde [AUTO]/[AFK] işaretleri.
+- 🖥️ **Oyun istemcisi**: on üç dil (Lehçe, İngilizce, Almanca, Fransızca, İspanyolca, İtalyanca, Portekizce, Rumence, Türkçe, Çekçe, Macarca, Felemenkçe ve Danca), dropları, sandıkları ve rehberleri içeren oyun içi Wiki, Topluluk penceresi, GF tarzı görev penceresi ve oyuncuların üstünde [AUTO]/[AFK] işaretleri.
 - 🎛️ **Paneller ve launcher**: canlı dünya haritası, sıralamalar, botların ekipmanı, yapay zekâ davranış kaydırıcıları, zamanlı etkinlikler, bossların yeniden doğma süreleri ve veritabanı düzenleyicisi içeren iki web paneli; güncellemeler, dünya yedeği, zorluk seviyesi, ek kanallar, COOP (arkadaşlarınla kendi dünyanda ücretsiz oyun) ve VPS'te sunucu sunan bir launcher.
 - 💾 **Kalıcı dünya**: her botun MariaDB veritabanında kendi hesabı ve karakteri vardır; bu yüzden seviye, eşyalar ve yang yeniden başlatmadan sonra da korunur.
 
-## 🆕 Son eklenenler (2.2.140–2.2.146 sürümleri)
+## 🆕 Son eklenenler (2.2.147–2.2.164 sürümleri)
 
-- **Towarzysz** sen yokken kendi kendine gelişir, grup liderliği yapabilir ve yemler ile avın özetiyle birlikte bambaşka bir şekilde balık tutar.
-- **Kombo** artık 30 puan ve üç kitabı canavarlardan düşüyor.
-- **Dom Towarowy**'nin bir istek listesi var; botların tezgâhlarına konan yeni kâğıtlar, yükseltme malzemeleri ve kitaplar önce oyuncuları bekler.
-- **Demirci** seçtiğin artıya kadar otomatik yükseltme yapar; Topluluk penceresi, görev penceresi ve Wiki'deki şifalı bitki rehberleri de yeni.
-- **Botlar** köylerde idman düellosu yapar, dropçu olarak Metin Taşı keser, nerede savaşacaklarını daha akıllıca seçer ve oyuncuların yanında daha adil davranır.
+- **Yılan Vadisi** baştan kuruldu: surları ve kapıları olan bir harita, Yeşil Dişler'in hikâyesi, rütbeleri ve günlük görevleri, yeni çöl canavarları ve bosslar; botlar orada oyuncularla birlikte oynar.
+- **Atlı okçu** hareket halindeyken ok atar, aynı anda birkaç canavarı vurur ve onları geri iter.
+- **Botlar** görevleri tamamlar, grup halinde avlanır, daha zor Maymun Zindanlarına birlikte gider ve bosslara bir oyuncu gibi yürüyerek ulaşır; çok botlu bir sunucu daha az işlemci kullanır.
+- **Bot pazarı** aşağı yukarı gerçekten satılan kadar mal koyar; **Towarzysz** işaretlediğin eşyaları satar ve Şeytan Kulesi'ndeki Demirci'de yükseltme yapar.
+- **Panelde** kendi botlarını oluşturabilir, karakterlerini kaybetmeden botları sıfırlayabilir, dropları ve balık tutmayı değiştirebilir ve her haritaya giriş seviyesini ayarlayabilirsin.
+- **Yeni oyun dilleri**: Çekçe, Macarca, Felemenkçe ve Danca.
 - Değişikliklerin tam listesi [CHANGELOG.md](CHANGELOG.md) dosyasındadır.
 
 ## ⌨️ Oyun içi kısayollar
@@ -144,7 +147,7 @@ Hak sahibiysen (Ymir Interactive, Webzen, Gameforge, bir sunucu dosyası paketin
 - **Tyrion**: çevrimdışı dükkânlarda belirli bir eşyayı arama, Cadılar Bayramı etkinliği ve Almanca, Fransızca, Portekizce ve Rumence çeviriler.
 - **Uxìĕ [DSO]**: Dom Towarowy, tüm ekrandaki canavarları çeken Cesaret Pelerini ve envanterin yan paneli.
 - **Gibon**: sandık içeriği ve canavar dropu önizlemesi.
-- **Kiciamol**: hedefin canının çubukta gösterilmesi (savaştaki oyuncular dahil), F9 GM paneli, rehberli oyun içi Wiki, Şans Çarkı, Altıgen Sandıklar, 30 puana kadar Kombo ve Snakefield betası.
+- **Kiciamol**: hedefin canının çubukta gösterilmesi (savaştaki oyuncular dahil), F9 GM paneli, rehberli oyun içi Wiki, Şans Çarkı, Altıgen Sandıklar, 30 puana kadar Kombo ve Yılan Vadisi.
 - **NerrVoVy**: Veba Zindanı, Avcı Demirhanesi, GF tarzı görev penceresi, ItemShop'un flaş açık artırmaları, hedefin bonus önizlemesi ve sohbetteki krallık bayrakları.
 - **Said (saido_0)**: Türkçe çeviri ve Bitkicinin Yolu.
 - **blasty**: bonus değiştirici.

@@ -6,6 +6,7 @@
 [![Discord](https://img.shields.io/badge/Discord-Entra_na_comunidade-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/DyCxXdZtnV)
 [![BuyCoffee](https://img.shields.io/badge/BuyCoffee-Oferece_um_café-FF813F?style=for-the-badge&logo=coffeescript&logoColor=white)](https://buycoffee.to/metin2-playerbots)
 [![PayPal](https://img.shields.io/badge/PayPal-Faz_um_donativo-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/tieruyt)
+[![Patreon](https://img.shields.io/badge/Patreon-Torna--te_patrono-FF424D?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/cw/metin2playerbots)
 [![Licença](https://img.shields.io/badge/Licença-CC_BY--NC--ND_4.0-EF9421?style=for-the-badge&logo=creativecommons&logoColor=white)](https://creativecommons.org/licenses/by-nc-nd/4.0/deed.pt)
 
 > Este ficheiro é uma tradução de [README.md](README.md). Em caso de diferenças, prevalece a versão polaca.
@@ -38,10 +39,11 @@ Os requisitos, as instruções passo a passo e as respostas às perguntas freque
 
 ## 💬 Comunidade e apoio ao projeto
 
-- **[Site do projeto — mt2sp.com](https://mt2sp.com)**: descrição do projeto, instruções de instalação e FAQ, em polaco, inglês, alemão e turco.
+- **[Site do projeto — mt2sp.com](https://mt2sp.com)**: descrição do projeto, instruções de instalação e FAQ, em treze idiomas.
 - **[Servidor de Discord](https://discord.gg/DyCxXdZtnV)**: o pacote completo para descarregar, ajuda, comunicação de erros, ideias e informações sobre novas versões.
 - **[Apoio no buycoffee.to](https://buycoffee.to/metin2-playerbots)**: os donativos voluntários ajudam a cobrir os custos das ferramentas, do servidor de testes e dos modelos de IA usados no desenvolvimento do projeto.
 - **[Apoio por PayPal](https://paypal.me/tieruyt)**: uma segunda forma de fazer um donativo, que também funciona fora da Polónia.
+- **[Apoio no Patreon](https://www.patreon.com/cw/metin2playerbots)**: uma terceira forma de apoiar o projeto, também como apoio mensal.
 
 <a href="https://buycoffee.to/metin2-playerbots" target="_blank"><img src="https://buycoffee.to/btn/buycoffeeto-btn-primary.svg" style="height: 42px;" alt="Oferece um café no buycoffee.to"></a>
 
@@ -56,23 +58,24 @@ Qualquer forma de apoio ajuda a criar um mundo de Metin2 cada vez mais vivo: tes
 - 🧠 **Personalidades**: o sistema de personalidades de Iwakura, com estados de espírito. Os bots podem ser Grinders, Conquistadores, Apostadores, Perfeccionistas, Comerciantes, companheiros, mercenários ou droppers de pedras Metin, e de vez em quando aparece uma personalidade rara.
 - 🛡️ **Guildas, guerras e raids**: os bots fundam guildas de acordo com a sua força, travam guerras de guilda por rondas no mapa da guilda (também contra guildas de jogadores), partem com a guilda inteira para a Torre dos Demónios, derrotam juntos os bosses do mundo e descem às Catacumbas do Diabo atrás de Azrael.
 - 🎉 **Eventos**: o Pirata Tanaka, a chuva de Metins de Zuo, os Baús Hexagonais das pedras Metin e o evento de Halloween “Noite da Lua Pálida”, todos iniciados a partir do painel. Os bots vão sozinhos para lá combater.
-- 🏰 **Masmorras e extras**: a Masmorra da Peste (níveis 45-120) e a Forja do Caçador com armas para o nível 50, ambas desligadas por predefinição e ativadas no painel, Beran-Setaou e a beta do Snakefield com o cavalo de assalto.
+- 🏰 **Masmorras e extras**: a Masmorra da Peste (níveis 45-120) e a Forja do Caçador com armas para o nível 50, ambas desligadas por predefinição e ativadas no painel, Beran-Setaou e o Campo das Serpentes (a partir do nível 50) com a sua história, missões diárias e o cavalo de assalto.
 - 🏪 **Mercado dos bots**: verdadeiras lojas offline nas bancas das aldeias, preços da tabela de preços de Iwakura com inflação, ajustados pela procura, e bots que compram nas bancas de todos os reinos. O **Dom Towarowy** (grandes armazéns; no cliente português “Feira da ladra”) mostra numa só janela as ofertas de todas as lojas, sugere um preço quando pões um item à venda (“Auto cena” — preço automático) e tem uma lista de desejos que te avisa quando alguém põe à venda o item que procuras. A **ItemShop**, paga com Moedas do Dragão que caem das pedras Metin e dos bosses, tem também a Roda da Sorte e leilões relâmpago.
 - 🔨 **Desenvolvimento da personagem**: o Ferreiro com “Melhorar até +N” e materiais tirados do armazém do colecionador, os pergaminhos, bónus, pedras espirituais, a Alquimia das Pedras do Dragão, livros de habilidade, o Combo até 30 pontos, Pedras de alma, as missões do Biólogo, quests, o cavalo até ao cavalo de batalha, a pesca, a mineração e a herborística.
-- 💬 **Conversas**: os bots respondem a sussurros, negoceiam pelo chat (“Kupię…” — compro, “Sprzedam…” — vendo), o Xamã diz-te o que dão os seus buffs, e um bot chamado vem ter contigo. Os bots escrevem na língua de quem lê: polaco, inglês, alemão, francês, português, romeno ou turco (inglês para qualquer outro cliente).
+- 💬 **Conversas**: os bots respondem a sussurros, negoceiam pelo chat (“Kupię…” — compro, “Sprzedam…” — vendo), o Xamã diz-te o que dão os seus buffs, e um bot chamado vem ter contigo. Os bots escrevem na língua de quem lê, em cada um dos treze idiomas do jogo, e em inglês onde ainda falta uma tradução.
 - 🤝 **Towarzysz (Companheiro)**: o teu parceiro permanente no grupo. Luta ao teu lado, dá-te buffs, negoceia contigo, e és tu quem define o seu equipamento e as suas habilidades. Tem o seu próprio armazém e a sua própria Alquimia, pesca, entra num grupo liderado por um amigo (“Grupa” — Grupo) e pode ele próprio liderar um grupo. Quando não estás, joga sozinho (“Gra beze mnie” — Joga sem mim): lê livros, faz compras no mercado, melhora itens no Ferreiro, faz as missões do Biólogo e quests, e conta-te tudo quando voltas. Também o podes jogar como uma personagem normal.
 - 🎯 **Auto Łowy (Caça auto)**: caça automática para o jogador, com filtro de recolha e modo de pesca. Nas definições do mundo escolhes se é para todos ou se é comprada na ItemShop.
-- 🖥️ **O cliente do jogo**: nove idiomas (polaco, inglês, alemão, francês, espanhol, italiano, português, romeno e turco), uma Wiki no jogo com drops, baús e guias, a janela Comunidade, uma janela de missões ao estilo GF e marcadores [AUTO]/[AFK] por cima dos jogadores.
+- 🖥️ **O cliente do jogo**: treze idiomas (polaco, inglês, alemão, francês, espanhol, italiano, português, romeno, turco, checo, húngaro, neerlandês e dinamarquês), uma Wiki no jogo com drops, baús e guias, a janela Comunidade, uma janela de missões ao estilo GF e marcadores [AUTO]/[AFK] por cima dos jogadores.
 - 🎛️ **Painéis e launcher**: dois painéis web com o mapa do mundo em tempo real, classificações, o equipamento dos bots, controlos deslizantes do comportamento da IA, eventos programados, tempos de respawn dos bosses e um editor da base de dados; um launcher com atualizações, cópia de segurança do mundo, nível de dificuldade, canais extra, COOP (jogar com amigos no teu mundo, de graça) e servidor num VPS.
 - 💾 **Mundo persistente**: cada bot tem a sua própria conta e personagem na base de dados MariaDB, por isso o nível, os itens e o yang mantêm-se depois de um reinício.
 
-## 🆕 Novidades recentes (versões 2.2.140–2.2.146)
+## 🆕 Novidades recentes (versões 2.2.147–2.2.164)
 
-- O **Towarzysz** evolui sozinho enquanto não estás, pode liderar um grupo e pesca de uma forma totalmente nova, com iscos e um resumo da pescaria.
-- O **Combo** tem 30 pontos, e os seus três livros caem dos monstros.
-- O **Dom Towarowy** tem uma lista de desejos, e os novos pergaminhos, materiais de melhoria e livros nas bancas dos bots esperam primeiro pelos jogadores.
-- **O Ferreiro** melhora automaticamente até ao + que escolheres; a janela Comunidade, a janela de missões e os guias de herborística na Wiki também são novos.
-- **Os bots** fazem combates de treino nas aldeias, partem pedras Metin como droppers, escolhem com mais critério onde combater e comportam-se de forma mais justa ao lado dos jogadores.
+- O **Campo das Serpentes** foi reconstruído: um mapa com muralhas e portões, a história, as patentes e as missões diárias das Presas Verdes, novos monstros do deserto e novos bosses, e os bots jogam lá ao lado dos jogadores.
+- **O arqueiro a cavalo** dispara em movimento, acerta vários monstros de uma vez e empurra-os para trás.
+- **Os bots** concluem missões, caçam em grupo, vão juntos às Masmorras dos Macacos mais difíceis e chegam aos bosses a pé, como um jogador, e um servidor com muitos bots gasta menos processador.
+- **O mercado dos bots** põe à venda mais ou menos o que realmente se vende, e o **Towarzysz** vende os itens que lhe marcares e melhora no Ferreiro da Torre dos Demónios.
+- No **painel** podes criar os teus próprios bots, reiniciar os bots sem perder as tuas personagens, mudar os drops e a pesca e definir o nível necessário para entrar em cada mapa.
+- **Novos idiomas do jogo**: checo, húngaro, neerlandês e dinamarquês.
 - A lista completa de alterações está em [CHANGELOG.md](CHANGELOG.md).
 
 ## ⌨️ Atalhos no jogo
@@ -146,7 +149,7 @@ Se és titular de direitos (Ymir Interactive, Webzen, Gameforge, o autor de um p
 - **Tyrion**: a pesquisa de um item concreto nas lojas offline, o evento de Halloween e as traduções para alemão, francês, português e romeno.
 - **Uxìĕ [DSO]**: o Dom Towarowy, a Capa da bravura, que atrai os monstros de todo o ecrã, e o painel lateral do inventário.
 - **Gibon**: a pré-visualização do conteúdo dos baús e do drop dos monstros.
-- **Kiciamol**: a vida do alvo na barra (também a de um jogador em combate), o painel de GM no F9, a Wiki no jogo com guias, a Roda da Sorte, os Baús Hexagonais, o Combo até 30 pontos e a beta do Snakefield.
+- **Kiciamol**: a vida do alvo na barra (também a de um jogador em combate), o painel de GM no F9, a Wiki no jogo com guias, a Roda da Sorte, os Baús Hexagonais, o Combo até 30 pontos e o Campo das Serpentes.
 - **NerrVoVy**: a Masmorra da Peste, a Forja do Caçador, a janela de missões ao estilo GF, os leilões relâmpago da ItemShop, a pré-visualização dos bónus do alvo e as bandeiras dos reinos no chat.
 - **Said (saido_0)**: a tradução turca e o Caminho do Herbalista.
 - **blasty**: o alternador de bónus.

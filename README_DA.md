@@ -6,13 +6,14 @@
 [![Discord](https://img.shields.io/badge/Discord-Bliv_en_del_af_f%C3%A6llesskabet-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/DyCxXdZtnV)
 [![BuyCoffee](https://img.shields.io/badge/BuyCoffee-St%C3%B8t_projektet-FF813F?style=for-the-badge&logo=coffeescript&logoColor=white)](https://buycoffee.to/metin2-playerbots)
 [![PayPal](https://img.shields.io/badge/PayPal-Don%C3%A9r-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/tieruyt)
+[![Patreon](https://img.shields.io/badge/Patreon-Bliv_protektor-FF424D?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/cw/metin2playerbots)
 [![Licence](https://img.shields.io/badge/Licens-CC_BY--NC--ND_4.0-EF9421?style=for-the-badge&logo=creativecommons&logoColor=white)](https://creativecommons.org/licenses/by-nc-nd/4.0/deed.da)
 
 En lokal Metin2-singleplayerverden, hvor selvstændige karakterer (Playerbots) drager rundt på kortene og spiller for alvor: de stiger i level, kæmper alene og i grupper, handler med hinanden, opgraderer deres udstyr, jager Metin-sten og bosser, stifter guilds og gemmer deres fremskridt i serverens database.
 
 Botterne er ikke eksterne programmer. De er fuldgyldige karakterer, der styres af AI inde i servermotoren, så en spiller ser deres bevægelser, kampe, færdigheder og udstyr præcis, som han ser andre spilleres karakterer.
 
-Spilklienten findes på polsk, engelsk, tysk, fransk, spansk, italiensk, portugisisk, rumænsk og tyrkisk. En dansk version af spillets brugerflade er under forberedelse som en fællesskabsoversættelse ([metin2-singleplayer-translations](https://github.com/TieruYT/metin2-singleplayer-translations)); indtil da kan du spille på engelsk.
+Spilklienten findes på tretten sprog, også dansk: den danske version af spillets brugerflade er en fællesskabsoversættelse ([metin2-singleplayer-translations](https://github.com/TieruYT/metin2-singleplayer-translations)).
 
 > [!IMPORTANT]
 > **Fra version 2.2.17 offentliggøres projektets kildekode ikke i dette repository.** Her finder du udgivelserne med deres opdateringspakker, ændringsloggen ([CHANGELOG.md](CHANGELOG.md)) og de filer, som launcheren og panelerne læser. Versioner til og med 2.2.16 blev udgivet under MIT-licensen, og deres historik bliver i repositoryet. Nyere versioner deles under licensen [CC BY-NC-ND 4.0](LICENSE).
@@ -36,10 +37,11 @@ Systemkrav, en trin-for-trin-guide og svar på almindelige spørgsmål finder du
 
 ## 💬 Fællesskab og støtte til projektet
 
-- **[Projektets hjemmeside — mt2sp.com](https://mt2sp.com)**: hvad projektet er, installationsguiden og FAQ, på polsk, engelsk, tysk og tyrkisk.
+- **[Projektets hjemmeside — mt2sp.com](https://mt2sp.com)**: hvad projektet er, installationsguiden og FAQ, på tretten sprog.
 - **[Discord-server](https://discord.gg/DyCxXdZtnV)**: den fulde pakke, hjælp, fejlrapporter, idéer og nyheder om nye versioner.
 - **[Støt på buycoffee.to](https://buycoffee.to/metin2-playerbots)**: frivillige donationer hjælper med at dække værktøjerne, testserveren og de AI-modeller, der bruges til at udvikle projektet.
 - **[Støt via PayPal](https://paypal.me/tieruyt)**: en ekstra måde at donere på, som også virker uden for Polen.
+- **[Støt via Patreon](https://www.patreon.com/cw/metin2playerbots)**: en tredje måde at støtte projektet på, også som et månedligt medlemskab.
 
 <a href="https://buycoffee.to/metin2-playerbots" target="_blank"><img src="https://buycoffee.to/btn/buycoffeeto-btn-primary.svg" style="height: 42px;" alt="Støt på buycoffee.to"></a>
 
@@ -54,23 +56,24 @@ Al slags støtte hjælper med at bygge en mere levende Metin2-verden: test, fejl
 - 🧠 **Personligheder**: Iwakuras personlighedssystem med humør. En bot kan være Grinder, Erobrer, Gambler, Perfektionist, Handelsmand, følgesvend, lejesoldat eller Metin-sten-dropper, og nu og da dukker en sjælden personlighed op.
 - 🛡️ **Guilds, krige og raids**: botterne stifter guilds efter styrke, udkæmper guildkrige i runder på guildkortet (også mod spilleres guilds), tager til Dæmontårnet som guild, nedlægger verdens bosser sammen og går ned i Katakomberne efter Azrael.
 - 🎉 **Events**: Piraten Tanaka, Zuos Metin-regn, Sekskantede kister fra Metin-sten og Halloween-eventet "Night of the Pale Moon" (Den blege månes nat), alle startet fra panelet. Botterne tager selv derhen for at kæmpe.
-- 🏰 **Dungeons og tilføjelser**: Pest-dungeonen (level 45-120) og Jægerens Smedje med våben til level 50, begge slået fra som standard og slås til i panelet, Beran-Setaou og Snakefield-betaen med angrebshesten.
+- 🏰 **Dungeons og tilføjelser**: Pest-dungeonen (level 45-120) og Jægerens Smedje med våben til level 50, begge slået fra som standard og slås til i panelet, Beran-Setaou og Slangemarken (fra level 50) med sin historie, daglige missioner og angrebshesten.
 - 🏪 **Et botmarked**: rigtige offline-butikker på landsbyernes boder, priser fra Iwakuras prisliste med inflation, justeret efter efterspørgslen, og botter, der køber fra diskene i alle kongeriger. **Dom Towarowy** (stormagasinet) viser alle butikkers tilbud i ét vindue, foreslår en pris, når du sætter en genstand til salg ("Auto cena" — automatisk pris), og har en ønskeliste, der giver dig besked, når nogen sætter den genstand til salg, du leder efter. **ItemShoppen**, hvor der betales med Dragemønter, som droppes af Metin-sten og bosser, har også Lykkehjulet og lynauktioner.
 - 🔨 **Karakterudvikling**: Smeden med "Refine up to +N" (opgradér op til +N) og materialer hentet fra samlerens lager, opgraderingsruller, bonusser, sjælesten, Dragesten-alkymi, færdighedsbøger, Combo op til 30 point, Åndesten, Biologens missioner, quests, hesten helt op til kamphesten, fiskeri, minedrift og urtekundskab.
-- 💬 **Samtaler**: botterne svarer på hviskebeskeder og handler over chatten ("Kupię…" — jeg køber, "Sprzedam…" — jeg sælger), en Shaman fortæller dig, hvad dens buffs giver, og en bot, du kalder på, kommer hen til dig. Botterne skriver på læserens sprog: polsk, engelsk, tysk, fransk, portugisisk, rumænsk eller tyrkisk (engelsk for alle andre klienter).
+- 💬 **Samtaler**: botterne svarer på hviskebeskeder og handler over chatten ("Kupię…" — jeg køber, "Sprzedam…" — jeg sælger), en Shaman fortæller dig, hvad dens buffs giver, og en bot, du kalder på, kommer hen til dig. Botterne skriver på læserens sprog, på hvert af spillets tretten sprog, og på engelsk, hvor en oversættelse stadig mangler.
 - 🤝 **Towarzysz, din følgesvend**: en fast partner i din gruppe. Den kæmper ved din side, buffer dig og handler med dig, og du indstiller selv dens udstyr og færdigheder. Den har sit eget lager og sin egen Alkymi, fisker, slutter sig til en gruppe, som en ven leder ("Grupa" — gruppe), og kan selv lede en gruppe. Mens du er væk, spiller den på egen hånd ("Gra beze mnie" — spil uden mig): den læser bøger, handler på markedet, opgraderer hos Smeden, klarer Biologen og quests og aflægger rapport, når du vender tilbage. Du kan også spille den som en almindelig karakter.
 - 🎯 **Auto Hunt**: automatisk jagt for spilleren med et opsamlingsfilter og en fisketilstand. Verdenens indstillinger afgør, om den er for alle eller skal købes i ItemShoppen.
-- 🖥️ **Spilklienten**: ni sprog (polsk, engelsk, tysk, fransk, spansk, italiensk, portugisisk, rumænsk og tyrkisk), en Wiki i spillet med drops, kister og guides, Fællesskabsvinduet, et questvindue i GF-stil og [AUTO]/[AFK]-markører over spillere.
+- 🖥️ **Spilklienten**: tretten sprog (polsk, engelsk, tysk, fransk, spansk, italiensk, portugisisk, rumænsk, tyrkisk, tjekkisk, ungarsk, nederlandsk og dansk), en Wiki i spillet med drops, kister og guides, Fællesskabsvinduet, et questvindue i GF-stil og [AUTO]/[AFK]-markører over spillere.
 - 🎛️ **Paneler og launcher**: to webpaneler med et live verdenskort, ranglister, botternes udstyr, skydere for AI-adfærd, tidsstyrede events, respawntider for bosser og en databaseeditor; en launcher med opdateringer, backup af verdenen, sværhedsgradsindstillingen, ekstra kanaler, COOP (venner, der spiller i din verden, gratis) og en server på en VPS.
 - 💾 **En vedvarende verden**: hver bot har sin egen konto og karakter i MariaDB, så levels, genstande og yang overlever en genstart.
 
-## 🆕 Nyt for nylig (versioner 2.2.140–2.2.146)
+## 🆕 Nyt for nylig (versioner 2.2.147–2.2.164)
 
-- **Towarzysz** udvikler sig selv, mens du er væk, kan lede en gruppe og fisker på en helt ny måde, med agn og en opsummering af fangsten.
-- **Combo** har 30 point, og dens tre bøger droppes af monstre.
-- **Dom Towarowy** har fået en ønskeliste, og nye ruller, opgraderingsmaterialer og bøger på botternes diske venter først på spillerne.
-- **Smeden** opgraderer automatisk op til det plus, du vælger; Fællesskabsvinduet, questvinduet og urtekundskabsguiderne i Wikien er også nye.
-- **Botterne** sparrer i landsbyerne, slår Metin-sten i stykker som droppere, vælger mere fornuftigt, hvor de kæmper, og opfører sig mere fair over for spillere.
+- **Slangemarken** er bygget om: et kort med mure og porte, De Grønne Hugtænders historie, rangtrin og daglige missioner, nye ørkenmonstre og bosser, og botterne spiller der sammen med spillerne.
+- **Bueskytten til hest** skyder i bevægelse, rammer flere monstre på én gang og skubber dem tilbage.
+- **Botterne** gør quests færdige, jager i grupper, tager sammen til de sværere Abe-dungeoner og går til bosserne til fods som en spiller, og en server med mange botter bruger mindre CPU.
+- **Botternes marked** sætter omtrent så meget til salg, som der faktisk bliver solgt, og **Towarzysz** sælger de genstande, du markerer for den, og opgraderer hos Smeden i Dæmontårnet.
+- I **panelet** kan du oprette dine egne botter, nulstille botterne uden at miste dine karakterer, ændre drops og fiskeri og bestemme, fra hvilket level man må gå ind på hvert kort.
+- **Nye sprog i spillet**: tjekkisk, ungarsk, nederlandsk og dansk.
 - Den fulde liste over ændringer findes i [CHANGELOG.md](CHANGELOG.md).
 
 ## ⌨️ Taster i spillet
@@ -146,7 +149,7 @@ Hvis du er rettighedshaver (Ymir Interactive, Webzen, Gameforge, forfatteren af 
 - **Tyrion**: søgning i offline-butikkerne efter én bestemt genstand, Halloween-eventet og de tyske, franske, portugisiske og rumænske oversættelser.
 - **Uxìĕ [DSO]**: Dom Towarowy, Modets Kappe, der trækker monstre til fra hele skærmen, og inventarets sidepanel.
 - **Gibon**: forhåndsvisninger af, hvad en kiste indeholder, og hvad et monster dropper.
-- **Kiciamol**: målets liv på dets bjælke (også en spillers i kamp), F9-GM-panelet, Wikien i spillet med guides, Lykkehjulet, de Sekskantede kister, Combo op til 30 point og Snakefield-betaen.
+- **Kiciamol**: målets liv på dets bjælke (også en spillers i kamp), F9-GM-panelet, Wikien i spillet med guides, Lykkehjulet, de Sekskantede kister, Combo op til 30 point og Slangemarken.
 - **NerrVoVy**: Pest-dungeonen, Jægerens Smedje, questvinduet i GF-stil, ItemShoppens lynauktioner, forhåndsvisningen af målets bonusser og kongerigeflagene i chatten.
 - **Said (saido_0)**: den tyrkiske oversættelse og Urtekyndiges Vej.
 - **blasty**: bonusskifteren.

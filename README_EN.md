@@ -6,6 +6,7 @@
 [![Discord](https://img.shields.io/badge/Discord-Join_Community-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/DyCxXdZtnV)
 [![BuyCoffee](https://img.shields.io/badge/BuyCoffee-Support_the_Project-FF813F?style=for-the-badge&logo=coffeescript&logoColor=white)](https://buycoffee.to/metin2-playerbots)
 [![PayPal](https://img.shields.io/badge/PayPal-Donate-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/tieruyt)
+[![Patreon](https://img.shields.io/badge/Patreon-Become_a_Patron-FF424D?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/cw/metin2playerbots)
 [![Licence](https://img.shields.io/badge/Licence-CC_BY--NC--ND_4.0-EF9421?style=for-the-badge&logo=creativecommons&logoColor=white)](https://creativecommons.org/licenses/by-nc-nd/4.0/deed.en)
 
 A local Metin2 singleplayer world in which autonomous characters (Playerbots) run across the maps and genuinely play: they level up, fight solo and in parties, trade with each other, refine their gear, hunt Metin stones and bosses, found guilds and keep their progress in the server's database.
@@ -34,10 +35,11 @@ Requirements, a step-by-step guide and answers to common questions are on [mt2sp
 
 ## 💬 Community & Project Support
 
-- **[Project website — mt2sp.com](https://mt2sp.com)**: what the project is, the install guide and the FAQ, in Polish, English, German and Turkish.
+- **[Project website — mt2sp.com](https://mt2sp.com)**: what the project is, the install guide and the FAQ, in thirteen languages.
 - **[Discord server](https://discord.gg/DyCxXdZtnV)**: the full package, help, bug reports, ideas and news about new versions.
 - **[Support on buycoffee.to](https://buycoffee.to/metin2-playerbots)**: voluntary donations help cover the tools, the test server and the AI models used to develop the project.
 - **[Support via PayPal](https://paypal.me/tieruyt)**: a second way to donate that also works from outside Poland.
+- **[Support on Patreon](https://www.patreon.com/cw/metin2playerbots)**: a third way to support the project, also as a monthly membership.
 
 <a href="https://buycoffee.to/metin2-playerbots" target="_blank"><img src="https://buycoffee.to/btn/buycoffeeto-btn-primary.svg" style="height: 42px;" alt="Support on buycoffee.to"></a>
 
@@ -52,23 +54,24 @@ Every kind of support helps build a livelier Metin2 world: testing, bug reports,
 - 🧠 **Personalities**: Iwakura's personality system with moods. A bot may be a Grinder, a Conqueror, a Gambler, a Perfectionist, a Trader, a companion, a mercenary or a Metin stone dropper, and now and then a rare personality turns up.
 - 🛡️ **Guilds, wars and raids**: bots found guilds by strength, fight guild wars in rounds on the guild map (players' guilds included), go to the Demon Tower as a guild, bring down the world's bosses together and go down into the Catacombs after Azrael.
 - 🎉 **Events**: Pirate Tanaka, Zuo's Metin rain, Hexagonal Chests from Metin stones and the Halloween event "Night of the Pale Moon", all started from the panel. The bots head there to fight by themselves.
-- 🏰 **Dungeons and add-ons**: the Plague Dungeon (levels 45-120) and the Hunter's Forge with weapons for level 50, both off by default and switched on in the panel, Beran-Setaou, and the Snakefield beta with the assault horse.
+- 🏰 **Dungeons and add-ons**: the Plague Dungeon (levels 45-120) and the Hunter's Forge with weapons for level 50, both off by default and switched on in the panel, Beran-Setaou, and Snakefield (from level 50) with its story, daily missions and the assault horse.
 - 🏪 **A bot market**: real offline shops on the village stalls, prices from Iwakura's price list with inflation, adjusted by demand, and bots buying from the counters of every kingdom. The **Dom Towarowy** (department store) shows every shop's offers in one window, suggests a price when you list an item ("Auto cena") and has a wish list that tells you when someone lists the item you are looking for. The **ItemShop**, paid in Dragon Coins that drop from Metin stones and bosses, also has the Wheel of Fortune and flash auctions.
 - 🔨 **Character progression**: the Blacksmith with "Refine up to +N" and materials taken from the collector's warehouse, refine scrolls, bonuses, soul stones, Dragon Stone Alchemy, skill books, Combo up to 30 points, Spirit Stones, the Biologist's missions, quests, the horse up to the battle horse, fishing, mining and herbalism.
-- 💬 **Conversations**: bots answer whispers and trade over the chat ("Kupię…" — I buy, "Sprzedam…" — I sell), a Shaman will tell you what its buffs give, and a bot you call will come over. The bots write in the reader's language: Polish, English, German, French, Portuguese, Romanian or Turkish (English for every other client).
+- 💬 **Conversations**: bots answer whispers and trade over the chat ("Kupię…" — I buy, "Sprzedam…" — I sell), a Shaman will tell you what its buffs give, and a bot you call will come over. The bots write in the reader's language, in each of the game's thirteen languages, and in English wherever a translation is still missing.
 - 🤝 **Towarzysz, your companion**: a permanent partner in your party. It fights beside you, buffs you and trades with you, and you set its equipment and skills yourself. It has its own storage and Alchemy, fishes, joins a party a friend leads ("Grupa") and can lead a party itself. While you are away it plays on its own ("Gra beze mnie"): it reads books, shops on the market, refines at the Blacksmith, does the Biologist and quests, and reports back when you return. You can also play it like an ordinary character.
 - 🎯 **Auto Hunt**: automatic hunting for the player, with a pick-up filter and a fishing mode. The world's settings decide whether it is for everyone or bought in the ItemShop.
-- 🖥️ **The game client**: nine languages (Polish, English, German, French, Spanish, Italian, Portuguese, Romanian and Turkish), an in-game Wiki with drops, chests and guides, the Community window, a GF-style quest window and [AUTO]/[AFK] markers over players.
+- 🖥️ **The game client**: thirteen languages (Polish, English, German, French, Spanish, Italian, Portuguese, Romanian, Turkish, Czech, Hungarian, Dutch and Danish), an in-game Wiki with drops, chests and guides, the Community window, a GF-style quest window and [AUTO]/[AFK] markers over players.
 - 🎛️ **Panels and launcher**: two web panels with a live world map, rankings, the bots' equipment, AI behaviour sliders, timed events, boss respawn times and a database editor; a launcher with updates, world backups, the difficulty setting, extra channels, COOP (friends playing in your world, free) and a server on a VPS.
 - 💾 **A persistent world**: every bot has its own account and character in MariaDB, so levels, items and yang survive a restart.
 
-## 🆕 Recently added (versions 2.2.140–2.2.146)
+## 🆕 Recently added (versions 2.2.147–2.2.164)
 
-- **Towarzysz** develops on its own while you are away, can lead a party and fishes in a whole new way, with baits and a summary of the catch.
-- **Combo** has 30 points, and its three books drop from monsters.
-- **Dom Towarowy** has a wish list, and new scrolls, refine materials and books on the bots' counters wait for players first.
-- **The Blacksmith** refines automatically up to the plus you choose; the Community window, the quest window and the herbalism guides in the Wiki are new as well.
-- **Bots** spar in the villages, break Metin stones as droppers, choose more sensibly where to fight and behave more fairly next to players.
+- **Snakefield** has been rebuilt: a map with walls and gates, the Green Fangs' story, ranks and daily missions, new desert monsters and bosses, and the bots play there alongside the players.
+- **The archer on horseback** shoots on the move, hits several monsters at once and knocks them back.
+- **Bots** finish quests, hunt in parties, take on the harder Monkey Dungeons as a group and walk to the bosses like a player, and a server with many bots uses less CPU.
+- **The bot market** lists about as much as really sells, and **Towarzysz** sells the items you mark for it and refines at the Blacksmith in the Demon Tower.
+- In **the panel** you can create your own bots, reset the bots without losing your characters, change the drops and fishing, and set the level needed to enter each map.
+- **New game languages**: Czech, Hungarian, Dutch and Danish.
 - The full list of changes is in [CHANGELOG.md](CHANGELOG.md).
 
 ## ⌨️ In-game keys
@@ -143,7 +146,7 @@ If you are a rights holder (Ymir Interactive, Webzen, Gameforge, the author of a
 - **Tyrion**: searching the offline shops for one particular item, the Halloween event, and the German, French, Portuguese and Romanian translations.
 - **Uxìĕ [DSO]**: the Dom Towarowy, the Cape of Courage pulling monsters from the whole screen, and the inventory side panel.
 - **Gibon**: previews of what a chest holds and what a monster drops.
-- **Kiciamol**: the target's health on its bar (a player's in a fight too), the F9 GM panel, the in-game Wiki with guides, the Wheel of Fortune, the Hexagonal Chests, Combo up to 30 points and the Snakefield beta.
+- **Kiciamol**: the target's health on its bar (a player's in a fight too), the F9 GM panel, the in-game Wiki with guides, the Wheel of Fortune, the Hexagonal Chests, Combo up to 30 points and Snakefield.
 - **NerrVoVy**: the Plague Dungeon, the Hunter's Forge, the GF-style quest window, the ItemShop's flash auctions, the target's bonus preview and the kingdom flags in the chat.
 - **Said (saido_0)**: the Turkish translation and the Herbalist's Path.
 - **blasty**: the bonus switcher.
