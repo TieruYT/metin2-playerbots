@@ -17,6 +17,22 @@ every version here.
 
 ---
 
+## 2.2.165 (2026-11-30)
+
+Nowe: Święta z botami ruszają same 1 grudnia, a do tego Wieczna Zima na Górze Sohan, Kamień Duszy +5 u Alchemika, tytuły osiągnięć, zwierzaki Dracarys i okno Bonusów postaci - wszystko działa od razu po aktualizacji; nowe systemy wyłączysz w panelu klasycznym w zakładce Dodatki, a Święta na ich stronie w Eventach. Poza tym wycena sprzętu według przydatności bonusów, Kamienie Smoka na ladach od klasy Antycznej, rozsądniejsze drużyny botów i wiele poprawek. Nowy plik gry: świąteczna sceneria, większe nazwy bossów i poprawki Auto Łowów.
+
+- **Święta (1-31 grudnia):** Mikołaj w trzech stolicach zbiera Ducha Świąt w trzech etapach, a stolice z każdym etapem są coraz bardziej świąteczne - na ostatnim pod śniegiem są też drugie wioski i Dolina Orków; świąteczne Metiny, fale potworów, trzej bossowie świata, wierzchowce, które walczą jak koń, i Kalendarz Adwentowy do 24 grudnia, a boty świętują razem z wami. Event rusza sam, a jego daty i ustawienia zmienisz w panelu klasycznym (NerrVoVy).
+- **Wieczna Zima na Górze Sohan:** nowa osada na północ od Teleportera z historią od 45 poziomu, dwiema misjami dziennymi, reputacją i sklepem za reputację (Drip, NerrVoVy).
+- **Kamień Duszy +5:** u Alchemika w pierwszej wiosce przetopisz zbędny sprzęt na Esencję Magii i krok po kroku zrobisz z Kamienia Duszy +4 kamień +5 (Drip, ekipa balansu).
+- **Tytuły, zwierzaki i Bonusy:** tytuły za osiągnięcia w grze z bonusem założonego tytułu, zwierzaki Dracarys, które rosną, uczą się umiejętności i ewoluują - boty też je hodują i nimi handlują - oraz okno ze wszystkimi bonusami postaci (NerrVoVy).
+- **Nowy plik gry:** świąteczna sceneria stolic, drugich wiosek i Doliny Orków, większe i grubsze nazwy bossów i minibossów (Drip), a Auto Łowy nie przycinają gry w tłumie potworów i nie pomijają Metinów (Rinsyi, CptOdin, Colide).
+- **Boty:** drużyny botów polują tam, gdzie pasuje poziom całej drużyny, bot w twojej drużynie bije każdy Metin, który bijesz ty (Lam), boty chodzą do Lochu Zarazy i Kuźni Łowcy, robią próby konia i rozsądniej ulepszają sprzęt (NerrVoVy, Sieru).
+- **Rynek i wycena:** wycena sprzętu według przydatności bonusów działa wszędzie, Kamienie Smoka trafiają na lady od klasy Antycznej, a boty nie sprzedają już na złom dobrych zbroi i broni (Kary, blipu, NerrVoVy).
+- **Nowe opcje w panelu** (domyślnie wyłączone): potwory dystansowe podchodzące do walki, zasady EXP, zmiana bonusów przez boty, konfigurator umiejętności i szansa na Kamień Duszy u Biologa (blipu, Colide, AVEX).
+- **Towarzysz:** czyta receptury na życzenie, sprzedaje łup z pełnym plecakiem także w czasie polowania, zakłada Rękawice Złodzieja jedną po drugiej i łowi ryby obok ciebie (Kary, Charlie, RahimKebabAlladin, Lam).
+- **Poprawki:** usuwanie postaci ze sklepem offline, EXP potworów ustawiony w edytorze, przedmioty z ItemShopu, Wieża Demonów, okno wymiany, magazyn gildii, przedmioty w światach ze starszą bazą i tłumaczenia we wszystkich językach gry (Lam, F4NTOM, blipu, Charlie, Michu, Drip, Said).
+- **Launcher i panel:** zgłoszenia błędów znowu zawierają logi serwera, launcher rozpoznaje za stary WSL, a panel klasyczny ma zakładkę Dodatki, pełniejszą mapę na żywo i obrazki nowych przedmiotów (saturn, Musk, blipu, NerrVoVy, Colide).
+
 ## 2.2.164 (2026-11-28)
 
 Poprawki po 2.2.163: boty Jinno nie stoją już w kółko przy Kapitanie, Teleporter pobiera opłatę za podróż na Wężowe Pole, portal z Głuchej Przełęczy ma nazwę, misje Wężowego Pola mają strzałki nad NPC, druga zasadzka eskorty Meijina jest łagodniejsza, a nagrody są wypisane na czerwono. Nowy plik gry: filtr podnoszenia Auto Łowów zapisuje się także wtedy, gdy gra leży głęboko w folderach.
