@@ -71,6 +71,8 @@ docs/patches/*.patch -whitespace
 /linux-port-mt2009/client-root/uireputation.py whitespace=cr-at-eol
 /linux-port-mt2009/client-root/game.py whitespace=cr-at-eol
 /linux-port-mt2009/client-root/uiinventory.py whitespace=cr-at-eol
+/linux-port-mt2009/client-root/uicharacter.py whitespace=cr-at-eol
+/linux-port-mt2009/client-root/uiserverready.py whitespace=cr-at-eol
 
 # The published client's gamedata pack the panel builds the client's item and
 # monster tables over (files/client_protos.py): its bytes are compared by SHA-256.
@@ -101,6 +103,8 @@ docs/patches/*.patch -whitespace
 # The Silent Pass as the published client draws it, its north-east camp and
 # the gate to Snakefield included (27 November 2026).
 /linux-port-mt2009/docker/game/snakefield-beta/share/locale/poland/map/metin2_map_wl_pass/server_attr binary
+# Mount Sohan with Drip's Eternal Winter settlement (tools/build_sohan_winter_assets.py, 29 November 2026).
+/linux-port-mt2009/docker/game/sohan/map_n_snowm_01.server_attr binary
 # NerrVoVy's Christmas event: the client's assets are hash-checked
 # (client-christmas-assets.json), msm/msa/mse text and CRLF included.
 /linux-port-mt2009/client-patch-christmas/** -text -whitespace binary
