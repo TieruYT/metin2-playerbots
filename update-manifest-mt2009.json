@@ -1,18 +1,18 @@
 {
   "schema": 1,
   "channel": "stable",
-  "statusMessage": "2.2.165 / klient 2.0.166: Święta z botami od 1 grudnia, Wieczna Zima na Górze Sohan, Kamień Duszy +5, tytuły, zwierzaki i okno Bonusów; nowy plik gry. Zamknij grę, zaktualizuj serwer i launcher, uruchom launcher ponownie, następnie zaktualizuj klienta.",
+  "statusMessage": "2.2.166 / klient 2.0.167: Wieża Cieni z Demoniczną Kuźnią i nowym badaniem u Biologa, Okey z planera eventów, winiety map; nowy plik gry. Zamknij grę, zaktualizuj serwer i launcher, uruchom launcher ponownie, następnie zaktualizuj klienta.",
   "server": {
-    "version": "2.2.165",
-    "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.165/metin2-server-protected-migration-2.2.165.zip",
-    "sha256": "F2D6CD222EFECBD2D71F8425ADAF2E39B6D18B83E1D527BE563C4D2326C25F74",
-    "size": 185380482
+    "version": "2.2.166",
+    "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.166/metin2-server-protected-migration-2.2.166.zip",
+    "sha256": "9C5AB273B8ECCD790CF35A9E62106CA87F971DF299FB9D4629CAD39CF8F26CEA",
+    "size": 185863278
   },
   "serverProtected": {
-    "version": "2.2.165",
-    "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.165/metin2-server-protected-update-2.2.165.zip",
-    "sha256": "2D325161C9A41EC36DF63B061FE5A14DA474913FA9B09274712752CC1BEE07DC",
-    "size": 175424002
+    "version": "2.2.166",
+    "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.166/metin2-server-protected-update-2.2.166.zip",
+    "sha256": "BAFF101C1E89660360F4236A076F3E31E95B6CDDF22EA67CE9C37B5D276FA35E",
+    "size": 175906798
   },
   "protectedFrom": "2.2.39",
   "support": {
@@ -21,10 +21,10 @@
     "reportUrl": "https://script.google.com/macros/s/AKfycbweM8tWcvm59Va8BJxnS1z0o9L2GgtL0NXj6Yu_olAvJ7sPjnpckyGY6JB5fXH3lJYisA/exec?k=m2-7f3k9q"
   },
   "client": {
-    "version": "2.0.166",
-    "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.165/metin2-client-update-2.0.166.zip",
-    "sha256": "B2196D3216D32CE3B2933674015E6507F20D6277F56B3B3E899B6B3C5B15140F",
-    "size": 339965781,
+    "version": "2.0.167",
+    "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.166/metin2-client-update-2.0.167.zip",
+    "sha256": "8497AFB988CE0C8F490A56C570707AACDC8D4C42F328ED9DA312D78B775DE565",
+    "size": 419081703,
     "requiresClientExe": true,
     "architecture": "x64",
     "nativeRuntime": [
@@ -110,7 +110,7 @@
       }
     ],
     "supplement": {
-      "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.165/metin2-client-update-2.0.166-supplement.zip",
+      "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.166/metin2-client-update-2.0.167-supplement.zip",
       "sha256": "325F053D8BECF30070E4D1BEBD161408A7770E7B1E11D1CFBE008F315CB13D51",
       "size": 4060,
       "files": [
@@ -121,9 +121,9 @@
     }
   },
   "clientExe": {
-    "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.165/metin2client.exe",
-    "sha256": "39B49D3C650AE71736E7698C12D5AA68545C565D65B896ABB82F844E3D5B095A",
-    "size": 11069440,
+    "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.166/metin2client.exe",
+    "sha256": "531DCED51CCBDCC1E7B1E37845A7A1BE15C7A534FE3B0EC437949353B5B7B3BB",
+    "size": 11069952,
     "replaces": [
       "8263F81BFACDFA4A664C1F2A8CE846AEE14F19E584DB40A43F3184FEF1A59531",
       "752623560AB54E2F3F84FF9ADB8961D73E2E289634075118D3FBEA984CFCEFB1",
@@ -179,9 +179,10 @@
       "B98D0E1C1345464B81BFEFFB53EEDAA6B8DFE5FD6345F2FD8D988FD7469F405B",
       "90A9D90302366168313A4F3F0408D77BB5640607E99F6B8D8798310787CF306E",
       "25B87DE1BEB5D11B509BA371CD2B6A5D8770A57E095EDD15CB4CB8F761536492",
-      "28871DAC97A23EBD622BDD63C04C1D3040B2AFD38103A61F79D558FC63F6E284"
+      "28871DAC97A23EBD622BDD63C04C1D3040B2AFD38103A61F79D558FC63F6E284",
+      "39B49D3C650AE71736E7698C12D5AA68545C565D65B896ABB82F844E3D5B095A"
     ]
   },
-  "statusMessageEn": "2.2.165 / client 2.0.166: Christmas with the bots from 1 December, the Eternal Winter on Mount Sohan, the Spirit Stone +5, titles, pets and the Bonuses window; a new game file. Close the game, update the server and launcher, restart the launcher, then update the client.",
-  "publishedAt": "2026-11-30T19:29:59Z"
+  "statusMessageEn": "2.2.166 / client 2.0.167: the Shadow Tower with the Demonic Forge and a new research at the Biologist, Okey from the events planner, map vignettes; a new game file. Close the game, update the server and launcher, restart the launcher, then update the client.",
+  "publishedAt": "2026-12-02T21:31:39Z"
 }
