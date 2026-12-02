@@ -17,6 +17,21 @@ every version here.
 
 ---
 
+## 2.2.166 (2026-12-02)
+
+Nowe: Wieża Cieni z Demoniczną Kuźnią i nowym badaniem u Biologa - działa od razu po aktualizacji, a wyłączysz ją w panelu klasycznym w zakładce Dodatki. Poza tym Okey jako event z planera, winiety przy wejściu na mapy, poprawki zwierzaków Dracarys i kilka innych. Nowy plik gry: efekty Demonicznego Młota +9 i Demonicznej Zbroi.
+
+- **Wieża Cieni (od 90 poziomu):** Przewodnik Cieni w pierwszej wiosce zabierze cię na przedpole wieży, a w niej czekają piętra z falami potworów (czat mówi, ile masz czasu na piętro, i przypomina, ile zostało), bossowie i szkatułki z nagrodami (łączą się w stosy, a Szkatułka Cieni pokazuje, co może z niej wypaść); z łupu zrobisz w Demonicznej Kuźni nowy sprzęt, a Biolog ma nowe badanie na 95 poziomie. Do wieży wchodzą tylko gracze - boty i Towarzysz zostają na zewnątrz (NerrVoVy).
+- **Nowy plik gry:** gwiazdki Demonicznego Młota +9 i aura Demonicznej Zbroi.
+- **Okey:** klasyczna i świąteczna gra w Okey jako event, który włączysz w panelu klasycznym w Eventach („Aktywuj teraz” albo wpis w planerze); w czasie eventu grają też boty, a czat ogłasza jego start, przypomina o nim i mówi, kiedy się kończy - także przy wejściu do gry (NerrVoVy).
+- **Winiety map:** przy wejściu na każdą z 50 oficjalnych map i do Wieży Cieni pokazuje się jej winieta z nazwą (NerrVoVy).
+- **Zwierzaki Dracarys:** przy wyłączonej Alchemii ewolucja nie wymaga już Cor Draconis, a sloty umiejętności ponad limit gatunku są pokazane jako zablokowane (NerrVoVy, RahimKebabAlladin).
+- **Wiki i okna:** Wiki ma przewodnik po zwierzakach Dracarys (lowkeyloki) i listę Skrzyń Heksagonalnych, okno Bonusów pokazuje założoną Rękawicę Złodzieja, a misja „Ratunek Osady” na Górze Sohan mówi, dokąd iść (Musk).
+- **Rynek i Święta:** boty rozsądniej wyceniają tarcze z odpornością na omdlenie (Kary), a ich datki na Ducha Świąt liczą się najwyżej do dziennej części ostatniego etapu, więc etapy nie mijają za szybko.
+- **Nowa opcja w panelu** (domyślnie wyłączona): boty trzymają, kupują i wystawiają księgi umiejętności według rynku i rozwijają umiejętności w ustalonej kolejności (Kary, Drip).
+- **Poprawki i tłumaczenia:** budynki gildii w oknie działki mają nazwy w twoim języku, Rada Pustelnika ma po portugalsku i węgiersku nazwę z oficjalnej gry (Mortalis), a tłumaczenie tureckie przeszło przegląd.
+- **Launcher i panel:** komputer, który tylko gra na VPS, bierze ustawienia świata z VPS, świeżo rozpakowana kopia serwera nie zatrzymuje przy pierwszym starcie innej instalacji, a mapa na żywo w panelu liczy lochy i areny wojen gildii pod ich mapą (NerrVoVy).
+
 ## 2.2.165 (2026-11-30)
 
 Nowe: Święta z botami ruszają same 1 grudnia, a do tego Wieczna Zima na Górze Sohan, Kamień Duszy +5 u Alchemika, tytuły osiągnięć, zwierzaki Dracarys i okno Bonusów postaci - wszystko działa od razu po aktualizacji; nowe systemy wyłączysz w panelu klasycznym w zakładce Dodatki, a Święta na ich stronie w Eventach. Poza tym wycena sprzętu według przydatności bonusów, Kamienie Smoka na ladach od klasy Antycznej, rozsądniejsze drużyny botów i wiele poprawek. Nowy plik gry: świąteczna sceneria, większe nazwy bossów i poprawki Auto Łowów.
