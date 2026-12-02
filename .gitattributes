@@ -71,6 +71,7 @@ docs/patches/*.patch -whitespace
 /linux-port-mt2009/client-root/uireputation.py whitespace=cr-at-eol
 /linux-port-mt2009/client-root/game.py whitespace=cr-at-eol
 /linux-port-mt2009/client-root/uiinventory.py whitespace=cr-at-eol
+/linux-port-mt2009/client-root/uimapnameshower.py -text whitespace=cr-at-eol
 /linux-port-mt2009/client-root/uicharacter.py whitespace=cr-at-eol
 /linux-port-mt2009/client-root/uiserverready.py whitespace=cr-at-eol
 
@@ -114,3 +115,11 @@ docs/patches/*.patch -whitespace
 
 # Original boss/model source bytes are verified by client-bosses-assets.json.
 /linux-port-mt2009/client-patch-bosses/** -text -whitespace binary
+
+# The community server's player updater (Aktualizuj, GRAJ and updater/) is the
+# source the community client builder copies into the client as it is: kept
+# byte for byte, with the byte order mark and CRLF of every package since r43,
+# because Windows PowerShell 5.1 reads a .ps1 without a BOM in the ANSI code
+# page and the Polish letters break its syntax.
+/community-client/player-updater/** -text -whitespace
+/community-client/player-updater/**/*.jpg binary
