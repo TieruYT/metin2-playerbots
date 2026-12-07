@@ -17,6 +17,21 @@ every version here.
 
 ---
 
+## 2.2.167 (2026-12-07)
+
+Nowe: Puzzle Rybackie (domyślnie wyłączone), Ranking 24h w dawnej oprawie i poprawiony teren osady na Górze Sohan. Poza tym zmiany balansu Wieży Cieni, Przepustki do Lochu Zarazy, pasywnych bonusów gildii i ksiąg Combo oraz sporo poprawek.
+
+- **Puzzle Rybackie** (domyślnie wyłączone): nowe wydarzenie z układaniem rybackich kafelków i Złotymi Skrzyniami; boty biorą w nim udział, wystawiają skrzynie na swoich straganach i kupują je od innych (NerrVoVy).
+- **Ranking 24h** wraca w dawnej oprawie: puchar przy minimapie, tabela i ikonka nagrody, a w panelu klasycznym możesz wpuścić boty do rywalizacji (NerrVoVy).
+- **Góra Sohan:** poprawiony teren osady Wiecznej Zimy (Drip).
+- **Balans:** Przepustkę do Lochu Zarazy kupisz u Hanmujanga w sklepie frakcji Wiecznej Zimy, Strażnik Zarazy sprzedaje ją już tylko botom, a przepustki nie da się przekazać innemu graczowi; przełącznik „zabicia pieszo też się liczą” obejmuje też misje Stajennego dla koni poziomu 11-20; pasywne bonusy gildii przeciw potworom są mniejsze, a księgi Combo wypadają rzadziej (Drip, blipu); Wieża Cieni daje mniej doświadczenia (NerrVoVy).
+- **Wieża Cieni i lochy:** do Wieży Cieni wejdziesz sam albo z drużyną, której reszta jest daleko (Virgo, NerrVoVy), drużyna z botami nie jest już odsyłana spod Lochu Zarazy, a odmowa mówi, kto i dlaczego nie może wejść (Sieru); baner Wieży Demonów nie pokazuje się już przy każdym wsiadaniu na konia.
+- **Towarzysz i gildie:** Towarzysz nie sprzedaje już wędki, kilofa ani noża zielarza, które mu dałeś (zgłoszenie gracza), a gdy lider gildii usunie postać, gildia przechodzi na kolejnego członka, pusta zostaje rozwiązana i jej nazwa znów jest wolna (Lam).
+- **Wężowe Pole:** nazwy potworów, postaci i przedmiotów w języku twojego klienta (LowkeyLoki), słabsze boty nie giną tam już masowo, a Zwój Powrotu pokazuje nazwę i podgląd miejsca zapisanego na Wężowym Polu (Drip).
+- **Czat i okna:** czat botów podaje nazwy potworów, bossów i przedmiotów oraz ogłoszenia bossów w twoim języku (Mortalis), okno wytwarzania u NPC mówi, czemu nic nie wytwarza (ExtremoR), kalendarz adwentowy jaśniej opisuje wymagane zadanie u Biologa (Musk), a Zielony Czar i Zielona Siła łączą się w stosy (BizesOwy).
+- **Boty i rynek:** boty sprzedają skrzynie Okey (NerrVoVy), rozsądniej wyceniają przedmioty z bonusami i kule przemiany (Kary, Musk), przy przetapianiu kamieni duszy oddają Alchemikowi wszystkie +2 i tańsze +3 (blipu, Kary), w Święta rozsądniej robią świąteczne zakupy (blipu), a drużyny botów polują w nowych miejscach w Jinno i w Dolinie Orków (Kary); świąteczne wytwarzanie u Aranyo znowu działa (Sieru).
+- **Panele:** przedmioty Wieży Cieni mają swoje ikony (NerrVoVy), panel Sebana nie obciąża już bazy przy rankingach, a panel i ItemShop nie zostawiają zawieszonych procesów na słabszych serwerach (Kordyl13); stara lista umiejętności prowadzi do prostego konfiguratora umiejętności (Colide).
+
 ## 2.2.166 (2026-12-02)
 
 Nowe: Wieża Cieni z Demoniczną Kuźnią i nowym badaniem u Biologa - działa od razu po aktualizacji, a wyłączysz ją w panelu klasycznym w zakładce Dodatki. Poza tym Okey jako event z planera, winiety przy wejściu na mapy, poprawki zwierzaków Dracarys i kilka innych. Nowy plik gry: efekty Demonicznego Młota +9 i Demonicznej Zbroi.

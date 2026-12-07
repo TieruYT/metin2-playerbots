@@ -74,6 +74,7 @@ docs/patches/*.patch -whitespace
 /linux-port-mt2009/client-root/uimapnameshower.py -text whitespace=cr-at-eol
 /linux-port-mt2009/client-root/uicharacter.py whitespace=cr-at-eol
 /linux-port-mt2009/client-root/uiserverready.py whitespace=cr-at-eol
+/linux-port-mt2009/client-root/localeinfo.py whitespace=cr-at-eol
 
 # The published client's gamedata pack the panel builds the client's item and
 # monster tables over (files/client_protos.py): its bytes are compared by SHA-256.
