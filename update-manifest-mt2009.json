@@ -1,18 +1,18 @@
 {
   "schema": 1,
   "channel": "stable",
-  "statusMessage": "2.2.166 / klient 2.0.167: Wieża Cieni z Demoniczną Kuźnią i nowym badaniem u Biologa, Okey z planera eventów, winiety map; nowy plik gry. Zamknij grę, zaktualizuj serwer i launcher, uruchom launcher ponownie, następnie zaktualizuj klienta.",
+  "statusMessage": "2.2.167 / klient 2.0.168: Puzzle Rybackie (domyślnie wyłączone), Ranking 24h w dawnej oprawie, poprawiony teren na Górze Sohan, zmiany balansu i poprawki. Zamknij grę, zaktualizuj serwer i launcher, uruchom launcher ponownie, następnie zaktualizuj klienta.",
   "server": {
-    "version": "2.2.166",
-    "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.166/metin2-server-protected-migration-2.2.166.zip",
-    "sha256": "9C5AB273B8ECCD790CF35A9E62106CA87F971DF299FB9D4629CAD39CF8F26CEA",
-    "size": 185863278
+    "version": "2.2.167",
+    "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.167/metin2-server-protected-migration-2.2.167.zip",
+    "sha256": "4A2C19F30B798BBEE59E917A31F299A6A43CB7A378536E705B169866D573D607",
+    "size": 187855814
   },
   "serverProtected": {
-    "version": "2.2.166",
-    "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.166/metin2-server-protected-update-2.2.166.zip",
-    "sha256": "BAFF101C1E89660360F4236A076F3E31E95B6CDDF22EA67CE9C37B5D276FA35E",
-    "size": 175906798
+    "version": "2.2.167",
+    "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.167/metin2-server-protected-update-2.2.167.zip",
+    "sha256": "BCBD53DD29E89F1A397D5C336606C3B14E458FCE63FF95B96622603AE4E07901",
+    "size": 177899334
   },
   "protectedFrom": "2.2.39",
   "support": {
@@ -21,10 +21,10 @@
     "reportUrl": "https://script.google.com/macros/s/AKfycbweM8tWcvm59Va8BJxnS1z0o9L2GgtL0NXj6Yu_olAvJ7sPjnpckyGY6JB5fXH3lJYisA/exec?k=m2-7f3k9q"
   },
   "client": {
-    "version": "2.0.167",
-    "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.166/metin2-client-update-2.0.167.zip",
-    "sha256": "8497AFB988CE0C8F490A56C570707AACDC8D4C42F328ED9DA312D78B775DE565",
-    "size": 419081703,
+    "version": "2.0.168",
+    "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.167/metin2-client-update-2.0.168.zip",
+    "sha256": "1762383E7DBC688BAE7CAB87422A1750E7610A98239A2CD294ACF1EB6B6CAD82",
+    "size": 419273885,
     "requiresClientExe": true,
     "architecture": "x64",
     "nativeRuntime": [
@@ -110,7 +110,7 @@
       }
     ],
     "supplement": {
-      "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.166/metin2-client-update-2.0.167-supplement.zip",
+      "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.167/metin2-client-update-2.0.168-supplement.zip",
       "sha256": "325F053D8BECF30070E4D1BEBD161408A7770E7B1E11D1CFBE008F315CB13D51",
       "size": 4060,
       "files": [
@@ -121,7 +121,7 @@
     }
   },
   "clientExe": {
-    "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.166/metin2client.exe",
+    "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.167/metin2client.exe",
     "sha256": "531DCED51CCBDCC1E7B1E37845A7A1BE15C7A534FE3B0EC437949353B5B7B3BB",
     "size": 11069952,
     "replaces": [
@@ -183,6 +183,6 @@
       "39B49D3C650AE71736E7698C12D5AA68545C565D65B896ABB82F844E3D5B095A"
     ]
   },
-  "statusMessageEn": "2.2.166 / client 2.0.167: the Shadow Tower with the Demonic Forge and a new research at the Biologist, Okey from the events planner, map vignettes; a new game file. Close the game, update the server and launcher, restart the launcher, then update the client.",
-  "publishedAt": "2026-12-02T21:31:39Z"
+  "statusMessageEn": "2.2.167 / client 2.0.168: the Fishing Jigsaw (off by default), the 24h Ranking in its old look, Mount Sohan's corrected ground, balance changes and fixes. Close the game, update the server and launcher, restart the launcher, then update the client.",
+  "publishedAt": "2026-12-07T00:22:02Z"
 }
