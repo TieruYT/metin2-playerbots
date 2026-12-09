@@ -1,18 +1,18 @@
 {
   "schema": 1,
   "channel": "stable",
-  "statusMessage": "2.2.167 / klient 2.0.168: Puzzle Rybackie (domyślnie wyłączone), Ranking 24h w dawnej oprawie, poprawiony teren na Górze Sohan, zmiany balansu i poprawki. Zamknij grę, zaktualizuj serwer i launcher, uruchom launcher ponownie, następnie zaktualizuj klienta.",
+  "statusMessage": "2.2.168 / klient 2.0.169: Wulkan Doyyumhwaji, Piekielny Chaos, druga strona juków, Kamienie Duszy +5, zielarstwo botów i nowy plik gry (Auto Łowy, Ninja). Zamknij grę, zaktualizuj serwer i launcher, uruchom launcher ponownie, następnie zaktualizuj klienta.",
   "server": {
-    "version": "2.2.167",
-    "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.167/metin2-server-protected-migration-2.2.167.zip",
-    "sha256": "4A2C19F30B798BBEE59E917A31F299A6A43CB7A378536E705B169866D573D607",
-    "size": 187855814
+    "version": "2.2.168",
+    "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.168/metin2-server-protected-migration-2.2.168.zip",
+    "sha256": "163E0877AC0FDFE1924D7893086EC6EC4B4FFFA8F4DD610D86FED4D844C3AF9D",
+    "size": 188754203
   },
   "serverProtected": {
-    "version": "2.2.167",
-    "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.167/metin2-server-protected-update-2.2.167.zip",
-    "sha256": "BCBD53DD29E89F1A397D5C336606C3B14E458FCE63FF95B96622603AE4E07901",
-    "size": 177899334
+    "version": "2.2.168",
+    "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.168/metin2-server-protected-update-2.2.168.zip",
+    "sha256": "9844DDE0B3CB54060526A707EED07FCA11E587D43EBCBF9F41FCFAF1751A5BBA",
+    "size": 178797723
   },
   "protectedFrom": "2.2.39",
   "support": {
@@ -21,10 +21,10 @@
     "reportUrl": "https://script.google.com/macros/s/AKfycbweM8tWcvm59Va8BJxnS1z0o9L2GgtL0NXj6Yu_olAvJ7sPjnpckyGY6JB5fXH3lJYisA/exec?k=m2-7f3k9q"
   },
   "client": {
-    "version": "2.0.168",
-    "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.167/metin2-client-update-2.0.168.zip",
-    "sha256": "1762383E7DBC688BAE7CAB87422A1750E7610A98239A2CD294ACF1EB6B6CAD82",
-    "size": 419273885,
+    "version": "2.0.169",
+    "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.168/metin2-client-update-2.0.169.zip",
+    "sha256": "8525F0D69E53DFB8F877242AB0467EAEAE3C55FAD268F220E30AC14F8761FE49",
+    "size": 555665861,
     "requiresClientExe": true,
     "architecture": "x64",
     "nativeRuntime": [
@@ -110,7 +110,7 @@
       }
     ],
     "supplement": {
-      "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.167/metin2-client-update-2.0.168-supplement.zip",
+      "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.168/metin2-client-update-2.0.169-supplement.zip",
       "sha256": "325F053D8BECF30070E4D1BEBD161408A7770E7B1E11D1CFBE008F315CB13D51",
       "size": 4060,
       "files": [
@@ -121,9 +121,9 @@
     }
   },
   "clientExe": {
-    "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.167/metin2client.exe",
-    "sha256": "531DCED51CCBDCC1E7B1E37845A7A1BE15C7A534FE3B0EC437949353B5B7B3BB",
-    "size": 11069952,
+    "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.168/metin2client.exe",
+    "sha256": "164FCFE98E7D7A79058B0C81D01A076598CF77E3ABAB71CF32FD1D1835E5C9DC",
+    "size": 11084288,
     "replaces": [
       "8263F81BFACDFA4A664C1F2A8CE846AEE14F19E584DB40A43F3184FEF1A59531",
       "752623560AB54E2F3F84FF9ADB8961D73E2E289634075118D3FBEA984CFCEFB1",
@@ -180,9 +180,13 @@
       "90A9D90302366168313A4F3F0408D77BB5640607E99F6B8D8798310787CF306E",
       "25B87DE1BEB5D11B509BA371CD2B6A5D8770A57E095EDD15CB4CB8F761536492",
       "28871DAC97A23EBD622BDD63C04C1D3040B2AFD38103A61F79D558FC63F6E284",
-      "39B49D3C650AE71736E7698C12D5AA68545C565D65B896ABB82F844E3D5B095A"
+      "39B49D3C650AE71736E7698C12D5AA68545C565D65B896ABB82F844E3D5B095A",
+      "531DCED51CCBDCC1E7B1E37845A7A1BE15C7A534FE3B0EC437949353B5B7B3BB",
+      "6E1D6D85280EB86EF6B8A025492A275304EF9658468FFB9296127241429722C9",
+      "946738F00768F4B18994AB66358387966EDA2F2AC6791D5DD1C8FC7FFB10C1BD",
+      "2575692C87CE9470A289E3BD3E8078D6B1E86C7A9FBAF8D4B0CBDCAC6837FB25"
     ]
   },
-  "statusMessageEn": "2.2.167 / client 2.0.168: the Fishing Jigsaw (off by default), the 24h Ranking in its old look, Mount Sohan's corrected ground, balance changes and fixes. Close the game, update the server and launcher, restart the launcher, then update the client.",
-  "publishedAt": "2026-12-07T00:22:02Z"
+  "statusMessageEn": "2.2.168 / client 2.0.169: the Doyyumhwaji Volcano, Piekielny Chaos, the saddlebags' second page, Spirit Stones +5, the bots' herbalism and a new game file (Auto Hunt, Ninja). Close the game, update the server and launcher, restart the launcher, then update the client.",
+  "publishedAt": "2026-12-09T23:31:57Z"
 }
