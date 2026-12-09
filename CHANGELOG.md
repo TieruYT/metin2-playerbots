@@ -17,6 +17,22 @@ every version here.
 
 ---
 
+## 2.2.168 (2026-12-10)
+
+Nowe: Wulkan Doyyumhwaji i ścieżka przez Ognistą Ziemię, Piekielny Chaos, druga strona juków, Kamienie Duszy +5, rzemiosło gildii i dodatkowe strony ekwipunku, bossowie na mapie świata oraz zielarstwo botów. Część nowości włączasz w panelu klasycznym w zakładce Dodatki. Nowy plik gry: Auto Łowy i Ninja.
+
+- **Wulkan Doyyumhwaji:** ścieżka za obozem frakcji na Ognistej Ziemi prowadzi do kamiennej bramy, a przez nią do nowej mapy - wulkanu bez PvP; Zwój Powrotu pokazuje zapisane tam miejsce (Drip).
+- **Piekielny Chaos** (włączasz w panelu): frakcja Ognistej Ziemi z historią Impa, zadaniami dziennymi i Piekielnym Kowadłem, Rafinowany Emblemat, Żelazny Katalizator i Żelazne Cęgi, a na Wężowym Polu Rafinowany Diament otwiera gniazda w hełmie; okno ulepszania emblematu pokazuje bonus po ulepszeniu, a Vesh'Tar i Wampiryczny Handlarz mają pasek reputacji Zielonych Kłów (Drip).
+- **Juki konne:** druga strona juków i miejsca na podkowę i ogon konia (Drip).
+- **Kamienie Duszy +5:** Certyfikat Duszy, pracownia u Kapitana i Magiczny Ekstraktor u Alchemika (Drip); broń z Góry Sohan losuje bonusy jak broń z pustyni (Drip).
+- **Gildie i ekwipunek** (włączasz w panelu): rzemiosło gildii oraz strony III i IV ekwipunku za zadania u Dozorcy - rzędy odblokowujesz kłódką w ekwipunku za Przetopiony Kruszec (Drip).
+- **Mapa świata** (włączasz w panelu): bossowie mapy pod klawiszem M, z czasem do odrodzenia, i teleport do bossa za Zwój Powrotu (Edi).
+- **Sklep offline:** „Dodaj wszystkie tego typu” wystawia resztę tego samego przedmiotu po tej samej cenie (Lam), a sklep może być wart łącznie więcej niż limit yang (Sieru).
+- **Boty i Towarzysz:** boty zbierają zioła i piją mikstury wzmacniające, Towarzysz zbiera zioła na Twoje polecenie, boty uczciwiej wyceniają przedmioty z bonusami, także te z trzema i czterema liniami, rozsądniej handlują materiałami i nie mszczą się za przypadkowy cios w lochu (blipu, Kary).
+- **Nowy plik gry - Auto Łowy i Ninja:** Auto Łowy najpierw walczą, a łup zbierają po walce, Metiny biją od krawędzi, a jeździec wraca do swojego okręgu; Szybki Atak i Toczący się Sztylet Ninja trafiają we właściwy cel (Kaffee, Lam). Do tego Czarowane Ostrze na Demonicznym Młocie i rozbłyski broni Demonicznej Kuźni (NerrVoVy).
+- **Poprawki:** drugie piętro Wieży Cieni nie staje bez klucza (cannabis), pojedynek nie przerywa się, gdy Windows przestawi zegar (Said), „Zmień postać” w Wieży Demonów nie wyrzuca do logowania, wybór postaci nie kończy się błędem po zerwanym połączeniu (NerrVoVy), ogłoszenia są w języku gracza (Mortalis), a „Wytwórz” w oknach rzemiosła działa także przy włączonych Auto Łowach (DaphneAnnBlake).
+- **Drobne poprawki:** postacie GM nie tracą przy każdym starcie serwera swojej zbroi i broni, Metiny nie pojawiają się już w zagrodach dla koni, a ewolucja zwierzaka Dracarys prosi o właściwe materiały na 40. i 75. poziomie.
+
 ## 2.2.167 (2026-12-07)
 
 Nowe: Puzzle Rybackie (domyślnie wyłączone), Ranking 24h w dawnej oprawie i poprawiony teren osady na Górze Sohan. Poza tym zmiany balansu Wieży Cieni, Przepustki do Lochu Zarazy, pasywnych bonusów gildii i ksiąg Combo oraz sporo poprawek.

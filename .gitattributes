@@ -66,6 +66,7 @@ docs/patches/*.patch -whitespace
 /linux-port-mt2009/client-root/uiquest.py -whitespace
 # Generated stock-root scripts keep the game's CRLF and legacy encoding.
 /linux-port-mt2009/client-root/uitooltip.py -whitespace
+/linux-port-mt2009/client-root/uiminimap.py whitespace=cr-at-eol
 # Stock shop/reputation modules retain their renderer's original CRLF bytes.
 /linux-port-mt2009/client-root/uispecialshop.py -whitespace
 /linux-port-mt2009/client-root/uireputation.py whitespace=cr-at-eol
@@ -100,6 +101,10 @@ docs/patches/*.patch -whitespace
 /linux-port-mt2009/client-plague-property/** -text -whitespace binary
 /linux-port-mt2009/docker/game/plague/** -text -whitespace
 /linux-port-mt2009/docker/game/plague/map/server_attr binary
+# Drip's volcano, map 356 (port/volcano_content.py): the server's map files
+# are CRLF as the package's are, and its grid is binary.
+/linux-port-mt2009/docker/game/volcano/** -text -whitespace
+/linux-port-mt2009/docker/game/volcano/map/server_attr binary
 # Snakefield with Drip's walls (tools/build_snakefield_walls.py, 25 November 2026).
 /linux-port-mt2009/docker/game/snakefield-beta/share/locale/poland/map/metin2_map_WL_01/server_attr binary
 # The Silent Pass as the published client draws it, its north-east camp and
