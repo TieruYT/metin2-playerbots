@@ -118,6 +118,9 @@ docs/patches/*.patch -whitespace
 # NerrVoVy's Christmas event: the server's groups, drops and motions are the
 # addon's bytes, CRLF and all (port/christmas_content.py).
 /linux-port-mt2009/docker/game/christmas/** -text -whitespace
+# The Dracarys pets' server motions are written CRLF as the package's own
+# motlist.txt and .msa are (port/dracarys_pets.py, write_motions).
+/linux-port-mt2009/docker/game/dracarys/** -text -whitespace
 
 # Original boss/model source bytes are verified by client-bosses-assets.json.
 /linux-port-mt2009/client-patch-bosses/** -text -whitespace binary
@@ -129,3 +132,6 @@ docs/patches/*.patch -whitespace
 # page and the Polish letters break its syntax.
 /community-client/player-updater/** -text -whitespace
 /community-client/player-updater/**/*.jpg binary
+
+# Canonical shop-management scripts retain the native CRLF root format.
+/linux-port-mt2009/client-root/uiscript/privateshopmanage.py whitespace=cr-at-eol

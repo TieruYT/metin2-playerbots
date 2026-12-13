@@ -17,6 +17,22 @@ every version here.
 
 ---
 
+## 2.2.169 (2026-12-13)
+
+Nowe: pasek obok ekwipunku z otwieraczem skrzyń, nowa oprawa Auto Łowów, Podgląd dla gości we wczesnym dostępie, opcjonalny Kołczan Ninji, Rozszerzona Wiki i Wieża Cieni w Wiki, kamienie Metin na mapie świata oraz Bambi z pauzą. Część nowości włączasz w panelu klasycznym. Nowy plik gry: Auto Łowy i strzała kołczanu.
+
+- **Pasek ekwipunku i otwieracz skrzyń:** obok ekwipunku stoją przyciski najczęściej używanych okien, a skrzynie otwierasz po kolei, z podglądem tego, co mogą zawierać (Colide).
+- **Auto Łowy:** okna w nowej oprawie, czytelniejsze stany i lepiej dopasowany filtr łupu (Colide); postać podnosi łup między ciosami, a po walce wraca po resztę (Charlie).
+- **Podgląd dla gości** (wczesny dostęp, uruchamiasz w panelu): znajomy z linkiem z zaproszenia ogląda Twój świat w przeglądarce, tylko do odczytu, a Ty decydujesz, co widzi (Colide).
+- **Kołczan Ninji** (domyślnie wyłączony): opcjonalny przedmiot z ItemShopu - strzały się nie kończą, a strzała ma własny wygląd (NerrVoVy).
+- **Wiki:** Rozszerzona Wiki (włączasz w panelu) zbiera w osobnej kategorii to, czego nie da się zdobyć ani spotkać w normalnej grze; Wieża Cieni ma w Wiki swoje przedmioty, łupy, szkatułki i Demoniczną Kuźnię; tabela ulepszeń zostaje po zmianie rozmiaru okna (Musk, NerrVoVy).
+- **Mapa świata** (włączasz w panelu): pod klawiszem M także minibossowie, a po włączeniu kamienie Metin z czasem do odrodzenia (Lykanite).
+- **Święta:** Bambi z pauzą (włączasz w panelu) - czas Bambiego płynie tylko wtedy, gdy jest przywołany; świąteczny boss odradza się normalnie także wtedy, gdy zabije go bot (blipu).
+- **Frakcje i Dom Towarowy:** Szkatułka Łowców Demonów i Piekielna Szkatułka kosztują też reputację i można je kupić raz na niecałą dobę; Dom Towarowy porządkuje i filtruje oferty według ceny za sztukę; oba Magiczne Metale układają się w stosy; siłę Żądzy Krwi ustawisz w konfiguratorze umiejętności (blipu, Kary).
+- **Boty i Towarzysz:** boty wystawiają księgi w paczkach i Ekstraktory Skaz na ladach, rozsądniej wyceniają hełmy, buty i biżuterię, rybacy pieką martwe ryby przy ognisku, a odpoczywające boty chodzą od straganu do straganu; Towarzysz przy pełnej torbie sam robi w niej porządek i wita Cię w Twoim języku (Kary, blipu, Rinsyi, Mortalis).
+- **Poprawki:** po wyjściu z grupy nie zostaje „duch” członka (CptOdin), obserwator wojny gildii widzi nazwy obu gildii (Musk), „Uwolnij się” w lochu zostawia postać w lochu (Charlie), zwierzaki nadążają za właścicielem (Musk), Szkolenie Starszego Jeźdźca liczy Metiny na każdej mapie (blipu), a portugalski jest wszędzie europejski (Mortalis).
+- **Serwer i panel:** przeniesienie całego konta zabiera magazyn Kolekcjonera, logowanie na stronie i kopia konta liczą tylko błędne hasła (Musk), launcher sam podłącza bazę do właściwej sieci, a błędna lista nagród zadania nie blokuje startu serwera.
+
 ## 2.2.168 (2026-12-10)
 
 Nowe: Wulkan Doyyumhwaji i ścieżka przez Ognistą Ziemię, Piekielny Chaos, druga strona juków, Kamienie Duszy +5, rzemiosło gildii i dodatkowe strony ekwipunku, bossowie na mapie świata oraz zielarstwo botów. Część nowości włączasz w panelu klasycznym w zakładce Dodatki. Nowy plik gry: Auto Łowy i Ninja.
