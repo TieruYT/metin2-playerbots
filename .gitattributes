@@ -132,6 +132,11 @@ docs/patches/*.patch -whitespace
 # page and the Polish letters break its syntax.
 /community-client/player-updater/** -text -whitespace
 /community-client/player-updater/**/*.jpg binary
+# The download zip's server and update-channel files, CRLF as every client since
+# r43 carries them, and the scripts that built and published r50 and r51 (the
+# record of what went out: their sums are in the build logs).
+/community-client/client-config/** -text -whitespace
+/community-client/build/** -text -whitespace
 
 # Canonical shop-management scripts retain the native CRLF root format.
 /linux-port-mt2009/client-root/uiscript/privateshopmanage.py whitespace=cr-at-eol

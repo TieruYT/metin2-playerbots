@@ -17,6 +17,23 @@ every version here.
 
 ---
 
+## 2.2.170 (2026-12-19)
+
+Nowe: Wyspy Przylądka NerrVoVy od 95 poziomu - cały pakiet, włączony od razu w każdym świecie: Wyprawa w nieznane, Strażnica Nemere, żywioły i Medale Żywiołów, talizmany, kuźnie Kima i Hwana, Krawcowa Mei, okno kostiumów oraz szarfy i transmutacja u Theowahdana. Towarzysz rozmawia z Tobą szeptem, a boty rozsądniej handlują księgami. Nowy plik gry - zaktualizuj klienta.
+
+- **Wyspy Przylądka** (włączone od razu; wyłączysz je w panelu klasycznym - Dodatki): cztery mapy Wysp ze świątynią Ochao, Zaklętym Lasem i historią Admirała Angmura, Wyprawa w nieznane w miejsce Hydry oraz Strażnica Nemere - pierwsza wyprawa (NerrVoVy).
+- **Żywioły:** Konfucjusz i Medale Żywiołów - siła i odporność na żywioły, odłamki i ikona żywiołu celu (NerrVoVy).
+- **Kuźnie i talizmany:** kuźnia Jae-seon Kima i płatnerza Hwana z recepturami z Wysp, a talizmany w nowym miejscu ekwipunku - ulepszane u kowala i zdobywane z bossów (NerrVoVy).
+- **Kostiumy:** nowe okno kostiumów - kostium, fryzura, wygląd broni i miejsce na pieczęć wierzchowca, a u Krawcowej Mei kostiumy Władcy Śmierci i Jotuna Thryma (NerrVoVy).
+- **Theowahdan:** w pierwszej wiosce każdego królestwa łączy szarfy na ramię i przenosi wygląd broni (transmutacja); karty szarf i transmutacji są w panelu klasycznym - Dodatki (NerrVoVy).
+- **Towarzysz:** rozmawia z właścicielem szeptem - powie, jak się czuje i czym się zajmuje, zrobi zakupy, ulepszy przedmiot u kowala, pójdzie na ryby, odpocznie, pohandluje, a za Twoją zgodą stanie do pojedynku.
+- **Boty i księgi:** boty trzymają mniej ksiąg dla siebie, wystawiają na ladach te, których szuka rynek, uzupełniają lady na początku i na końcu sesji, a księgi z ich toreb liczą się do ceny rynkowej (Kary, blipu, sosen).
+- **Rynek i rzemiosło:** stałe ceny towarów kowala, najlepsze bronie nie tanieją po starcie serwera, reset cen w panelu nie cofa obniżek, zielarze robią mikstury Baek-Go na rynek i kupują zioła z lad, a boty płacą za karnet wędkarski tyle co gracz (Kary).
+- **Boty:** otwierają skrzynie także w trakcie eventów i te z yangiem, przy pełnej torbie robią miejsce na własny łup, nie leczą się, gdy bije je gracz, i czekają u Stajennego jak gracz (noobsus, Schmori, holdt15, Kary).
+- **Zwierzaki Dracarys:** jedno tempo zdobywania doświadczenia dla graczy i botów, ustawiane w panelu, a przekąska białkowa działa na wyczerpanego zwierzaka (NerrVoVy).
+- **Poprawki:** Kamień Smoka z okna Alchemii trafia do otwartego sklepu offline z podpowiedzią ceny, w bardzo drogim sklepie offline znów zmienisz ceny (Sieru), zadania od poziomu pojawiają się zaraz po awansie z nagrody, postać zostaje na strzeżonej mapie po restarcie, Wiki pokazuje prawdziwy łup Wężowego Pola (Drip), a premia Ognistej Strzały na bossy jest w procentach.
+- **Launcher i panele:** launcher ponawia przerwaną budowę obrazu, przebudowuje obraz gry, którego sam nie zbudował, i mówi, który skrypt stracił kodowanie; ranking założonego ekwipunku w panelu (Colide).
+
 ## 2.2.169 (2026-12-13)
 
 Nowe: pasek obok ekwipunku z otwieraczem skrzyń, nowa oprawa Auto Łowów, Podgląd dla gości we wczesnym dostępie, opcjonalny Kołczan Ninji, Rozszerzona Wiki i Wieża Cieni w Wiki, kamienie Metin na mapie świata oraz Bambi z pauzą. Część nowości włączasz w panelu klasycznym. Nowy plik gry: Auto Łowy i strzała kołczanu.
