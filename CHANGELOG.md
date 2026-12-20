@@ -17,6 +17,15 @@ every version here.
 
 ---
 
+## 2.2.172 (2026-12-20)
+
+Poprawka Wysp Przylądka: Glejt Lodu wypada z bossów Wysp, w skrzyniach Nemere i Hydry są materiały do receptur Hwana, a talizmany dostają losowe bonusy. Poprawki Podglądu dla gości. Bez nowego pliku gry.
+
+- **Wyspy Przylądka:** bossowie Wysp rzadko upuszczają Glejt Lodu, więc Strażnica Nemere jest wreszcie dostępna; skrzynie Nemere i Hydry dają tymczasowo materiały do receptur i ulepszeń u Hwana, a podgląd „?” skarbu Hydry pokazuje jego zawartość (NerrVoVy).
+- **Talizmany:** dostają losowe bonusy przez Wzmocnienie Przedmiotu, Zaczarowanie Przedmiotu i Marmur Błogosławieństwa, tak jak inne przedmioty (NerrVoVy).
+- **Kuźnia Kima:** receptura Ostrza Smoczego Ognia bierze za podstawę Złodzieja Dusz +9 zamiast Magnetycznego Ostrza +9 (NerrVoVy).
+- **Podgląd dla gości:** stabilniejsze połączenie, które samo wraca po zerwaniu, lżejsza strona i trzy minuty na wejście z zaproszenia (Colide).
+
 ## 2.2.171 (2026-12-20)
 
 Poprawka: wysuwany panel Towarzysza znów się otwiera, Towarzysz odpowiada w oknie szeptu, a boty uczciwiej wyceniają niskie akcesoria. Bez nowego pliku gry.
