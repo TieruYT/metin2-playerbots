@@ -1,18 +1,18 @@
 {
   "schema": 1,
   "channel": "stable",
-  "statusMessage": "2.2.170 / klient 2.0.171: Wyspy Przylądka NerrVoVy w całości (włączone od razu), okno kostiumów, szarfy u Theowahdana, Towarzysz na szepty i nowy plik gry. Zamknij grę, zaktualizuj serwer i launcher, uruchom launcher ponownie, następnie zaktualizuj klienta.",
+  "statusMessage": "2.2.171 / klient 2.0.172: wysuwany panel Towarzysza znów się otwiera, Towarzysz odpowiada w oknie szeptu, a boty uczciwiej wyceniają niskie akcesoria. Bez nowego pliku gry. Zamknij grę, zaktualizuj serwer, następnie zaktualizuj klienta.",
   "server": {
-    "version": "2.2.170",
-    "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.170/metin2-server-protected-migration-2.2.170.zip",
-    "sha256": "5730C68ED9D8BAF7AD882F68E18BC881F7DEEED1EC4E1BB0A017B346D5D381FD",
-    "size": 201111432
+    "version": "2.2.171",
+    "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.171/metin2-server-protected-migration-2.2.171.zip",
+    "sha256": "053BBB594B1BDD689F9C89160178A942EE84EA7DC51C031C1437735BDB96E5C0",
+    "size": 201118141
   },
   "serverProtected": {
-    "version": "2.2.170",
-    "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.170/metin2-server-protected-update-2.2.170.zip",
-    "sha256": "135E56ED48B7263FD1A69D9136A4A7B94F90E5E17FE3DA4A355286FEED342592",
-    "size": 191154952
+    "version": "2.2.171",
+    "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.171/metin2-server-protected-update-2.2.171.zip",
+    "sha256": "855FEB8EA88379C8B943C196848651CB391DBD95DA2262D5327C08F7CC0AD246",
+    "size": 191161661
   },
   "protectedFrom": "2.2.39",
   "support": {
@@ -21,10 +21,10 @@
     "reportUrl": "https://script.google.com/macros/s/AKfycbweM8tWcvm59Va8BJxnS1z0o9L2GgtL0NXj6Yu_olAvJ7sPjnpckyGY6JB5fXH3lJYisA/exec?k=m2-7f3k9q"
   },
   "client": {
-    "version": "2.0.171",
-    "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.170/metin2-client-update-2.0.171.zip",
-    "sha256": "695522A70FDC9FA111BF49C898A946EC0A99D2367949B102714DC4ABFD86AD83",
-    "size": 587775041,
+    "version": "2.0.172",
+    "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.171/metin2-client-update-2.0.172.zip",
+    "sha256": "BFE7E9CBB3A4ED3D03E5588D9F04EC3988590910CC1AF1F5A2BFF1106AA4AF3E",
+    "size": 587774976,
     "requiresClientExe": true,
     "architecture": "x64",
     "nativeRuntime": [
@@ -110,7 +110,7 @@
       }
     ],
     "supplement": {
-      "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.170/metin2-client-update-2.0.171-supplement.zip",
+      "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.171/metin2-client-update-2.0.172-supplement.zip",
       "sha256": "325F053D8BECF30070E4D1BEBD161408A7770E7B1E11D1CFBE008F315CB13D51",
       "size": 4060,
       "files": [
@@ -191,6 +191,6 @@
     ],
     "build": 34
   },
-  "statusMessageEn": "2.2.170 / client 2.0.171: NerrVoVy's Cape Islands in full (on from the start), the costume window, Theowahdan's sashes, the companion by whisper and a new game file. Close the game, update the server and launcher, restart the launcher, then update the client.",
-  "publishedAt": "2026-12-20T00:58:59Z"
+  "statusMessageEn": "2.2.171 / client 2.0.172: the companion's slide-out panel opens again, the companion answers in the whisper window, and the bots price low accessories more fairly. No new game file. Close the game, update the server, then update the client.",
+  "publishedAt": "2026-12-20T12:05:50Z"
 }
