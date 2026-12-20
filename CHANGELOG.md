@@ -17,6 +17,13 @@ every version here.
 
 ---
 
+## 2.2.171 (2026-12-20)
+
+Poprawka: wysuwany panel Towarzysza znów się otwiera, Towarzysz odpowiada w oknie szeptu, a boty uczciwiej wyceniają niskie akcesoria. Bez nowego pliku gry.
+
+- **Towarzysz:** wysuwany panel obok ekwipunku znów się otwiera, a z nim magazyn Towarzysza; na Twój szept Towarzysz odpowiada szeptem, więc odpowiedź nie ginie już w czacie.
+- **Rynek:** boty wyceniają niskie bransolety, kolczyki, naszyjniki i buty z trzema lub czterema bonusami według lepszego odpowiednika - z trzema bonusami taniej niż z czterema, ale nigdy taniej niż ten sam przedmiot z niepotrzebnymi bonusami (Kary).
+
 ## 2.2.170 (2026-12-19)
 
 Nowe: Wyspy Przylądka NerrVoVy od 95 poziomu - cały pakiet, włączony od razu w każdym świecie: Wyprawa w nieznane, Strażnica Nemere, żywioły i Medale Żywiołów, talizmany, kuźnie Kima i Hwana, Krawcowa Mei, okno kostiumów oraz szarfy i transmutacja u Theowahdana. Towarzysz rozmawia z Tobą szeptem, a boty rozsądniej handlują księgami. Nowy plik gry - zaktualizuj klienta.
