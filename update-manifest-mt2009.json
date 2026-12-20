@@ -1,18 +1,18 @@
 {
   "schema": 1,
   "channel": "stable",
-  "statusMessage": "2.2.169 / klient 2.0.170: pasek ekwipunku z otwieraczem skrzyń, nowa oprawa Auto Łowów, Podgląd dla gości (wczesny dostęp), Kołczan Ninji i nowy plik gry (Auto Łowy). Zamknij grę, zaktualizuj serwer i launcher, uruchom launcher ponownie, następnie zaktualizuj klienta.",
+  "statusMessage": "2.2.170 / klient 2.0.171: Wyspy Przylądka NerrVoVy w całości (włączone od razu), okno kostiumów, szarfy u Theowahdana, Towarzysz na szepty i nowy plik gry. Zamknij grę, zaktualizuj serwer i launcher, uruchom launcher ponownie, następnie zaktualizuj klienta.",
   "server": {
-    "version": "2.2.169",
-    "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.169/metin2-server-protected-migration-2.2.169.zip",
-    "sha256": "C219291D47CEF4DA5D94AAF4A83D104BF9E8E5BDF8F2872DAD793F57F183FB9C",
-    "size": 200377600
+    "version": "2.2.170",
+    "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.170/metin2-server-protected-migration-2.2.170.zip",
+    "sha256": "5730C68ED9D8BAF7AD882F68E18BC881F7DEEED1EC4E1BB0A017B346D5D381FD",
+    "size": 201111432
   },
   "serverProtected": {
-    "version": "2.2.169",
-    "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.169/metin2-server-protected-update-2.2.169.zip",
-    "sha256": "A2EED708457E595512D3CA21B44535356DE1F5C39A14C64F05C8E593FA2DC7A5",
-    "size": 190421120
+    "version": "2.2.170",
+    "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.170/metin2-server-protected-update-2.2.170.zip",
+    "sha256": "135E56ED48B7263FD1A69D9136A4A7B94F90E5E17FE3DA4A355286FEED342592",
+    "size": 191154952
   },
   "protectedFrom": "2.2.39",
   "support": {
@@ -21,10 +21,10 @@
     "reportUrl": "https://script.google.com/macros/s/AKfycbweM8tWcvm59Va8BJxnS1z0o9L2GgtL0NXj6Yu_olAvJ7sPjnpckyGY6JB5fXH3lJYisA/exec?k=m2-7f3k9q"
   },
   "client": {
-    "version": "2.0.170",
-    "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.169/metin2-client-update-2.0.170.zip",
-    "sha256": "4557829D94B93B6A8BB650C0E7B5A86716CD7888470A2E3B464B22135B4E6655",
-    "size": 555769523,
+    "version": "2.0.171",
+    "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.170/metin2-client-update-2.0.171.zip",
+    "sha256": "695522A70FDC9FA111BF49C898A946EC0A99D2367949B102714DC4ABFD86AD83",
+    "size": 587775041,
     "requiresClientExe": true,
     "architecture": "x64",
     "nativeRuntime": [
@@ -110,7 +110,7 @@
       }
     ],
     "supplement": {
-      "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.169/metin2-client-update-2.0.170-supplement.zip",
+      "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.170/metin2-client-update-2.0.171-supplement.zip",
       "sha256": "325F053D8BECF30070E4D1BEBD161408A7770E7B1E11D1CFBE008F315CB13D51",
       "size": 4060,
       "files": [
@@ -121,9 +121,9 @@
     }
   },
   "clientExe": {
-    "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.169/metin2client.exe",
-    "sha256": "DC4E2C96BBBAB8EF68295228405CBC7F16CD5F28903CA37B9135A0E3B39D65F6",
-    "size": 11085312,
+    "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.170/metin2client.exe",
+    "sha256": "0505AA6BF0CDAE2A81507379C1B9A2B461F69B0729C1900D9D28157E4CF68661",
+    "size": 11123200,
     "replaces": [
       "8263F81BFACDFA4A664C1F2A8CE846AEE14F19E584DB40A43F3184FEF1A59531",
       "752623560AB54E2F3F84FF9ADB8961D73E2E289634075118D3FBEA984CFCEFB1",
@@ -186,10 +186,11 @@
       "946738F00768F4B18994AB66358387966EDA2F2AC6791D5DD1C8FC7FFB10C1BD",
       "2575692C87CE9470A289E3BD3E8078D6B1E86C7A9FBAF8D4B0CBDCAC6837FB25",
       "164FCFE98E7D7A79058B0C81D01A076598CF77E3ABAB71CF32FD1D1835E5C9DC",
-      "0505AA6BF0CDAE2A81507379C1B9A2B461F69B0729C1900D9D28157E4CF68661",
-      "16476A940DD334D326647112F2037CD77B342FDB11DD0067DD03D3A03A238D06"
-    ]
+      "16476A940DD334D326647112F2037CD77B342FDB11DD0067DD03D3A03A238D06",
+      "DC4E2C96BBBAB8EF68295228405CBC7F16CD5F28903CA37B9135A0E3B39D65F6"
+    ],
+    "build": 34
   },
-  "statusMessageEn": "2.2.169 / client 2.0.170: the inventory bar with a chest opener, a new Auto Hunt look, the guest preview (early access), the Ninja Quiver and a new game file (Auto Hunt). Close the game, update the server and launcher, restart the launcher, then update the client.",
-  "publishedAt": "2026-12-13T22:08:55Z"
+  "statusMessageEn": "2.2.170 / client 2.0.171: NerrVoVy's Cape Islands in full (on from the start), the costume window, Theowahdan's sashes, the companion by whisper and a new game file. Close the game, update the server and launcher, restart the launcher, then update the client.",
+  "publishedAt": "2026-12-20T00:58:59Z"
 }
