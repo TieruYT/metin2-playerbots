@@ -1,18 +1,18 @@
 {
   "schema": 1,
   "channel": "stable",
-  "statusMessage": "2.2.171 / klient 2.0.172: wysuwany panel Towarzysza znów się otwiera, Towarzysz odpowiada w oknie szeptu, a boty uczciwiej wyceniają niskie akcesoria. Bez nowego pliku gry. Zamknij grę, zaktualizuj serwer, następnie zaktualizuj klienta.",
+  "statusMessage": "2.2.172 / klient 2.0.173: Glejt Lodu z bossów Wysp Przylądka (Strażnica Nemere dostępna), materiały do receptur Hwana w skrzyniach Nemere i Hydry, losowe bonusy talizmanów i poprawki Podglądu dla gości. Bez nowego pliku gry. Zamknij grę, zaktualizuj serwer, następnie zaktualizuj klienta.",
   "server": {
-    "version": "2.2.171",
-    "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.171/metin2-server-protected-migration-2.2.171.zip",
-    "sha256": "053BBB594B1BDD689F9C89160178A942EE84EA7DC51C031C1437735BDB96E5C0",
-    "size": 201118141
+    "version": "2.2.172",
+    "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.172/metin2-server-protected-migration-2.2.172.zip",
+    "sha256": "1D79F8B5FDB7263FEC99A47AD1BB3A793CF8B9903B9FF8781D011D363085FC3E",
+    "size": 201133960
   },
   "serverProtected": {
-    "version": "2.2.171",
-    "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.171/metin2-server-protected-update-2.2.171.zip",
-    "sha256": "855FEB8EA88379C8B943C196848651CB391DBD95DA2262D5327C08F7CC0AD246",
-    "size": 191161661
+    "version": "2.2.172",
+    "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.172/metin2-server-protected-update-2.2.172.zip",
+    "sha256": "08D71762CF36185661F4AEDBBF58D6CA0DA5F799016BA121FB8181D6FC5EE507",
+    "size": 191177480
   },
   "protectedFrom": "2.2.39",
   "support": {
@@ -21,9 +21,9 @@
     "reportUrl": "https://script.google.com/macros/s/AKfycbweM8tWcvm59Va8BJxnS1z0o9L2GgtL0NXj6Yu_olAvJ7sPjnpckyGY6JB5fXH3lJYisA/exec?k=m2-7f3k9q"
   },
   "client": {
-    "version": "2.0.172",
-    "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.171/metin2-client-update-2.0.172.zip",
-    "sha256": "BFE7E9CBB3A4ED3D03E5588D9F04EC3988590910CC1AF1F5A2BFF1106AA4AF3E",
+    "version": "2.0.173",
+    "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.172/metin2-client-update-2.0.173.zip",
+    "sha256": "57DED17221758D8A56C3DE612F9B13D93E7C94F0B77B2A2E682082C07017F8E4",
     "size": 587774976,
     "requiresClientExe": true,
     "architecture": "x64",
@@ -110,7 +110,7 @@
       }
     ],
     "supplement": {
-      "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.171/metin2-client-update-2.0.172-supplement.zip",
+      "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.172/metin2-client-update-2.0.173-supplement.zip",
       "sha256": "325F053D8BECF30070E4D1BEBD161408A7770E7B1E11D1CFBE008F315CB13D51",
       "size": 4060,
       "files": [
@@ -191,6 +191,6 @@
     ],
     "build": 34
   },
-  "statusMessageEn": "2.2.171 / client 2.0.172: the companion's slide-out panel opens again, the companion answers in the whisper window, and the bots price low accessories more fairly. No new game file. Close the game, update the server, then update the client.",
-  "publishedAt": "2026-12-20T12:05:50Z"
+  "statusMessageEn": "2.2.172 / client 2.0.173: the Ice Pass from the Cape Islands' bosses (Nemere's Watchtower reachable), materials for Hwan's recipes in Nemere's and the Hydra's chests, random bonuses on talismans and guest preview fixes. No new game file. Close the game, update the server, then update the client.",
+  "publishedAt": "2026-12-20T15:50:49Z"
 }
