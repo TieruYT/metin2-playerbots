@@ -17,6 +17,24 @@ every version here.
 
 ---
 
+## 2.2.174 (2026-12-23)
+
+- **Rozłączenia.** Szybkie zaznaczanie przedmiotów, sprzedaż kilku naraz i teleporty nie powinny już wyrzucać z gry. Klient potrafił w jednej chwili wysłać ponad sto zapytań o ten sam przedmiot i sam zrywał przez to połączenie.
+- **Towarzysz.** PŻ, PE, sprint i kulki EXP są teraz na wysuwanej szufladzie pod zakładkami jego okna. Otwiera ją rączka ze strzałką. Towarzysz sam sprzedaje też łupy, gdy ma pełny plecak. Wyłączysz to w jego opcjach.
+- **Strażnica Nemere.** Nemere i Mroźna Broda nie odskakują już od mocnych ciosów. Gdy zginiesz i wrócisz do miasta, gra przypomni, że masz chwilę na powrót do środka.
+- **Wyprawa w nieznane.** Umiejętności na cel, w tym Szamana uzdrowiciela, działają na głowy Hydry.
+- **Auto Łowy.** Broszura Szermierki jest na liście materiałów, a Enter w wyszukiwarce filtra pokazuje wyniki.
+- **Rynek.** Jaskiniowy Grzyb ma wreszcie normalną cenę, a boty same poprawiają stare oferty wystawione prawie za darmo. Mikstury z tego grzyba będą przez to droższe.
+- **Reputacja.** Za Metiny, minibossy i bossy dostajesz teraz tyle samo punktów w każdej frakcji, w większości więcej niż dotąd.
+- **Peleryny Męstwa** z potworów łączą się w stosy.
+- **Eventy.** Gdy wyłączysz serwer w trakcie eventu, po jego końcu stawki wracają do normy.
+- **Launcher.** Gdy odmówisz aktualizacji serwera, launcher zostawi też starego klienta, żeby obie strony do siebie pasowały. Powie też, gdy boty czekają z wejściem na Ciebie.
+- **Język turecki.** Dodaliśmy poprawki tłumaczenia od Saida. Dzięki!
+
+**Zmieniałeś stawkę EXP świata na niższą niż zwykła?** Do tej pory gra ją pomijała. Teraz naprawdę spowalnia zdobywanie poziomów, więc sprawdź ją w panelu przed startem.
+
+Zamknij grę, zaktualizuj serwer, a potem klienta do 2.0.175 z nowym plikiem gry (EXE 38).
+
 ## 2.2.173 (2026-12-21)
 
 W Zaklętym Lesie potwory znów mają nazwy i można je wybierać w Autołowach. Dodaliśmy brakujące tekstury i poprawiliśmy efekt Metinów.
