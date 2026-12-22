@@ -1,18 +1,18 @@
 {
   "schema": 1,
   "channel": "stable",
-  "statusMessage": "2.2.172 / klient 2.0.173: Glejt Lodu z bossów Wysp Przylądka (Strażnica Nemere dostępna), materiały do receptur Hwana w skrzyniach Nemere i Hydry, losowe bonusy talizmanów i poprawki Podglądu dla gości. Bez nowego pliku gry. Zamknij grę, zaktualizuj serwer, następnie zaktualizuj klienta.",
+  "statusMessage": "2.2.173 / klient 2.0.174 • Zaklęty Las, tekstury, kostiumy, handel, żywioły i podgląd szans na łup. Zamknij grę, zaktualizuj serwer, następnie klienta wraz z plikiem gry (EXE 35).",
   "server": {
-    "version": "2.2.172",
-    "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.172/metin2-server-protected-migration-2.2.172.zip",
-    "sha256": "1D79F8B5FDB7263FEC99A47AD1BB3A793CF8B9903B9FF8781D011D363085FC3E",
-    "size": 201133960
+    "version": "2.2.173",
+    "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.173/metin2-server-protected-migration-2.2.173.zip",
+    "sha256": "9ECA319ABFB08E6193121F15B9F25EE513F091541220A7E63FCF1D9DD31A3979",
+    "size": 201143809
   },
   "serverProtected": {
-    "version": "2.2.172",
-    "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.172/metin2-server-protected-update-2.2.172.zip",
-    "sha256": "08D71762CF36185661F4AEDBBF58D6CA0DA5F799016BA121FB8181D6FC5EE507",
-    "size": 191177480
+    "version": "2.2.173",
+    "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.173/metin2-server-protected-update-2.2.173.zip",
+    "sha256": "A5DB08BD6F93132D7BECACCA9BFB39425B3F8644C21DDD45A8E7017BBAFDA9DB",
+    "size": 191187329
   },
   "protectedFrom": "2.2.39",
   "support": {
@@ -21,10 +21,10 @@
     "reportUrl": "https://script.google.com/macros/s/AKfycbweM8tWcvm59Va8BJxnS1z0o9L2GgtL0NXj6Yu_olAvJ7sPjnpckyGY6JB5fXH3lJYisA/exec?k=m2-7f3k9q"
   },
   "client": {
-    "version": "2.0.173",
-    "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.172/metin2-client-update-2.0.173.zip",
-    "sha256": "57DED17221758D8A56C3DE612F9B13D93E7C94F0B77B2A2E682082C07017F8E4",
-    "size": 587774976,
+    "version": "2.0.174",
+    "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.173/metin2-client-update-2.0.174.zip",
+    "sha256": "4B281DB1EBE72E3CF5F06A2835F84A5B86CF542D9A652F2AA3F327CFCAB2D1F5",
+    "size": 692962473,
     "requiresClientExe": true,
     "architecture": "x64",
     "nativeRuntime": [
@@ -110,7 +110,7 @@
       }
     ],
     "supplement": {
-      "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.172/metin2-client-update-2.0.173-supplement.zip",
+      "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.173/metin2-client-update-2.0.174-supplement.zip",
       "sha256": "325F053D8BECF30070E4D1BEBD161408A7770E7B1E11D1CFBE008F315CB13D51",
       "size": 4060,
       "files": [
@@ -121,9 +121,9 @@
     }
   },
   "clientExe": {
-    "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.170/metin2client.exe",
-    "sha256": "0505AA6BF0CDAE2A81507379C1B9A2B461F69B0729C1900D9D28157E4CF68661",
-    "size": 11123200,
+    "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.173/metin2client.exe",
+    "sha256": "F09CFC55FEEB9E7AB277D5AE8FB35068571E96238173D9D93BA8B8EAE4A3B217",
+    "size": 11125760,
     "replaces": [
       "8263F81BFACDFA4A664C1F2A8CE846AEE14F19E584DB40A43F3184FEF1A59531",
       "752623560AB54E2F3F84FF9ADB8961D73E2E289634075118D3FBEA984CFCEFB1",
@@ -187,10 +187,11 @@
       "2575692C87CE9470A289E3BD3E8078D6B1E86C7A9FBAF8D4B0CBDCAC6837FB25",
       "164FCFE98E7D7A79058B0C81D01A076598CF77E3ABAB71CF32FD1D1835E5C9DC",
       "16476A940DD334D326647112F2037CD77B342FDB11DD0067DD03D3A03A238D06",
-      "DC4E2C96BBBAB8EF68295228405CBC7F16CD5F28903CA37B9135A0E3B39D65F6"
+      "DC4E2C96BBBAB8EF68295228405CBC7F16CD5F28903CA37B9135A0E3B39D65F6",
+      "0505AA6BF0CDAE2A81507379C1B9A2B461F69B0729C1900D9D28157E4CF68661"
     ],
-    "build": 34
+    "build": 35
   },
-  "statusMessageEn": "2.2.172 / client 2.0.173: the Ice Pass from the Cape Islands' bosses (Nemere's Watchtower reachable), materials for Hwan's recipes in Nemere's and the Hydra's chests, random bonuses on talismans and guest preview fixes. No new game file. Close the game, update the server, then update the client.",
-  "publishedAt": "2026-12-20T15:50:49Z"
+  "statusMessageEn": "2.2.173 / client 2.0.174 • Enchanted Forest, textures, costumes, trading, elements and drop chances. Close the game and update the server, then the client including the game executable (build 35).",
+  "publishedAt": "2026-12-22T06:34:31Z"
 }
