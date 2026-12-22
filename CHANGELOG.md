@@ -17,6 +17,17 @@ every version here.
 
 ---
 
+## 2.2.173 (2026-12-21)
+
+W Zaklętym Lesie potwory znów mają nazwy i można je wybierać w Autołowach. Dodaliśmy brakujące tekstury i poprawiliśmy efekt Metinów.
+
+- **Handel.** Przy sprzedaży wielu stosów u NPC klient czeka na potwierdzenie poprzedniej sprzedaży. Sprawdzanie żywiołów nie wykorzystuje już limitu zapytań o ceny.
+- **Łupy.** W podglądzie pod znakiem zapytania każdy gracz może sprawdzić szanse na łup. Zasady losowania pozostają bez zmian.
+- **Ekwipunek.** Po zmianie kanału gra odświeża żywioł założonej broni. Uzupełniliśmy modele i ikony kostiumów oraz fryzur.
+- **Dane świata.** Nazwy przedmiotów zmienione w panelu są widoczne w grze po synchronizacji.
+
+Zamknij grę, zaktualizuj serwer, a następnie klienta do 2.0.174 wraz z nowym plikiem gry (EXE 35).
+
 ## 2.2.172 (2026-12-20)
 
 Poprawka Wysp Przylądka: Glejt Lodu wypada z bossów Wysp, w skrzyniach Nemere i Hydry są materiały do receptur Hwana, a talizmany dostają losowe bonusy. Poprawki Podglądu dla gości. Bez nowego pliku gry.
