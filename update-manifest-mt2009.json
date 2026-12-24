@@ -1,18 +1,24 @@
 {
   "schema": 1,
   "channel": "stable",
-  "statusMessage": "2.2.174 / klient 2.0.175 • Szuflada Towarzysza, Nemere bez odskoków, głowy Hydry, rozłączenia przy sprzedaży, ceny na rynku i stawka EXP świata. Zamknij grę, zaktualizuj serwer, następnie klienta wraz z plikiem gry (EXE 38).",
+  "statusMessage": "2.2.175 / klient 2.0.176 • Gra bez Dockera (wersja próbna), trzy wyprawy na Wyspach, Tryb bota u Towarzysza, sprawiedliwsze ceny broni i lżejszy serwer. Zamknij grę, zaktualizuj serwer, następnie klienta wraz z plikiem gry (EXE 39).",
   "server": {
-    "version": "2.2.174",
-    "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.174/metin2-server-protected-migration-2.2.174.zip",
-    "sha256": "99DC8E8FCBE711146EFFB836DCAD612AC2A8736FBF3B403642A5707709CE68DD",
-    "size": 201171801
+    "version": "2.2.175",
+    "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.175/metin2-server-protected-migration-2.2.175.zip",
+    "sha256": "3024F0CAB4340AFC4FB2479128E2974927AC17C00BAE3AD1340BC174EC36B9EA",
+    "size": 201595009
   },
   "serverProtected": {
-    "version": "2.2.174",
-    "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.174/metin2-server-protected-update-2.2.174.zip",
-    "sha256": "8C3CB7D72A1078B5AECA60A8D04DC2ACE22485C3C087E6665F4BA5ACDA2FF4DF",
-    "size": 191215321
+    "version": "2.2.175",
+    "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.175/metin2-server-protected-update-2.2.175.zip",
+    "sha256": "AF3FF405276A2DEBCCC96D6182E5C4C7CF36AC9914F1A0490616B9764D1E9637",
+    "size": 191638529
+  },
+  "serverNative": {
+    "version": "2.2.175",
+    "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.175/metin2-server-native-2.2.175.zip",
+    "sha256": "BF77E61643C77567EFD0DE9056455539822E393A6B8376362C8CC2EC8AD1CF72",
+    "size": 62938635
   },
   "protectedFrom": "2.2.39",
   "support": {
@@ -21,10 +27,10 @@
     "reportUrl": "https://script.google.com/macros/s/AKfycbweM8tWcvm59Va8BJxnS1z0o9L2GgtL0NXj6Yu_olAvJ7sPjnpckyGY6JB5fXH3lJYisA/exec?k=m2-7f3k9q"
   },
   "client": {
-    "version": "2.0.175",
-    "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.174/metin2-client-update-2.0.175.zip",
-    "sha256": "B36917EA0448D9D2016E6B5098C1216CAB90E42C2B4BDA93C5D9A79C332AF6A6",
-    "size": 693761879,
+    "version": "2.0.176",
+    "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.175/metin2-client-update-2.0.176.zip",
+    "sha256": "745CAE2E36CDE1D91F37DBDD1AA59D689F9C6BFAB398F68D161DEE236A97A911",
+    "size": 699344860,
     "requiresClientExe": true,
     "architecture": "x64",
     "nativeRuntime": [
@@ -110,7 +116,7 @@
       }
     ],
     "supplement": {
-      "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.174/metin2-client-update-2.0.175-supplement.zip",
+      "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.175/metin2-client-update-2.0.176-supplement.zip",
       "sha256": "325F053D8BECF30070E4D1BEBD161408A7770E7B1E11D1CFBE008F315CB13D51",
       "size": 4060,
       "files": [
@@ -121,9 +127,9 @@
     }
   },
   "clientExe": {
-    "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.174/metin2client.exe",
-    "sha256": "8544FEE95B61919ED9BFEB3A94CECB6BEDDEAF0255DC4D2414492697C2B14D7D",
-    "size": 11125760,
+    "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.175/metin2client.exe",
+    "sha256": "F4C800BBC6EF713D55B131D31F724E66D32DAF60A5E3A930795EC85A8FF7422E",
+    "size": 11122176,
     "replaces": [
       "8263F81BFACDFA4A664C1F2A8CE846AEE14F19E584DB40A43F3184FEF1A59531",
       "752623560AB54E2F3F84FF9ADB8961D73E2E289634075118D3FBEA984CFCEFB1",
@@ -189,10 +195,11 @@
       "16476A940DD334D326647112F2037CD77B342FDB11DD0067DD03D3A03A238D06",
       "DC4E2C96BBBAB8EF68295228405CBC7F16CD5F28903CA37B9135A0E3B39D65F6",
       "0505AA6BF0CDAE2A81507379C1B9A2B461F69B0729C1900D9D28157E4CF68661",
-      "F09CFC55FEEB9E7AB277D5AE8FB35068571E96238173D9D93BA8B8EAE4A3B217"
+      "F09CFC55FEEB9E7AB277D5AE8FB35068571E96238173D9D93BA8B8EAE4A3B217",
+      "8544FEE95B61919ED9BFEB3A94CECB6BEDDEAF0255DC4D2414492697C2B14D7D"
     ],
-    "build": 38
+    "build": 39
   },
-  "statusMessageEn": "2.2.174 / client 2.0.175 • Companion drawer, Nemere stands firm, the Hydra's heads, disconnects while selling, market prices and the world's EXP rate. Close the game and update the server, then the client including the game executable (build 38).",
-  "publishedAt": "2026-12-22T23:35:05Z"
+  "statusMessageEn": "2.2.175 / client 2.0.176 • Play without Docker (trial), three expeditions on the Islands, the Companion's Bot mode, fairer weapon prices and a lighter server. Close the game and update the server, then the client including the game executable (build 39).",
+  "publishedAt": "2026-12-24T09:56:58Z"
 }
