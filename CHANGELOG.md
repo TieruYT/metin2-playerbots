@@ -17,6 +17,28 @@ every version here.
 
 ---
 
+## 2.2.175 (2026-12-24)
+
+- **Gra bez Dockera.** W ustawieniach launchera wybierasz, jak ma działać serwer: przez Dockera, jak dotąd, albo bez niego. Launcher sam robi kopię i przenosi świat w obie strony. To wersja próbna, a Docker zostaje domyślny.
+- **Wyspy Przylądka.** Trzy nowe wyprawy: Razador, Meley oraz Jotun Thrym w Erebu. Polowania sięgają 120 poziomu, wyprawa do Hydry kosztuje 10 milionów yang od osoby, a sklep Krawcowej Mei ustawisz w panelu. Do Hydry popłyniesz dopiero po ukończeniu czterech wypraw: Nemere, Razadora, Meley i Erebu. Po rozłączeniu masz kilka minut, żeby wrócić na wyprawę.
+- **Kamienie z Wysp.** Surowy rubin, granat, szmaragd i szafir wytopisz u Alchemika na Przylądku albo u Alchemika swojej gildii.
+- **Broń dwuręczna.** Jej droga prowadzi teraz przez poziomy 65, 80, 95 i 105, tak jak w innych broniach. Ostrze Słońca +0 do +3 zmienia przez to wymagany poziom: jeśli nie masz jeszcze 95, po zalogowaniu znajdziesz je w plecaku, a gdy plecak jest pełny, zostanie w ręce.
+- **Tytuły.** Widmo Wieży, Pan Żaru i Strażnik Katakumb.
+- **Towarzysz, Tryb bota.** Nowy przełącznik w jego oknie. Gdy wyjdziesz z gry, Towarzysz żyje jak zwykły bot, a po Twoim powrocie zdaje raport. Swoje rzeczy ulepsza przy tym na własne ryzyko, tak jak bot. Rzeczy od Ciebie i zablokowanych nie rusza.
+- **Towarzysz bez Ciebie.** Nie stoi już bezczynnie, gdy nie może łowić, rzadziej chodzi do swojej lady i wybiera mapy na swoje siły. Z pełną torbą otwiera żywe ryby, a martwe chowa do magazynu. Rudę przetapia tak samo jak gracz.
+- **Towarzysz przy Tobie.** Gdy kończą mu się mikstury, pisze na PW i pyta, czy mu podrzucisz, czy ma iść do miasta. W grupie z Tobą zostawia z Twojego łupu to, czego nie bierze Twój filtr w Auto Łowach.
+- **Towarzysz, wygoda.** Oddaje drobiazgi jednym przyciskiem, po łowieniu wraca do tej samej broni, a wyłączone „U kowala” zatrzymuje wszystkie jego ulepszenia. Wybierasz, ile grup zwabia, i możesz zajrzeć do niego z innego kanału.
+- **Boty.** Przyjmują zaproszenie gracza, nawet gdy są w grupie z innymi botami. Odkładają na jedną upatrzoną lepszą rzecz. Droperzy wracają na swój kanał, a bot z pełną torbą nie utknie w wiosce. Najlepsze kamienie dusz trafiają w najlepszy sprzęt. Kantor botów zniknął.
+- **Rynek.** Broń z wysokimi średnimi i obrażeniami umiejętności nie tanieje i kosztuje tyle, ile jest warta. Boty robią pergamin i Magiczny Pył z tanich ksiąg i kamieni dusz, a Soon przyjmuje od gracza więcej rodzajów ksiąg.
+- **Nowe przełączniki w panelu, domyślnie wyłączone.** Umiejętności obszarowe trafiające wszystko w zasięgu, losowe wydarzenia, codzienne nowe boty i pożegnania odchodzących, trzy opcje droperów.
+- **Podnoszenie łupu.** Klawisz Z i Auto Łowy omijają przedmiot, którego nie da się podnieść, i biorą następny.
+- **Reputacja.** Drassul i Sszaruk dają znów mniej punktów, a Szkarłatny Żądłak zaczyna je dawać.
+- **Porządki** w dawnych przepisach.
+- **Rozłączenia.** Klient nie zrywa już sam połączenia, gdy naraz wyśle zbyt dużo.
+- **Wydajność.** Ta sama liczba botów zużywa wyraźnie mniej procesora.
+
+Zamknij grę, zaktualizuj serwer, a potem klienta do 2.0.176 z nowym plikiem gry (EXE 39).
+
 ## 2.2.174 (2026-12-23)
 
 - **Rozłączenia.** Szybkie zaznaczanie przedmiotów, sprzedaż kilku naraz i teleporty nie powinny już wyrzucać z gry. Klient potrafił w jednej chwili wysłać ponad sto zapytań o ten sam przedmiot i sam zrywał przez to połączenie.

@@ -129,6 +129,8 @@ From version 2.2.55 the project is under **[CC BY-NC-ND 4.0](https://creativecom
 
 Versions up to and including 2.2.16 are under the MIT licence ([LICENSE-MIT.txt](LICENSE-MIT.txt)), and versions 2.2.17 to 2.2.54 under CC BY-NC-SA 4.0. Metin2 belongs to Ymir Interactive and Webzen, and the server-file packages to their authors. Details are in [LICENSE](LICENSE) and [NOTICE.md](NOTICE.md).
 
+The Windows edition without Docker uses programs of other authors, among them [MariaDB](https://mariadb.org/), [Python](https://www.python.org/), [GNU Bash](https://www.gnu.org/software/bash/), [MSYS2](https://www.msys2.org/) and [DevIL](https://openil.sourceforge.net/). The whole list with the licences and the source code: [ZRODLA-ZEWNETRZNE.md](ZRODLA-ZEWNETRZNE.md).
+
 **Metin2 files in the packages.** The project's packages (the full package and the client and server updates) also contain files that are not the work of the project's authors: the Metin2 client and game data, which belong to Ymir Interactive and Webzen, and the files of the server-file packages (r40250 by TMP4, mt2009 by Martysama). The project's licence does not cover them and gives no rights to them. The permission to share the packages unchanged covers only the work of the project's authors.
 
 ### Removal requests

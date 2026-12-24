@@ -127,6 +127,16 @@ i na niej zostają. Ich historia jest w tym repozytorium.
 - **Biblioteki stron trzecich** w źródłach gry (Python 2.7, LZ4, MariaDB
   Connector/C, fragmenty Boost i inne). Mają własne licencje, zapisane w ich
   plikach.
+- **Programy innych autorów w wersji na Windows bez Dockera**: MariaDB, Python,
+  Bash i narzędzia GNU, MSYS2, DevIL i pozostałe wymienione w pliku
+  [ZRODLA-ZEWNETRZNE.md](ZRODLA-ZEWNETRZNE.md). Obowiązują ich własne licencje.
+  Zastrzeżenia tego projektu, w tym zakaz zmieniania, dekompilacji i inżynierii
+  wstecznej, ich nie dotyczą i nie ograniczają praw, które te licencje dają.
+  Dotyczy to w szczególności bibliotek na licencji LGPL (MariaDB Connector/C
+  i DevIL): są osobnymi plikami DLL, wolno je zmieniać i zastępować własnymi
+  wersjami, a także analizować programy projektu w zakresie potrzebnym do
+  usunięcia błędów po takiej zmianie. Kod źródłowy programów na licencjach GPL
+  i LGPL jest w wydaniu „Źródła programów innych autorów”.
 
 Paczki projektu (pełna paczka i aktualizacje klienta i serwera) zawierają też
 takie pliki: klienta i dane gry Metin2 oraz pliki pakietów serwerowych.
@@ -280,6 +290,17 @@ this repository.
 - **Third-party libraries** inside the game source (Python 2.7, LZ4, MariaDB
   Connector/C, Boost fragments and others). They carry their own licences, in
   their own files.
+- **Programs of other authors in the Windows edition without Docker**: MariaDB,
+  Python, Bash and the GNU tools, MSYS2, DevIL and the others
+  [ZRODLA-ZEWNETRZNE.md](ZRODLA-ZEWNETRZNE.md) lists. Their own licences apply.
+  This project's reservations, the ban on modification, decompilation and
+  reverse engineering among them, do not cover them and take away none of the
+  rights those licences give. This holds above all for the libraries under the
+  LGPL (MariaDB Connector/C and DevIL): they are DLL files of their own, you may
+  change them and put your own versions in their place, and you may reverse
+  engineer the project's programs as far as debugging such a change needs. The
+  source code of the programs under the GPL and the LGPL is in the release
+  "Sources of the programs of other authors".
 
 The project's packages (the full package and the client and server updates)
 also contain such files: the Metin2 client and game data, and the files of the

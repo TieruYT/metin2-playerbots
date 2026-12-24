@@ -13,6 +13,9 @@ permissions:
 
 jobs:
   announce:
+    # A version's release (v2.2.175) and nothing else: the sources of the
+    # programs of other authors have a release of their own, which is no news.
+    if: github.event_name != 'release' || startsWith(github.event.release.tag_name, 'v')
     runs-on: ubuntu-latest
     steps:
       - name: Read the release to announce

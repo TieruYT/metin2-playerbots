@@ -140,3 +140,6 @@ docs/patches/*.patch -whitespace
 
 # Canonical shop-management scripts retain the native CRLF root format.
 /linux-port-mt2009/client-root/uiscript/privateshopmanage.py whitespace=cr-at-eol
+
+# cmd.exe loses its labels in a batch file with LF endings.
+native-windows/app/*.bat text eol=crlf
