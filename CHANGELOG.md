@@ -17,6 +17,27 @@ every version here.
 
 ---
 
+## 2.2.177 (2026-12-25)
+
+- **Boty wracają na świat wczytany z kopii.** Po przywróceniu świata z włączoną Rotacją boty znikały, a Towarzysz nie przychodził. Taki świat naprawi się sam przy pierwszym uruchomieniu, a postacie i przedmioty zostają bez zmian. Boty wchodzą stopniowo, więc na pełny świat poczekaj około godziny. Dziękujemy graczowi, który przysłał zgłoszenie z logami.
+- **Stabilność.** Naprawiliśmy rzadkie zawieszenie serwera przy dużej liczbie botów.
+- **Loch Małp.** Boty sprawdzają, co stoi w następnej komnacie, i omijają komnaty, które są dla nich za trudne. Dotyczy to łatwych lochów.
+- **Zbieracze w wioskach.** Boty, które polują przy swojej wiosce, dłużej zostają na polowaniu, zamiast co kilka minut biegać do handlarza. Zbieracze Metinów nie blokują już innym botom miejsca przy Mu-Rangu.
+- **Mniej pustych wizyt w mieście.** Boty rzadziej wracają po sprzęt, którego nie ma u handlarzy, i więcej czasu spędzają na polowaniu.
+- **Zapas mikstur.** Boty noszą więcej mikstur, dobranych do poziomu, i nie biegają już do miasta, żeby sprzedać kilka zbędnych sztuk.
+- **Powalony bot leży jak gracz.** Gdy przewrócisz bota mocnym ciosem albo umiejętnością, przez chwilę nie bije, nie rzuca umiejętności i nie chodzi. Tak samo jest, gdy powali go inny bot albo Towarzysz.
+- **Pojedynki botów.** Boty nie szukają już zwady na parterze Wieży Demonów, gdzie nie mogą się zranić, i nie zaczynają pojedynku po skończonej walce.
+- **Wieża Demonów, Świątynia Hwang i Ognista Ziemia.** Odłamki Świątynnej Pieczęci i Żary Chaosu wypadają tylko tyle razy, ile potrzebuje Twoje zadanie (zgłosił NerrVoVy).
+- **Towarzysz (NerrVoVy).** Nie chowa już do depozytu przedmiotów potrzebnych do swoich misji. Gdy przełożysz mu taki przedmiot z depozytu do torby, gra zapyta, czy jest do misji, czy na przechowanie.
+- **Połysk broni (NerrVoVy).** Bronie demoniczne i cyjanitowe błyszczą tym mocniej, im wyższy plus, tak jak pozostałe. Poprawiliśmy też połysk broni na 95 poziom, który w 2.2.176 był zbyt mocny.
+- **Smocze Jajo i kuźnie (NerrVoVy).** Światło pod Smoczym Jajem w Schronieniu Meley nie zaciemnia już podłogi. W oknach Kima i Hwana bronie stoją razem, nad zbrojami.
+- **Płonący Duch (NerrVoVy).** Ma jednolite animacje i poświatę.
+- **Edytor bazy danych.** Możesz pokazać do 500 pozycji na stronie i jednym przyciskiem zmienić wszystkie pasujące do wyszukiwania lub filtra, z podglądem i jednym „Cofnij” (pomysł: wecouldbelovers).
+- **Wiki.** Nowe poradniki do pięciu wypraw na Wyspach Przylądka, po polsku i angielsku (NerrVoVy).
+- **Lody z Syropem i Kawałek Mapy** mają wreszcie właściwe nazwy i opisy (NerrVoVy).
+
+Klient 2.0.178, plik gry bez zmian (EXE 39).
+
 ## 2.2.176 (2026-12-25)
 
 - **Zanim zaktualizujesz, zajrzyj do swoich broni.** Demoniczna Kuźnia przyjmuje teraz broń +9 z 70 poziomu, a z 75 tylko przy wyłączonych Wyspach Przylądka. Masz broń z 75 poziomu odłożoną na broń demoniczną? Przekuj ją przed aktualizacją albo zostaw na nową broń Jadeitowego Smoka. Przy przekuciu na demoniczną znika wbudowany bonus albo średnie obrażenia: gra pokaże, co przepadnie, i zapyta o zgodę. Bonusy i kamienie, które dodałeś sam, zostają.
