@@ -17,6 +17,29 @@ every version here.
 
 ---
 
+## 2.2.176 (2026-12-25)
+
+- **Zanim zaktualizujesz, zajrzyj do swoich broni.** Demoniczna Kuźnia przyjmuje teraz broń +9 z 70 poziomu, a z 75 tylko przy wyłączonych Wyspach Przylądka. Masz broń z 75 poziomu odłożoną na broń demoniczną? Przekuj ją przed aktualizacją albo zostaw na nową broń Jadeitowego Smoka. Przy przekuciu na demoniczną znika wbudowany bonus albo średnie obrażenia: gra pokaże, co przepadnie, i zapyta o zgodę. Bonusy i kamienie, które dodałeś sam, zostają.
+- **Masz już broń demoniczną ze średnimi obrażeniami?** Zostaje taka, jaka jest, także przy ulepszaniu. Nie zmieniaj na niej bonusów, bo średnie przepadną na zawsze. Nowe bronie demoniczne już ich nie mają.
+- **Broń Jadeitowego Smoka (NerrVoVy).** Siedem nowych broni na 105 poziom i wyżej. Wykuje je Jae-Seon Kim na Wyspach Przylądka z broni +9 z 75 poziomu, a bonusy i kamienie przejdą na nową broń.
+- **Kuźnie (NerrVoVy).** Cyjanitowy Miecz powstaje z obu mieczy na 95 poziom i nosi go Wojownik, Ninja i Sura. Kim przyjmuje też drugi miecz Sury z 80 poziomu. Masz wyłączone Wyspy? Broń i zbroje na 95 poziom zrobi Ci zwykły Kowal. Dawna droga za dwie Pajęcze Sieci znika, także w Wieży Demonów i ze zwojem. Bronie na 95 poziom ładniej się błyszczą.
+- **Erebu (NerrVoVy).** Wyprawa zaczyna się przy wielkiej bramie i dochodzisz na arenę schodami.
+- **Rejs do Hydry.** Po wygranej i zebraniu łupu od razu możesz wyruszyć w następny. Zgłosił dave.
+- **Tytuł Kruszyciel Metinów** za rozbijanie Metinów na Wyspach.
+- **Auto Łowy.** Nowy przełącznik „Najpierw dystans”: ze zwykłych potworów najpierw łucznicy i magowie. Domyślnie wyłączony. Pomysł gracza Cinek.
+- **Towarzysz.** Po restarcie serwera czeka na kanale 1, rzadziej biega do swojej lady i zdąża ją odnowić. Gdy odłożysz mu broń, sięga po inną z torby, a z mapy, na której ciągle ginie, schodzi na jakiś czas.
+- **Boty.** W Grotach Wygnańców polują w pokojach, a do drugiej idą tylko całą grupą z Szamanem. Na Lorda Małp wybierają się w dobrym sprzęcie albo większą grupą. Piją mikstury przypisane i nie stoją w wiosce bez pieniędzy na Teleportera.
+- **Ryby (Kary).** Boty zostawiają sobie ryby z premią pasujące do ich klasy i jedzą je w trudniejszych walkach, a zwykłe oddają handlarzowi.
+- **Rynek (Kary).** Sprzęt z kuźni kosztuje tyle, ile jest wart, a dobra broń ze średnimi obrażeniami wolniej tanieje. Boty nie robią już marmurów z Magicznego Pyłu ani Ksiąg Zapomnienia z niczego. Księgi i eliksiry zwierzaków sprzedają w zestawach.
+- **Zwój Wojny** działa tak jak w opisie, do +3, także na cyjanitowym i demonicznym sprzęcie.
+- **Dom Towarowy** znajduje rzeczy z Wysp także po nazwach w innych językach. Zgłosił LowkeyLoki.
+- **Tłumaczenia.** Wyspy, Wieża Cieni, zwierzaki i kuźnie w jedenastu kolejnych językach. To pierwsza wersja, poprawki od Was są mile widziane.
+- **Panel.** Obrazki rzeczy z Wysp i nowe pozycje w cenniku.
+- **Launcher.** Pokazuje postęp przy zapisie i przywracaniu dużego świata, a w trybie bez Dockera mówi, gdy któryś rdzeń gry padnie. Poznaje też, że rozpakowano starszy serwer.
+- **Dziękujemy NerrVoVy** za przetestowanie całej wersji.
+
+Zamknij grę, zaktualizuj serwer, a potem klienta do 2.0.177. Plik gry zostaje ten sam (EXE 39).
+
 ## 2.2.175 (2026-12-24)
 
 - **Gra bez Dockera.** W ustawieniach launchera wybierasz, jak ma działać serwer: przez Dockera, jak dotąd, albo bez niego. Launcher sam robi kopię i przenosi świat w obie strony. To wersja próbna, a Docker zostaje domyślny.
