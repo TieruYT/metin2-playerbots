@@ -1,24 +1,24 @@
 {
   "schema": 1,
   "channel": "stable",
-  "statusMessage": "2.2.176 / klient 2.0.177 • Broń Jadeitowego Smoka, nowe zasady Demonicznej Kuźni (przed aktualizacją zajrzyj do listy zmian), „Najpierw dystans” i 11 nowych języków. Zamknij grę, zaktualizuj serwer, następnie klienta. Bez nowego pliku gry.",
+  "statusMessage": "2.2.177 / klient 2.0.178 • Boty wracają na świat wczytany z kopii, omijają zbyt trudne komnaty łatwych Lochów Małp, a powalone leżą jak gracz. Zamknij grę, zaktualizuj serwer, następnie klienta. Bez nowego pliku gry.",
   "server": {
-    "version": "2.2.176",
-    "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.176/metin2-server-protected-migration-2.2.176.zip",
-    "sha256": "FD87D7B7E5313DC4764F73E79A453680187E8015F7E4CEEB22D04BC513966077",
-    "size": 202534932
+    "version": "2.2.177",
+    "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.177/metin2-server-protected-migration-2.2.177.zip",
+    "sha256": "2F320AFF45A4F43229AB4470E06C3134706547881197F09E6FA178EFB9097B72",
+    "size": 202571556
   },
   "serverProtected": {
-    "version": "2.2.176",
-    "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.176/metin2-server-protected-update-2.2.176.zip",
-    "sha256": "EC1DB8C62F2E5CADBE1D3D4214A25E9A0AED35031A6A54DF9BAFE08CC7074E63",
-    "size": 192578452
+    "version": "2.2.177",
+    "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.177/metin2-server-protected-update-2.2.177.zip",
+    "sha256": "2EFD49C504136A79D9A6AAD29C61A382B69145CC6C7961E57FF2820C26D899A1",
+    "size": 192615076
   },
   "serverNative": {
-    "version": "2.2.176",
-    "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.176/metin2-server-native-2.2.176.zip",
-    "sha256": "9D0165B7DA8D3058801E021C2BB0F46E60FDBD43FCB9FD478E666CC4A3F02185",
-    "size": 63664447
+    "version": "2.2.177",
+    "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.177/metin2-server-native-2.2.177.zip",
+    "sha256": "349CCB3449818398A5D5905E789C939A93C566162F886148DF9A5039FE748E18",
+    "size": 63678640
   },
   "protectedFrom": "2.2.39",
   "support": {
@@ -27,10 +27,10 @@
     "reportUrl": "https://script.google.com/macros/s/AKfycbweM8tWcvm59Va8BJxnS1z0o9L2GgtL0NXj6Yu_olAvJ7sPjnpckyGY6JB5fXH3lJYisA/exec?k=m2-7f3k9q"
   },
   "client": {
-    "version": "2.0.177",
-    "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.176/metin2-client-update-2.0.177.zip",
-    "sha256": "6B4350E831C52770E55354B777B8CACD344CF5A9ADE8C924BC258D8C33C7D730",
-    "size": 703673955,
+    "version": "2.0.178",
+    "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.177/metin2-client-update-2.0.178.zip",
+    "sha256": "8E59FD7FE82FC740845EDDC4A5FB405FE1505513941A96339E257F6E00DF33D4",
+    "size": 704610225,
     "requiresClientExe": true,
     "architecture": "x64",
     "nativeRuntime": [
@@ -116,7 +116,7 @@
       }
     ],
     "supplement": {
-      "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.176/metin2-client-update-2.0.177-supplement.zip",
+      "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.177/metin2-client-update-2.0.178-supplement.zip",
       "sha256": "325F053D8BECF30070E4D1BEBD161408A7770E7B1E11D1CFBE008F315CB13D51",
       "size": 4060,
       "files": [
@@ -200,6 +200,6 @@
     ],
     "build": 39
   },
-  "statusMessageEn": "2.2.176 / client 2.0.177 • Jade Dragon weapons, new rules at the Demonic Forge (read the changelog before you update), \"Ranged first\" and 11 more languages. Close the game and update the server, then the client. No new game executable.",
-  "publishedAt": "2026-12-25T02:52:08Z"
+  "statusMessageEn": "2.2.177 / client 2.0.178 • Bots come back to a world loaded from a backup, avoid rooms too hard for them in the easy Monkey Dungeons and stay down when knocked over. Close the game and update the server, then the client. No new game executable.",
+  "publishedAt": "2026-12-26T00:00:19Z"
 }
