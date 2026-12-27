@@ -1,24 +1,24 @@
 {
   "schema": 1,
   "channel": "stable",
-  "statusMessage": "2.2.177 / klient 2.0.178 • Boty wracają na świat wczytany z kopii, omijają zbyt trudne komnaty łatwych Lochów Małp, a powalone leżą jak gracz. Zamknij grę, zaktualizuj serwer, następnie klienta. Bez nowego pliku gry.",
+  "statusMessage": "2.2.178 / klient 2.0.179 • Bezpieczniejszy zapis świata po nagłym wyłączeniu, ustawienia Wieży Demonów w panelu i mniej krążenia botów po M2. Zamknij grę, zaktualizuj serwer, następnie klienta. Bez nowego pliku gry.",
   "server": {
-    "version": "2.2.177",
-    "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.177/metin2-server-protected-migration-2.2.177.zip",
-    "sha256": "2F320AFF45A4F43229AB4470E06C3134706547881197F09E6FA178EFB9097B72",
-    "size": 202571556
+    "version": "2.2.178",
+    "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.178/metin2-server-protected-migration-2.2.178.zip",
+    "sha256": "0B1F1BD3C76BEA63DFD911BEF4B57D5B96EEA357289C1924E2D41C2AC0693AD0",
+    "size": 202632284
   },
   "serverProtected": {
-    "version": "2.2.177",
-    "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.177/metin2-server-protected-update-2.2.177.zip",
-    "sha256": "2EFD49C504136A79D9A6AAD29C61A382B69145CC6C7961E57FF2820C26D899A1",
-    "size": 192615076
+    "version": "2.2.178",
+    "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.178/metin2-server-protected-update-2.2.178.zip",
+    "sha256": "19B6B367A016931522106D7C71F10B3918C27E2A98EA8B3B41D5A60882AC2031",
+    "size": 192675804
   },
   "serverNative": {
-    "version": "2.2.177",
-    "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.177/metin2-server-native-2.2.177.zip",
-    "sha256": "349CCB3449818398A5D5905E789C939A93C566162F886148DF9A5039FE748E18",
-    "size": 63678640
+    "version": "2.2.178",
+    "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.178/metin2-server-native-2.2.178.zip",
+    "sha256": "4DFC4ABFC4F83625B44FAB86C6429F040664A880B5300D90E617064480BE0AD8",
+    "size": 63730919
   },
   "protectedFrom": "2.2.39",
   "support": {
@@ -27,10 +27,10 @@
     "reportUrl": "https://script.google.com/macros/s/AKfycbweM8tWcvm59Va8BJxnS1z0o9L2GgtL0NXj6Yu_olAvJ7sPjnpckyGY6JB5fXH3lJYisA/exec?k=m2-7f3k9q"
   },
   "client": {
-    "version": "2.0.178",
-    "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.177/metin2-client-update-2.0.178.zip",
-    "sha256": "8E59FD7FE82FC740845EDDC4A5FB405FE1505513941A96339E257F6E00DF33D4",
-    "size": 704610225,
+    "version": "2.0.179",
+    "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.178/metin2-client-update-2.0.179.zip",
+    "sha256": "23A2F56B4BFF7774D84CEAA98D718ECA754DBDC0C82213B6EE451400E3AE4BE2",
+    "size": 704625737,
     "requiresClientExe": true,
     "architecture": "x64",
     "nativeRuntime": [
@@ -116,7 +116,7 @@
       }
     ],
     "supplement": {
-      "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.177/metin2-client-update-2.0.178-supplement.zip",
+      "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.178/metin2-client-update-2.0.179-supplement.zip",
       "sha256": "325F053D8BECF30070E4D1BEBD161408A7770E7B1E11D1CFBE008F315CB13D51",
       "size": 4060,
       "files": [
@@ -200,6 +200,6 @@
     ],
     "build": 39
   },
-  "statusMessageEn": "2.2.177 / client 2.0.178 • Bots come back to a world loaded from a backup, avoid rooms too hard for them in the easy Monkey Dungeons and stay down when knocked over. Close the game and update the server, then the client. No new game executable.",
-  "publishedAt": "2026-12-26T00:00:19Z"
+  "statusMessageEn": "2.2.178 / client 2.0.179 • A safer world after a sudden shutdown, Demon Tower settings in the panel and less wandering of bots in M2. Close the game and update the server, then the client. No new game executable.",
+  "publishedAt": "2026-12-27T01:23:19Z"
 }
