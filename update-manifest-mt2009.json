@@ -1,24 +1,24 @@
 {
   "schema": 1,
   "channel": "stable",
-  "statusMessage": "2.2.178 / klient 2.0.179 • Bezpieczniejszy zapis świata po nagłym wyłączeniu, ustawienia Wieży Demonów w panelu i mniej krążenia botów po M2. Zamknij grę, zaktualizuj serwer, następnie klienta. Bez nowego pliku gry.",
+  "statusMessage": "2.2.179 / klient 2.0.179 bez zmian • Łatwiejszy pierwszy start: gra z Dockerem lub bez, boty czekają na Twoje ustawienia, reset świata także bez Dockera. Zamknij grę i zaktualizuj serwer.",
   "server": {
-    "version": "2.2.178",
-    "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.178/metin2-server-protected-migration-2.2.178.zip",
-    "sha256": "0B1F1BD3C76BEA63DFD911BEF4B57D5B96EEA357289C1924E2D41C2AC0693AD0",
-    "size": 202632284
+    "version": "2.2.179",
+    "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.179/metin2-server-protected-migration-2.2.179.zip",
+    "sha256": "0B72EDAACA7A3E0438755D4CB8C046F27687EBEB453835867B3C1CEDC4B64312",
+    "size": 202644548
   },
   "serverProtected": {
-    "version": "2.2.178",
-    "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.178/metin2-server-protected-update-2.2.178.zip",
-    "sha256": "19B6B367A016931522106D7C71F10B3918C27E2A98EA8B3B41D5A60882AC2031",
-    "size": 192675804
+    "version": "2.2.179",
+    "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.179/metin2-server-protected-update-2.2.179.zip",
+    "sha256": "9D430CEBDA15DDF33295FFB4028B3FBFEAF7978E3440B3E2B266F96BBF5603F7",
+    "size": 192688068
   },
   "serverNative": {
-    "version": "2.2.178",
-    "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.178/metin2-server-native-2.2.178.zip",
-    "sha256": "4DFC4ABFC4F83625B44FAB86C6429F040664A880B5300D90E617064480BE0AD8",
-    "size": 63730919
+    "version": "2.2.179",
+    "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.179/metin2-server-native-2.2.179.zip",
+    "sha256": "BB8619C38044C6F9A585477894A5BC85244D4A1E24EFC6823028A535E9FBF8FA",
+    "size": 63743289
   },
   "protectedFrom": "2.2.39",
   "support": {
@@ -200,6 +200,6 @@
     ],
     "build": 39
   },
-  "statusMessageEn": "2.2.178 / client 2.0.179 • A safer world after a sudden shutdown, Demon Tower settings in the panel and less wandering of bots in M2. Close the game and update the server, then the client. No new game executable.",
-  "publishedAt": "2026-12-27T01:23:19Z"
+  "statusMessageEn": "2.2.179 / client 2.0.179 unchanged • An easier first start: with Docker or without, bots wait for your settings, world reset without Docker too. Close the game and update the server.",
+  "publishedAt": "2026-12-27T17:23:49Z"
 }
