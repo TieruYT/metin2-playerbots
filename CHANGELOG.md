@@ -17,6 +17,39 @@ every version here.
 
 ---
 
+## 2.2.178 (2026-12-27)
+
+- **Bezpieczniejszy świat.** Baza danych utrwala teraz stan gry co kilka minut, a launcher nie przerywa jej w trakcie zapisu. Po nagłym wyłączeniu komputera możesz stracić najwyżej ostatnie minuty, a nie całe godziny. Dotyczy to gry w Dockerze i bez niego.
+- **Jasny komunikat po awarii.** Jeśli po nagłym wyłączeniu coś przepadło, launcher powie o tym przed startem, w miarę możliwości poda, z jakich godzin, i poradzi, co zrobić.
+- **Naprawa uszkodzonego świata bez Dockera.** Świat, który nie chciał się uruchomić z powodu brakujących tabel, wstanie przy drugim uruchomieniu. Jeśli brakuje w nim postaci albo przedmiotów, launcher poprosi o wczytanie kopii świata. Dziękujemy graczowi, który przysłał zgłoszenie z logami.
+- **Własne przedmioty bez Dockera.** Przycisk „Synchronizuj dane przedmiotów z klientem” działa teraz także wtedy, gdy grasz bez Dockera.
+- **Pełne torby.** Po 2.2.177 boty z pełną torbą za długo czekały z wizytą w mieście i zostawiały łup na ziemi. Teraz wracają do handlarza, gdy tylko mają co sprzedać.
+- **Wysokie boty w M2.** Boty na 84-94 poziomie, za słabe na Grotę Wygnańców, nie krążą już godzinami po drugiej wiosce. Po krótkim postoju ruszają do Czerwonego Lasu. Boty nie wracają też z expowiska do miasta bez powodu i odkładają yangi na Teleporter, zanim kupią mikstury (zasady: NerrVoVy, zgłosili marcol i paczonais).
+- **Wieża Demonów po Twojemu.** W panelu klasycznym, na stronie Dodatki, jest nowa karta: odradzanie potworów na 7. piętrze, sposób zdobywania Kamieni Otwarcia, pomijanie pierwszych trzech pięter i wyjście po ponownym zalogowaniu. Domyślnie Wieża działa jak dotąd, a boty grają według tych samych ustawień (pomysł: Drip).
+- **Spaczenie Ciemności.** Gra ostrzega o nim przed czasem, a po powrocie do Wieży nie jest już silniejsze, niż powinno (zgłosił Drip).
+- **Kowal i magazyn.** Kowal znów bierze materiały z magazynu, także gdy wylogujesz się w trakcie ulepszania (zgłosił LowkeyLoki).
+- **Huta gildii.** Okno pokazuje rudę z magazynu gildii i yang ze skarbca, a nie zawartość Twojej torby (zgłosił wecouldbelovers).
+- **Szukanie w Domu Towarowym.** Przedmiot, któremu zmieniłeś nazwę w edytorze bazy, da się teraz znaleźć w każdym języku. W czeskim, węgierskim, niderlandzkim i duńskim wielkość liter nie ma już znaczenia. Jeśli zmieniasz nazwy przedmiotów, zsynchronizuj dane klienta jeszcze raz (zgłosił Energizer).
+- **Magazyn w oknie „Edytuj bota”.** Panel pokazuje i zmienia teraz zawsze magazyn właściwego bota. Wcześniej mógł otworzyć magazyn innego konta.
+- **Czeski z oficjalnymi nazwami.** Energizer poprawił ponad 5400 tekstów: przedmioty, potwory, umiejętności, bonusy, mapy i misje nazywają się teraz jak w oficjalnym czeskim Metin2. Dziękujemy!
+- **Link do Discorda** w grze, launcherze i panelu znowu działa.
+- **Kamienie Duchowe.** Boty wreszcie wystawiają je na sprzedaż. Zostawiają je tym, którzy mają czego nimi uczyć, a resztę znajdziesz na ladach (zasady: Kary, zgłosił sosen).
+- **Pierścienie Lucy.** Boty zaczynają je sprzedawać, najwyżej po jednym na ladzie.
+- **Księgi Zapomnienia i Księgi Misji.** Przestają zapychać torby. Poszukiwane Księgi Zapomnienia trafiają na lady, a niepotrzebne boty oddają Soonowi na pergamin (zasady: Kary).
+- **Zakupy na sztuki.** W Domu Towarowym boty patrzą na cenę jednej sztuki i biorą z paczki tyle, ile potrzebują. Rzecz wystawiona w paczce sprzeda się tak samo dobrze jak pojedyncza (pomysł: Kary).
+- **Ceny na ladach.** Raz na dobę serwer sprawdza ceny na wszystkich ladach botów, także tych, których nie ma w grze, i poprawia przestarzałe (pomysł: Kary).
+- **Walki z botami.** Dużo słabszy bot ucieka, zamiast bić się do końca, a walka, której nikt nie może wygrać, w końcu się kończy (zasady: Kary).
+- **Boty pamiętają swoje misje od razu.** Zaraz po wejściu do gry nie kupują już przedmiotów do misji, które dawno skończyły, i nie ruszają w drogę bez powodu.
+- **Misje botów.** Oddają zebrane przedmioty także z pełną torbą i nie stoją już godzinami w kilku misjach oraz przy Soonie w Pyongmoo.
+- **Pierwsza umiejętność.** Bot, któremu nie udaje się wejść na poziom Mistrza, zatrzymuje się na 29 poziomie i próbuje dalej u Starszej Pani (zasada: Kary).
+- **Odrzucone potwory.** Po mocnym ciosie, zwłaszcza z wierzchowca, potwór potrafił leżeć daleko od Ciebie i dalej Cię bić. Teraz szybko wraca na miejsce, w którym naprawdę stoi (zgłosił wecouldbelovers).
+- **Teleport do bossa z mapy.** Lądujesz blisko miejsca, w którym boss naprawdę stoi, i nigdy w ścianie. Jeśli nie ma gdzie wylądować, zwój zostaje u Ciebie (zgłosił wecouldbelovers).
+- **Towarzysz-Szaman** pilnuje wzmocnień całej grupy, nie tylko Twoich (pomysł: wecouldbelovers).
+- **Towarzysz i Kowal.** W trybie „Gra beze mnie” Towarzysz z wyłączonym „U kowala” nie chodzi już do Kowala i nie pisze, że ulepsza (zgłosił Braad).
+- **Towarzysz.** Nie stoi już w miejscu, gdy w jego planie jest przedmiot, którego nigdzie nie zdobędzie.
+
+Klient 2.0.179, plik gry bez zmian (EXE 39).
+
 ## 2.2.177 (2026-12-25)
 
 - **Boty wracają na świat wczytany z kopii.** Po przywróceniu świata z włączoną Rotacją boty znikały, a Towarzysz nie przychodził. Taki świat naprawi się sam przy pierwszym uruchomieniu, a postacie i przedmioty zostają bez zmian. Boty wchodzą stopniowo, więc na pełny świat poczekaj około godziny. Dziękujemy graczowi, który przysłał zgłoszenie z logami.
