@@ -17,6 +17,18 @@ every version here.
 
 ---
 
+## 2.2.179 (2026-12-27)
+
+- **Z Dockerem czy bez?** Gdy pierwszy raz klikniesz „ROZPOCZNIJ GRĘ”, launcher zapyta, jak ma działać serwer. Bez Dockera nie musisz niczego dodatkowo instalować. Jeśli w tym folderze masz już świat, pytania nie zobaczysz (zgłosił Stark).
+- **Najpierw ustawienia, potem boty.** Zakładając nowy świat, wybierasz, czy boty mają wejść od razu, czy poczekać. W drugim przypadku spokojnie ustawiasz wszystko w panelu, a boty wpuszczasz jednym przyciskiem: „Zachowanie botów”, a tam „Wpuść boty do świata” (pomysł: holdt15).
+- **Nowy świat bez Dockera.** Reset świata działa teraz także w grze bez Dockera. Launcher najpierw robi kopię, a stary świat odkłada na bok i niczego nie kasuje. Możesz też zachować większość ustawień panelu (zgłosił holdt15).
+- **Reset samych botów bez Dockera.** Boty zaczynają od nowa, a Twoje postacie zostają. Działa też reset zaplanowany w panelu. Przed każdym resetem powstaje kopia świata.
+- **Edycja skrzyń i dropów bez Dockera.** Zawartość skrzyń i dropy potworów zmienisz w panelu także wtedy, gdy grasz bez Dockera. Dotąd edytor pisał tylko, że gra nie udostępniła jeszcze plików (zgłosił Zetheirys).
+- **Widać, co robi serwer.** W grze bez Dockera przy długim starcie launcher pokazuje postęp i mówi, na co czeka. Gdy uruchamianie spowalnia antywirus albo wolny dysk, napisze o tym i podpowie, co zrobić (zgłosił JoanMIraola).
+- **Zgłoszenie błędu w trakcie startu.** Przycisk „Zgłoś błąd” działa teraz także wtedy, gdy serwer dopiero się uruchamia lub zatrzymuje.
+
+Klient 2.0.179 i plik gry bez zmian (EXE 39).
+
 ## 2.2.178 (2026-12-27)
 
 - **Bezpieczniejszy świat.** Baza danych utrwala teraz stan gry co kilka minut, a launcher nie przerywa jej w trakcie zapisu. Po nagłym wyłączeniu komputera możesz stracić najwyżej ostatnie minuty, a nie całe godziny. Dotyczy to gry w Dockerze i bez niego.

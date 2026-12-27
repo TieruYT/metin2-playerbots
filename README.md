@@ -19,7 +19,7 @@ Boty nie są zewnętrznymi programami. To pełnoprawne postacie sterowane przez 
 ## 📥 Jak zagrać
 
 1. Pobierz **pełną paczkę** (serwer i klient w jednym archiwum) z serwera Discord projektu: [discord.gg/DyCxXdZtnV](https://discord.gg/DyCxXdZtnV).
-2. Zainstaluj Docker Desktop i poczekaj, aż pokaże „Engine running”. Od wersji 2.2.175 serwer działa też bez Dockera (wersja próbna): możesz pominąć ten krok i przed instalacją wybrać w launcherze **USTAWIENIA -> SPOSÓB URUCHAMIANIA -> Bez Dockera (wersja próbna)**.
+2. Zainstaluj Docker Desktop i poczekaj, aż pokaże „Engine running”. Od wersji 2.2.175 serwer działa też bez Dockera (wersja próbna): możesz pominąć ten krok. Przy pierwszym **GRAJ** launcher zapyta, jak uruchamiać serwer; wybierz **Bez Dockera**. Później zmienisz to w **USTAWIENIA -> SPOSÓB URUCHAMIANIA**.
 3. Rozpakuj paczkę do zwykłego folderu, np. `C:\Gry\Metin2 Singleplayer` (nie na Pulpit ani do Dokumentów synchronizowanych z OneDrive), i uruchom `Serwer\Metin2-Launcher-GUI.bat`.
 4. Gdy launcher zaproponuje aktualizację, wybierz **Aktualizuj wszystko**: pełna paczka jest starsza niż najnowsze wydanie.
 5. Kliknij **1. ZAINSTALUJ / PRZYGOTUJ**, a potem **2. GRAJ**. Pierwszy start składa serwer w Dockerze z gotowych plików i trwa kilka minut, kolejne trwają chwilę.
