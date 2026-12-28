@@ -17,6 +17,27 @@ every version here.
 
 ---
 
+## 2.2.180 (2026-12-28)
+
+- **Prawdziwe dni.** Boty mogą teraz przychodzić i wychodzić jak prawdziwi gracze: inaczej w dzień roboczy, inaczej w piątek, sobotę i niedzielę. Sam ustawiasz, ile botów zostaje na noc, i co noc są to te same boty. Włączysz to w panelu, w „Zachowaniu botów”, na karcie „Rotacja botów”; przed zapisem zobaczysz, ile botów będzie w grze o każdej godzinie. Domyślnie nic się nie zmienia (pomysł i liczby: holdt15).
+- **Strażnicy Pieczęci.** Frakcja ma nową serię misji w Wieży Demonów: Strażnik Wieży, Seung-Ri i Vens'Dei, dwie misje codzienne i nowe przedmioty u Strażnika Wieży. Stare misje tej frakcji i stary patrol się kończą, a Twoje punkty i ranga zostają. Obie postacie mają własny wygląd, a dialogi są we wszystkich językach gry (pomysł i grafiki: Drip).
+- **Talizman Ochrony i zadania Strażników.** Po użyciu Talizmanu na każdej mapie widać ikonę z pozostałym czasem, także po ponownym zalogowaniu. Vens'Dei pokazuje obrazek i liczbę rzeczy, które masz jej przynieść, a Wiki w grze podaje, gdzie stoi Seung-Ri (pomysł: Drip).
+- **Zamykanie map.** W panelu, na stronie Dodatki, możesz zamknąć Grotę Wygnańców i Piekielne Katakumby. Gracze zobaczą wtedy komunikat, a boty poszukają innego miejsca. Gdy Katakumby są zamknięte, Umarły Rozpruwacz nie daje Zasuszonej Głowy; te, które już masz, zostają. Domyślnie obie mapy są otwarte (pomysł: Drip).
+- **Okno cen w sklepie.** Podpowiada na podstawie tego, za ile rzeczy naprawdę się sprzedały, a gdy nie ma danych, mówi to wprost.
+- **Szarfa bez szarfy.** Możesz ukryć wygląd szarfy i zachować jej bonusy. Przycisk „Widok szarfy” jest pod oknem kostiumów (pomysł: holdt15).
+- **Wyprawy po okazy Biologa.** Boty chodzą po nie na zmianę, więc Dolina Orków i Góra Sohan nie są już zatłoczone. Limity ustawisz w panelu (zasady: NerrVoVy i Kary).
+- **Boty przy Metinach.** Łucznik nie zmienia już w kółko broni, boty nie wsiadają na konia i nie zsiadają z niego bez końca, a łowcy kamieni korzystają z wykrywacza tak jak gracz (zasady: NerrVoVy).
+- **Pełna torba.** Bot nie wyrzuca już drogiego sprzętu dla kilku mikstur i bierze cenniejszy ulepszacz zamiast tańszego. Robi też dalej misje i oddaje zebrane przedmioty, nawet gdy nie ma jak opróżnić torby.
+- **Lady botów.** Jeden przedmiot, którego nie wolno już wystawić, nie blokuje pozostałych towarów.
+- **Reputacja Strażników Pieczęci.** Dają ją teraz misje i trzej bossowie Wieży Demonów. Świątynia, Metiny i potwory z wydarzeń już jej nie dają (zasady: Drip, zgłoszenie: Lykanite).
+- **Towarzysz mówi wprost.** Powie, że stojąc „Z tyłu” nie walczy, a przy włączonym Lurowaniu sam zaczyna walkę (zgłoszenie: Mortalis).
+- **Skrzynia Zarazy** jest włączona w nowych światach. W istniejących zostaje tak, jak ją ustawiłeś.
+- **Opisy.** Karta Wędkarska mówi, kiedy się kończy (zgłoszenie: PLaStik), a przycisk sortowania ma jasny dymek; jego skrót znajdziesz w pomocy pod H (zgłoszenie: Drip).
+- **Gra ze znajomym.** Gdy dołączasz do świata znajomego, launcher znów pokazuje login, nawet jeśli na Twoim komputerze nie działa serwer (zgłoszenie: Charles).
+- **Aktualizacje.** Launcher proponuje tylko wersje nowsze od Twojej.
+
+Klient 2.0.180, plik gry bez zmian (EXE 39).
+
 ## 2.2.179 (2026-12-27)
 
 - **Z Dockerem czy bez?** Gdy pierwszy raz klikniesz „ROZPOCZNIJ GRĘ”, launcher zapyta, jak ma działać serwer. Bez Dockera nie musisz niczego dodatkowo instalować. Jeśli w tym folderze masz już świat, pytania nie zobaczysz (zgłosił Stark).
