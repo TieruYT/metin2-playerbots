@@ -150,6 +150,7 @@ If you are a rights holder (Ymir Interactive, Webzen, Gameforge, the author of a
 - **Gibon**: previews of what a chest holds and what a monster drops.
 - **Kiciamol**: the target's health on its bar (a player's in a fight too), the F9 GM panel, the in-game Wiki with guides, the Wheel of Fortune, the Hexagonal Chests, Combo up to 30 points and Snakefield.
 - **NerrVoVy**: the Plague Dungeon, the Hunter's Forge, the GF-style quest window, the ItemShop's flash auctions, the target's bonus preview and the kingdom flags in the chat.
+- **owsap**: the model for hiding costumes and its marks in the costume window; **holdt15**: the idea of hiding the sash.
 - **Said (saido_0)**: the Turkish translation and the Herbalist's Path.
 - **blasty**: the bonus switcher.
 - **Piciu713**: the refine chance in the Blacksmith's window.

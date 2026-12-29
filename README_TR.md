@@ -149,6 +149,7 @@ Hak sahibiysen (Ymir Interactive, Webzen, Gameforge, bir sunucu dosyası paketin
 - **Gibon**: sandık içeriği ve canavar dropu önizlemesi.
 - **Kiciamol**: hedefin canının çubukta gösterilmesi (savaştaki oyuncular dahil), F9 GM paneli, rehberli oyun içi Wiki, Şans Çarkı, Altıgen Sandıklar, 30 puana kadar Kombo ve Yılan Vadisi.
 - **NerrVoVy**: Veba Zindanı, Avcı Demirhanesi, GF tarzı görev penceresi, ItemShop'un flaş açık artırmaları, hedefin bonus önizlemesi ve sohbetteki krallık bayrakları.
+- **owsap**: kostümleri gizlemenin örneği ve kostüm penceresindeki işaretleri; **holdt15**: kuşağı gizleme fikri.
 - **Said (saido_0)**: Türkçe çeviri ve Bitkicinin Yolu.
 - **blasty**: bonus değiştirici.
 - **Piciu713**: Demirci penceresinde yükseltme şansı.

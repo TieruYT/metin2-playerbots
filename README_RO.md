@@ -151,6 +151,7 @@ Dacă ești deținătorul unor drepturi (Ymir Interactive, Webzen, Gameforge, au
 - **Gibon**: previzualizarea conținutului cuferelor și a drop-ului monștrilor.
 - **Kiciamol**: viața țintei pe bară (inclusiv a unui jucător în luptă), panoul GM de sub F9, Wiki-ul din joc cu ghiduri, Roata Norocului, Cuferele Hexagonale, Combo până la 30 de puncte și Câmpul Șerpilor.
 - **NerrVoVy**: Temnița Ciumei, Forja Vânătorului, fereastra de questuri în stil GF, licitațiile fulger din ItemShop, previzualizarea bonusurilor țintei și steagurile regatelor în chat.
+- **owsap**: modelul pentru ascunderea costumelor și marcajele lui din fereastra costumelor; **holdt15**: ideea de a ascunde eșarfa.
 - **Said (saido_0)**: traducerea în turcă și Calea Herboristului.
 - **blasty**: comutatorul de bonusuri.
 - **Piciu713**: șansa de îmbunătățire în fereastra Fierarului.

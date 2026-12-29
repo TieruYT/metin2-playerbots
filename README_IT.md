@@ -148,6 +148,7 @@ Se sei titolare di diritti (Ymir Interactive, Webzen, Gameforge, l'autore di un 
 - **Gibon**: l'anteprima di ciò che contiene un forziere e di ciò che lascia cadere un mostro.
 - **Kiciamol**: la vita del bersaglio sulla sua barra (anche quella di un giocatore in combattimento), il pannello GM su F9, la Wiki in gioco con le guide, la Ruota della Fortuna, i Forzieri esagonali, la Combo fino a 30 punti e il Campo dei Serpenti.
 - **NerrVoVy**: il Dungeon della Peste, la Forgia del Cacciatore, la finestra delle quest in stile GF, le aste lampo dell'ItemShop, l'anteprima dei bonus del bersaglio e le bandiere dei regni in chat.
+- **owsap**: il modello per nascondere i costumi e i suoi segni nella finestra dei costumi; **holdt15**: l'idea di nascondere la fusciacca.
 - **Said (saido_0)**: la traduzione in turco e il Sentiero dell'Erborista.
 - **blasty**: il cambiabonus.
 - **Piciu713**: la probabilità di potenziamento nella finestra del Fabbro.

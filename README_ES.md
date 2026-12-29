@@ -150,6 +150,7 @@ Si eres titular de derechos (Ymir Interactive, Webzen, Gameforge, el autor de un
 - **Gibon**: la vista previa de lo que contiene un cofre y de lo que suelta un monstruo.
 - **Kiciamol**: la vida del objetivo en su barra (también la de un jugador en combate), el panel de GM en F9, la Wiki del juego con guías, la Rueda de la Fortuna, los Cofres hexagonales, el Combo hasta 30 puntos y el Campo de Serpientes.
 - **NerrVoVy**: la Mazmorra de la Peste, la Forja del Cazador, la ventana de misiones al estilo GF, las subastas flash de la ItemShop, la vista previa de los bonus del objetivo y las banderas de los reinos en el chat.
+- **owsap**: el modelo para ocultar los trajes y sus marcas en la ventana de trajes; **holdt15**: la idea de ocultar el fajín.
 - **Said (saido_0)**: la traducción al turco y el Camino del Herbolario.
 - **blasty**: el cambiador de bonus.
 - **Piciu713**: la probabilidad de mejora en la ventana del Herrero.

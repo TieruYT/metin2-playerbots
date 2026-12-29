@@ -150,6 +150,7 @@ Si vous êtes titulaire de droits (Ymir Interactive, Webzen, Gameforge, l'auteur
 - **Gibon** : l'aperçu du contenu d'un coffre et de ce que lâche un monstre.
 - **Kiciamol** : la santé de la cible sur sa barre (y compris celle d'un joueur en combat), le panneau GM sur F9, le Wiki en jeu avec ses guides, la Roue de la Fortune, les Coffres hexagonaux, le Combo jusqu'à 30 points et le Champ des Serpents.
 - **NerrVoVy** : le Donjon de la Peste, la Forge du Chasseur, la fenêtre de quêtes façon GF, les ventes flash de l'ItemShop, l'aperçu des bonus de la cible et les drapeaux des royaumes dans le chat.
+- **owsap** : le modèle pour masquer les costumes et ses repères dans la fenêtre des costumes ; **holdt15** : l'idée de masquer l'écharpe.
 - **Said (saido_0)** : la traduction turque et la Voie de l'Herboriste.
 - **blasty** : le changeur de bonus.
 - **Piciu713** : la chance d'amélioration dans la fenêtre du Forgeron.

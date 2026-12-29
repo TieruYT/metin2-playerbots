@@ -151,6 +151,7 @@ Als je rechthebbende bent (Ymir Interactive, Webzen, Gameforge, de auteur van ee
 - **Gibon**: voorbeelden van wat een kist bevat en wat een monster dropt.
 - **Kiciamol**: de gezondheid van het doelwit op zijn balk (in een gevecht ook die van een speler), het F9-GM-panel, de in-game Wiki met handleidingen, het Rad van Fortuin, de Zeshoekige kisten, Combo tot 30 punten en het Slangenveld.
 - **NerrVoVy**: de Pestkerker, de Smidse van de Jager, het questvenster in GF-stijl, de flitsveilingen van de ItemShop, de bonusvoorvertoning van het doelwit en de koninkrijksvlaggen in de chat.
+- **owsap**: het voorbeeld voor het verbergen van kostuums en de tekens in het kostuumvenster; **holdt15**: het idee om de sjerp te verbergen.
 - **Said (saido_0)**: de Turkse vertaling en het Pad van de Kruidenkundige.
 - **blasty**: de bonuswisselaar.
 - **Piciu713**: de upgradekans in het venster van de Smid.

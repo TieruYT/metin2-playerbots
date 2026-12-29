@@ -152,6 +152,7 @@ Ha jogtulajdonos vagy (Ymir Interactive, Webzen, Gameforge, egy szerverfájl-cso
 - **Gibon**: előnézet arról, mi van egy ládában, és mit dob egy szörny.
 - **Kiciamol**: a célpont életereje a sávján (harcban a játékosé is), az F9 GM-panel, a játékon belüli Wiki útmutatókkal, a Szerencsekerék, a Hatszögletű ládák, a Kombó 30 pontig és a Kígyómező.
 - **NerrVoVy**: a Pestis-dungeon, a Vadász Kovácsműhelye, a GF-stílusú küldetésablak, az ItemShop villámaukciói, a célpont bónusz-előnézete és a birodalmi zászlók a chatben.
+- **owsap**: a kosztümök elrejtésének mintája és jelei a kosztümablakban; **holdt15**: a vállszalag elrejtésének ötlete.
 - **Said (saido_0)**: a török fordítás és a Gyógynövényész útja.
 - **blasty**: a bónuszváltó.
 - **Piciu713**: a fejlesztési esély a Kovács ablakában.

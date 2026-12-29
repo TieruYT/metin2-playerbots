@@ -150,6 +150,7 @@ Pokud jsi držitelem práv (Ymir Interactive, Webzen, Gameforge, autor balíčku
 - **Gibon**: náhledy toho, co obsahuje truhla a co padá z monstra.
 - **Kiciamol**: zdraví cíle na jeho liště (v boji i hráčovo), GM panel F9, herní Wiki s návody, Kolo štěstí, Šestiúhelníkové truhly, Combo až do 30 bodů a Hadí pole.
 - **NerrVoVy**: Morový dungeon, Lovcova kovárna, okno questů ve stylu GF, bleskové aukce ItemShopu, náhled bonusů cíle a vlajky království v chatu.
+- **owsap**: vzor pro skrývání kostýmů a jeho značky v okně kostýmů; **holdt15**: nápad skrýt šerpu.
 - **Said (saido_0)**: turecký překlad a Cesta bylinkáře.
 - **blasty**: přepínač bonusů.
 - **Piciu713**: šance na vylepšení v okně Kováře.

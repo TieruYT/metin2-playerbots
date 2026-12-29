@@ -17,6 +17,30 @@ every version here.
 
 ---
 
+## 2.2.181 (2026-12-30)
+
+- **Duplikat Rozpruwacza.** Nowy przedmiot u Strażnika Wieży. Użyty na ostatnim piętrze Wieży Demonów daje szansę, że po Umarłym Rozpruwaczu pojawi się drugi, taki sam (pomysł: Drip).
+- **Lochy bez lidera.** Gdy lider wyjdzie z gry albo straci połączenie, grupa gra dalej. W Wieży Demonów i Katakumbach Diabła każdy ma 5 minut na powrót do swojej grupy, nawet jeśli przeszła już piętro wyżej (zasady: Drip).
+- **Prywatna Wieża Demonów dla grupy.** W panelu ustawisz, czy prywatne wejście jest wyłączone, tylko dla jednej osoby, czy także dla grupy. Domyślnie zostaje jak dotąd, tylko dla jednej (pomysł: Drip).
+- **Szkatułka Łowcy Demonów i Piekielna Szkatułka.** Ich kupno nadal kosztuje reputację, ale nie odbierze Ci już rangi. Jeśli masz za mało punktów, sklep nie sprzeda szkatułki i pokaże, ile potrzebujesz (zasady: Drip).
+- **Metiny na Wyspach Przylądka.** Nowy drop, żywioły i czasy powrotu, a Metiny z Zaczarowanego Lasu znów przyzywają potwory (zasady i poprawki: NerrVoVy).
+- **Uwaga: cyjanitowe zbroje.** Ich bonusy rosną teraz z każdym ulepszeniem. Zbroja +9 daje tyle samo co wcześniej, a zbroje od +0 do +8 są słabsze, także te, które już masz. Zbroje i bronie cyjanitowe mają wspólne wymagania: od 110 poziomu na +0 do 115 na +9. Broń, do której zabraknie Ci poziomu, trafi do ekwipunku (zasady: NerrVoVy).
+- **Kuźnie Kima i Hwana** działają od 95 poziomu, a okno mówi, od kiedy założysz gotową rzecz (zasady: NerrVoVy).
+- **Pierścień Doświadczenia (1 godz.)** zdobyty z potworów i Metinów można wystawić w swoim sklepie.
+- **Ukrywanie kostiumów.** Osobno ukryjesz strój, fryzurę, skórkę broni i szarfę, a bonusy zostaną. Wystarczy kliknąć znaczek w rogu pola w oknie kostiumów (pomysł: holdt15 i NerrVoVy, ikonki: owsap).
+- **Boty znów łowią ryby.** Zdążą wymienić ulepszacze na materiały i nie marnują Karty Wędkarskiej (zgłoszenie: Pilav).
+- **Lepszy sprzęt botów.** Od 80 poziomu część z nich robi go u Seon-Pyeonga, a droższe rzeczy boty ulepszają u kowali gildii (zasady: NerrVoVy).
+- **Rozsądniejsze zakupy.** Bot kupuje dla zachcianki tylko to, co sam założy teraz albo wkrótce, a biżuterię dopiero wtedy, gdy jest wyraźnie lepsza. Cena u handlarza ogranicza ceny botów tylko wtedy, gdy ten handlarz naprawdę stoi w wiosce (zasady: Kary).
+- **Porządek w torbach botów.** Zbędne zioła i karma dla konia trafiają na lady albo do handlarza, a niesprzedane Księgi Zapomnienia szybciej wracają z lady (zasady: Kary).
+- **Boty nie stają na sobie** po teleporcie do wioski (pomysł: NerrVoVy).
+- **Towarzysz.** Gdy gra bez Ciebie, po wizycie w mieście wraca na drugie piętro Groty Wygnańców, jeśli dobrze mu tam szło (zgłoszenie: Massa Magic). Nie wsiada też na konia i nie zsiada z niego co chwilę.
+- **Zatrzymane boty.** Gdy zakładasz świat bez wpuszczania botów, żaden nie wejdzie sam, także z włączoną rotacją (zgłoszenie: holdt15).
+- **Panel.** Kliknięcie nicku na liście postaci znów otwiera jej ustawienia. W konfiguratorze dropu widać, co dodaliśmy od siebie (pomysł: Drip). Możesz też wyłączyć dokładanie czterech gotowych postaci GM na konto administratora, więc usunięte już nie wrócą (pomysł: gus).
+- **Za dużo botów?** Panel i launcher powiedzą, gdy komputer nie nadąża, i podadzą liczbę botów, z którą sobie poradzi.
+- **Komputer nie zaśnie,** gdy serwer działa. Opcję wyłączysz w Narzędziach launchera.
+
+Klient 2.0.181, plik gry bez zmian (EXE 39).
+
 ## 2.2.180 (2026-12-28)
 
 - **Prawdziwe dni.** Boty mogą teraz przychodzić i wychodzić jak prawdziwi gracze: inaczej w dzień roboczy, inaczej w piątek, sobotę i niedzielę. Sam ustawiasz, ile botów zostaje na noc, i co noc są to te same boty. Włączysz to w panelu, w „Zachowaniu botów”, na karcie „Rotacja botów”; przed zapisem zobaczysz, ile botów będzie w grze o każdej godzinie. Domyślnie nic się nie zmienia (pomysł i liczby: holdt15).

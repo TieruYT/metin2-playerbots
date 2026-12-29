@@ -151,6 +151,7 @@ Wenn du Rechteinhaber bist (Ymir Interactive, Webzen, Gameforge, der Autor eines
 - **Gibon**: die Vorschau auf den Inhalt von Truhen und den Drop von Monstern.
 - **Kiciamol**: das Leben des Ziels auf der Leiste (auch das eines Spielers im Kampf), das GM-Panel unter F9, das Wiki im Spiel mit Anleitungen, das Glücksrad, die Sechseckigen Truhen, Combo bis 30 Punkte und das Schlangenfeld.
 - **NerrVoVy**: der Seuchen-Dungeon, die Schmiede des Jägers, das Quest-Fenster im GF-Stil, die Blitzauktionen im ItemShop, die Bonusvorschau des Ziels und die Reichsflaggen im Chat.
+- **owsap**: das Vorbild für das Verbergen von Kostümen und seine Markierungen im Kostümfenster; **holdt15**: die Idee, die Schärpe zu verbergen.
 - **Said (saido_0)**: die türkische Übersetzung und der Pfad des Kräuterkundigen.
 - **blasty**: der Bonus-Umschalter.
 - **Piciu713**: die Verbesserungschance im Fenster des Schmieds.

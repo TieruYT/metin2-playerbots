@@ -151,6 +151,7 @@ Hvis du er rettighedshaver (Ymir Interactive, Webzen, Gameforge, forfatteren af 
 - **Gibon**: forhåndsvisninger af, hvad en kiste indeholder, og hvad et monster dropper.
 - **Kiciamol**: målets liv på dets bjælke (også en spillers i kamp), F9-GM-panelet, Wikien i spillet med guides, Lykkehjulet, de Sekskantede kister, Combo op til 30 point og Slangemarken.
 - **NerrVoVy**: Pest-dungeonen, Jægerens Smedje, questvinduet i GF-stil, ItemShoppens lynauktioner, forhåndsvisningen af målets bonusser og kongerigeflagene i chatten.
+- **owsap**: forbilledet for at skjule kostumer og dets mærker i kostumevinduet; **holdt15**: idéen om at skjule skærfet.
 - **Said (saido_0)**: den tyrkiske oversættelse og Urtekyndiges Vej.
 - **blasty**: bonusskifteren.
 - **Piciu713**: opgraderingschancen i Smedens vindue.

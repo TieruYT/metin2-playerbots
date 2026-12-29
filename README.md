@@ -149,6 +149,7 @@ Jeśli jesteś właścicielem praw (Ymir Interactive, Webzen, Gameforge, autor p
 - **Gibon**: podgląd zawartości skrzyń i dropu potworów.
 - **Kiciamol**: życie celu na pasku (także gracza w walce), panel GM pod F9, Wiki w grze z poradnikami, Koło Fortuny, Heksagonalne Skrzynie, Sztuka Combo do 30 punktów i Wężowe Pole.
 - **NerrVoVy**: Loch Zarazy, Kuźnia Łowcy, okno misji w stylu GF, aukcje błyskawiczne w ItemShopie, podgląd bonusów celu i flagi królestw na czacie.
+- **owsap**: wzór ukrywania kostiumów i jego znaczniki w oknie kostiumów; **holdt15**: pomysł ukrywania szarfy.
 - **Said (saido_0)**: tłumaczenie na turecki i Ścieżka Zielarza.
 - **blasty**: przełącznik bonusów.
 - **Piciu713**: szansa ulepszenia w oknie Kowala.

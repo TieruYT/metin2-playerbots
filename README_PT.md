@@ -151,6 +151,7 @@ Se és titular de direitos (Ymir Interactive, Webzen, Gameforge, o autor de um p
 - **Gibon**: a pré-visualização do conteúdo dos baús e do drop dos monstros.
 - **Kiciamol**: a vida do alvo na barra (também a de um jogador em combate), o painel de GM no F9, a Wiki no jogo com guias, a Roda da Sorte, os Baús Hexagonais, o Combo até 30 pontos e o Campo das Serpentes.
 - **NerrVoVy**: a Masmorra da Peste, a Forja do Caçador, a janela de missões ao estilo GF, os leilões relâmpago da ItemShop, a pré-visualização dos bónus do alvo e as bandeiras dos reinos no chat.
+- **owsap**: o modelo para esconder os trajes e as suas marcas na janela de trajes; **holdt15**: a ideia de esconder a faixa.
 - **Said (saido_0)**: a tradução turca e o Caminho do Herbalista.
 - **blasty**: o alternador de bónus.
 - **Piciu713**: a probabilidade de melhoria na janela do Ferreiro.
