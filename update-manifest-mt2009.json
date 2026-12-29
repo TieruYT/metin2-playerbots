@@ -1,24 +1,24 @@
 {
   "schema": 1,
   "channel": "stable",
-  "statusMessage": "2.2.180 / klient 2.0.180 • Boty żyją jak prawdziwi gracze, nowe misje Strażników Pieczęci w Wieży Demonów, zamykanie map w panelu. Zaktualizuj najpierw serwer, potem klienta.",
+  "statusMessage": "2.2.181 / klient 2.0.181 • Duplikat Rozpruwacza, prywatna Wieża Demonów dla grupy, powrót do lochu po rozłączeniu, ukrywanie kostiumów, boty znów łowią. Zbroje cyjanitowe od +0 do +8 są słabsze. Zaktualizuj najpierw serwer, potem klienta.",
   "server": {
-    "version": "2.2.180",
-    "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.180/metin2-server-protected-migration-2.2.180.zip",
-    "sha256": "11A2F8A8C8DB69B47D14F383C9AF622E1EFD237946AF2027678C3B325C2A8E0D",
-    "size": 202768370
+    "version": "2.2.181",
+    "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.181/metin2-server-protected-migration-2.2.181.zip",
+    "sha256": "79629ECA07978C898D7290CAB81A2B5ABB4F354B058BB3863CF49AD9E5E76CA0",
+    "size": 202899821
   },
   "serverProtected": {
-    "version": "2.2.180",
-    "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.180/metin2-server-protected-update-2.2.180.zip",
-    "sha256": "DA6A1E21FCA3063CBE46A0088A90C4B0CB996AD554814F35896F41248A369592",
-    "size": 192811890
+    "version": "2.2.181",
+    "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.181/metin2-server-protected-update-2.2.181.zip",
+    "sha256": "6BEFF017BC6FBD8430FE0C682054739A9B706BB7A02BB1FD0CC024D20186330B",
+    "size": 192943341
   },
   "serverNative": {
-    "version": "2.2.180",
-    "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.180/metin2-server-native-2.2.180.zip",
-    "sha256": "03AE418F6E74317C2A391E499D5B499BF3AD9E1297E24CB76D41707DADBFB72F",
-    "size": 63812037
+    "version": "2.2.181",
+    "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.181/metin2-server-native-2.2.181.zip",
+    "sha256": "BDAE385514F3FCE4E78B8B2463950432FBC94CF045E38F2525D92763E3C4EC50",
+    "size": 63852905
   },
   "protectedFrom": "2.2.39",
   "support": {
@@ -27,10 +27,10 @@
     "reportUrl": "https://script.google.com/macros/s/AKfycbweM8tWcvm59Va8BJxnS1z0o9L2GgtL0NXj6Yu_olAvJ7sPjnpckyGY6JB5fXH3lJYisA/exec?k=m2-7f3k9q"
   },
   "client": {
-    "version": "2.0.180",
-    "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.180/metin2-client-update-2.0.180.zip",
-    "sha256": "35774F498413F3DF4A8FBD2D6E4D0BBE939B588CD7DF9C29CA1CCBDB1E5A9424",
-    "size": 704869728,
+    "version": "2.0.181",
+    "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.181/metin2-client-update-2.0.181.zip",
+    "sha256": "7B4C5E52C2D6769B6CA37A0C7C794325623BB9DF9F000C136E1DD18A65B80FD1",
+    "size": 704883138,
     "requiresClientExe": true,
     "architecture": "x64",
     "nativeRuntime": [
@@ -116,7 +116,7 @@
       }
     ],
     "supplement": {
-      "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.180/metin2-client-update-2.0.180-supplement.zip",
+      "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.181/metin2-client-update-2.0.181-supplement.zip",
       "sha256": "325F053D8BECF30070E4D1BEBD161408A7770E7B1E11D1CFBE008F315CB13D51",
       "size": 4060,
       "files": [
@@ -200,6 +200,6 @@
     ],
     "build": 39
   },
-  "statusMessageEn": "2.2.180 / client 2.0.180 • Bots live like real players, new Seal Guardians missions in the Demon Tower, closing maps in the panel. Update the server first, then the client.",
-  "publishedAt": "2026-12-28T00:54:06Z"
+  "statusMessageEn": "2.2.181 / client 2.0.181 • Reaper's Duplicate, a private Demon Tower for groups, return to a dungeon after a disconnect, hiding costumes, bots fish again. Kyanite armour from +0 to +8 is weaker. Update the server first, then the client.",
+  "publishedAt": "2026-12-29T23:29:53Z"
 }
