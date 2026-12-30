@@ -17,6 +17,36 @@ every version here.
 
 ---
 
+## 2.2.183 (2026-12-30)
+
+- **Boty w Grocie Wygnańców.** Wcześniej bot wchodził tam sam i często ginął. Teraz boty od 80 poziomu zbierają się po trzy do pięciu, najchętniej z Szamanem, zajmują jedną salę i walczą w niej razem (zasady: NerrVoVy).
+- **Zbierz boty do własnej grupy.** Napisz na Wołaj na przykład „Zbieram PT do AV1, 80+”. Chętne boty odpiszą Ci na priv, kim są i co mają. Zaproś je, a same dojdą do Groty (pomysł: NerrVoVy).
+- **Ranny bot w Twojej drużynie.** Wcześniej uciekał w lochu przed siebie, często prosto w kolejne potwory. Teraz wraca do Ciebie (zasady: NerrVoVy).
+- **Szlachetny Egzekutor.** Nowy miniboss w Dolinie Orków, z własną świtą. Daje tę samą skrzynię co Gromogrzmot, trochę częściej Zwój Błogosławieństwa i do tego Pozwolenie na Zaczarowanie (pomysł: Drip).
+- **Nagrody z wypraw na Wyspach.** Wcześniej skrzynie i yang trafiały do jednej osoby, a kto się rozłączył, tracił wszystko. Teraz każdy, kto walczył, dostaje własne Medale Żywiołu i skrzynie, a obecni dzielą yang po równo i losują resztę łupu. Po rozłączeniu masz 5 minut zapasu: Medale i skrzynie i tak dostaniesz (zasady: NerrVoVy).
+- **Wejście na wyprawę.** Jeśli ktoś z grupy stoi za daleko, gra pokaże jego nick, a nikt nie wejdzie i nikt nie zapłaci. Wcześniej grupa ruszała bez niego (zasady: NerrVoVy).
+- **Uwaga: zwoje żywiołu na Wyspach.** Ulepszenie i Zaklinanie Żywiołu wypadają z Metinów znacznie rzadziej, a u Konfucjusza kosztują więcej Odłamków. To, co już masz, zostaje (zasady: NerrVoVy).
+- **Wiki: „Do czego służy”.** Nie musisz już zgadywać, czy materiał się przyda. Jego strona pokazuje, co się nim ulepsza i co się z niego robi (pomysł: Charles).
+- **Księga receptur.** Jednym kliknięciem przy ekwipunku zobaczysz, które receptury zielarskie już czytałeś i ile brakuje do następnych (pomysł: Derpsonkowy95, blipu i Drip).
+- **Szukanie w magazynie.** W Magazynie Kolekcjonera i magazynie Towarzysza wpisz nazwę, a zostanie tylko to, czego szukasz (pomysł: Charlie i Drip).
+- **Opisy przedmiotów** mówią wprost, czego nie można zrobić: wymienić, wystawić, sprzedać handlarzowi albo wyrzucić. W ItemShopie zobaczysz to przed zakupem (pomysł: MrKarpiuk). Poprawiliśmy też opisy, które podawały zły bonus albo myliły, czy rzeczą można handlować.
+- **Znak „?” przy skrzyniach.** Zawartość Szkatułki Łowcy Demonów, Piekielnej Szkatułki, Skrzyni Burzy Pustynnej i Skrzyni Świąt sprawdzisz teraz także w ekwipunku (zgłoszenie: Drip).
+- **Tańszy Pentagram** u Strażnika Wieży: kosztuje mniej reputacji i mniej materiałów niż dotąd (zasady: Drip).
+- **Towarzysz nie wyprzedzi Twojego poziomu,** jeśli włączysz to w jego opcjach. Poczeka tuż przed awansem, aż sam awansujesz. Domyślnie wyłączone (pomysł: Mortalis).
+- **Towarzysz grający bez Ciebie** wraca sam, jeśli wylogował go chwilowy problem z zapisem. Wcześniej zostawał poza grą.
+- **Bez zbędnych przycisków.** Gdy świat ma wyłączonego Towarzysza, Autołowy albo Switchbota, ich przyciski znikają z ekranu. Wcześniej zostawały i nic nie robiły (pomysł: Drip).
+- **Nowe ustawienia w panelu:** boty bez VIP-a, podstawowa szybkość ruchu, przerwa Zwoju miejsca (pomysł: gluttony i Rinsyi) i wyłącznik BonusSwitchera. Dopóki ich nie zmienisz, wszystko działa jak dotąd.
+- **Działki gildii.** Kupno jednej działki odbierało innym mistrzom w wiosce przycisk budowy. Już nie odbiera.
+- **Zakupy i sprzęt botów.** Bot kupuje sprzęt dopiero wtedy, gdy jest wyraźnie lepszy, a zmianki na broń z 30 poziomu odkłada, zamiast zużywać po jednej. Dzięki temu szybciej dochodzi do dobrej broni (zasady: Kary).
+- **Tańsze ulepszacze.** Czternaście materiałów kupisz u botów taniej niż dotąd. W młodym świecie część z nich trzyma dawną cenę (zasady: Kary).
+- **Mikstury i mana botów.** Boty sprzedają sobie i Tobie mikstury, odpoczywają po walce, w której skończyła im się mana, i nie marnują umiejętności na słabe potwory (zasady: Kary).
+- **Zielarstwo.** Beżowy Sok, Woda i Rosa powstają po kilka sztuk, jak pozostałe kolory, a Karmazynowa i Szara Mikstura potrzebują mniej pustych butelek. Boty warzą to, czego naprawdę brakuje na rynku (zasady: Kary).
+- **Łowienie botów.** Boty liczą, czy materiały na Kartę Wędkarską taniej zrobić, czy kupić gotowe, więc rzadziej przepłacają (zasady: Kary).
+- **Wieczorna rotacja botów.** W małym świecie boty zostawały za długo, gdy plan przewidywał ich mniej. Teraz wychodzą na czas, a przed wyjściem kończą walkę (zgłoszenie: holdt15).
+- **Launcher.** GRAJ znajdzie serwer z innego folderu, który zajmuje te same porty, i po pytaniu go zatrzyma (zgłoszenie: Drip). Nie czeka też bez końca na zawieszonego Dockera, a gdy komputer nie może go uruchomić, proponuje grę bez Dockera.
+
+Klient 2.0.183, plik gry bez zmian (EXE 39).
+
 ## 2.2.181 (2026-12-30)
 
 - **Duplikat Rozpruwacza.** Nowy przedmiot u Strażnika Wieży. Użyty na ostatnim piętrze Wieży Demonów daje szansę, że po Umarłym Rozpruwaczu pojawi się drugi, taki sam (pomysł: Drip).
