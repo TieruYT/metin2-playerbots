@@ -1,24 +1,24 @@
 {
   "schema": 1,
   "channel": "stable",
-  "statusMessage": "2.2.181 / klient 2.0.181 • Duplikat Rozpruwacza, prywatna Wieża Demonów dla grupy, powrót do lochu po rozłączeniu, ukrywanie kostiumów, boty znów łowią. Zbroje cyjanitowe od +0 do +8 są słabsze. Zaktualizuj najpierw serwer, potem klienta.",
+  "statusMessage": "2.2.183 / klient 2.0.183 • Boty w Grocie Wygnańców, także z Tobą jako liderem, Szlachetny Egzekutor, nagrody z wypraw dla każdego. Zwoje żywiołu na Wyspach wypadają rzadziej. Zaktualizuj najpierw serwer, potem klienta.",
   "server": {
-    "version": "2.2.181",
-    "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.181/metin2-server-protected-migration-2.2.181.zip",
-    "sha256": "79629ECA07978C898D7290CAB81A2B5ABB4F354B058BB3863CF49AD9E5E76CA0",
-    "size": 202899821
+    "version": "2.2.183",
+    "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.183/metin2-server-protected-migration-2.2.183.zip",
+    "sha256": "8525DD6C34DEC7C5A9396B0E717FE1D7C041C8966629BB6DB67899F56C6E6E3B",
+    "size": 203155972
   },
   "serverProtected": {
-    "version": "2.2.181",
-    "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.181/metin2-server-protected-update-2.2.181.zip",
-    "sha256": "6BEFF017BC6FBD8430FE0C682054739A9B706BB7A02BB1FD0CC024D20186330B",
-    "size": 192943341
+    "version": "2.2.183",
+    "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.183/metin2-server-protected-update-2.2.183.zip",
+    "sha256": "488B49618B1B459B478AC1131AB1E91BB14B62C2B4A198262EE4B63D59912AC5",
+    "size": 193199492
   },
   "serverNative": {
-    "version": "2.2.181",
-    "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.181/metin2-server-native-2.2.181.zip",
-    "sha256": "BDAE385514F3FCE4E78B8B2463950432FBC94CF045E38F2525D92763E3C4EC50",
-    "size": 63852905
+    "version": "2.2.183",
+    "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.183/metin2-server-native-2.2.183.zip",
+    "sha256": "3F6AB62054EB13AF5CE7D118EF62F9822639731FFBBFEC0990CCBA45D1773C58",
+    "size": 63989573
   },
   "protectedFrom": "2.2.39",
   "support": {
@@ -27,10 +27,10 @@
     "reportUrl": "https://script.google.com/macros/s/AKfycbweM8tWcvm59Va8BJxnS1z0o9L2GgtL0NXj6Yu_olAvJ7sPjnpckyGY6JB5fXH3lJYisA/exec?k=m2-7f3k9q"
   },
   "client": {
-    "version": "2.0.181",
-    "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.181/metin2-client-update-2.0.181.zip",
-    "sha256": "7B4C5E52C2D6769B6CA37A0C7C794325623BB9DF9F000C136E1DD18A65B80FD1",
-    "size": 704883138,
+    "version": "2.0.183",
+    "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.183/metin2-client-update-2.0.183.zip",
+    "sha256": "5CD0C9296BA55185DA0021E66A3F864EADAAFF66F0FD82307E00912F40A400A0",
+    "size": 762328850,
     "requiresClientExe": true,
     "architecture": "x64",
     "nativeRuntime": [
@@ -116,7 +116,7 @@
       }
     ],
     "supplement": {
-      "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.181/metin2-client-update-2.0.181-supplement.zip",
+      "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.183/metin2-client-update-2.0.183-supplement.zip",
       "sha256": "325F053D8BECF30070E4D1BEBD161408A7770E7B1E11D1CFBE008F315CB13D51",
       "size": 4060,
       "files": [
@@ -200,6 +200,6 @@
     ],
     "build": 39
   },
-  "statusMessageEn": "2.2.181 / client 2.0.181 • Reaper's Duplicate, a private Demon Tower for groups, return to a dungeon after a disconnect, hiding costumes, bots fish again. Kyanite armour from +0 to +8 is weaker. Update the server first, then the client.",
-  "publishedAt": "2026-12-29T23:29:53Z"
+  "statusMessageEn": "2.2.183 / client 2.0.183 • Bots in the Grotto of Exile, also with you as the leader, the Noble Executioner, expedition rewards for everyone. Element scrolls drop less often on the Islands. Update the server first, then the client.",
+  "publishedAt": "2026-12-30T21:16:12Z"
 }
