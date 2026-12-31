@@ -21,7 +21,7 @@ De gameclient is beschikbaar in dertien talen, waaronder het Nederlands: de Nede
 ## 📥 Zo speel je
 
 1. Download het **volledige pakket** (server en client in één archief) van de Discord-server van het project: [discord.gg/DyCxXdZtnV](https://discord.gg/DyCxXdZtnV).
-2. Installeer Docker Desktop en wacht tot het "Engine running" laat zien. Sinds versie 2.2.175 draait de server ook zonder Docker (proefversie): je kunt deze stap overslaan en vóór het installeren in de launcher **Instellingen -> HOE DE SERVER DRAAIT -> Zonder Docker (proefversie)** kiezen.
+2. Installeer Docker Desktop en wacht tot het "Engine running" laat zien. Sinds versie 2.2.175 draait de server ook zonder Docker: je kunt deze stap overslaan en vóór het installeren in de launcher **Instellingen -> HOE DE SERVER DRAAIT -> Zonder Docker** kiezen. Dit is de aanbevolen keuze voor nieuwe spelers op Windows 10/11 64-bit; alleen de voorvertoning voor gasten ontbreekt daar nog.
 3. Pak het pakket uit in een gewone map, bijv. `C:\Games\Metin2 Singleplayer` (niet op het Bureaublad of in Documenten die door OneDrive worden gesynchroniseerd), en start `Serwer\Metin2-Launcher-GUI.bat`.
 4. Als de launcher een update aanbiedt, kies dan **Update everything** (alles bijwerken): het volledige pakket is ouder dan de nieuwste release.
 5. Klik op **1. INSTALL / PREPARE** (installeren / voorbereiden) en daarna op **2. PLAY** (spelen). Bij de eerste start wordt de server in Docker opgebouwd uit kant-en-klare bestanden, wat een paar minuten duurt; latere starts duren maar even.

@@ -21,7 +21,7 @@
 ## 📥 플레이 방법
 
 1. 프로젝트의 Discord 서버에서 **전체 패키지**(서버와 클라이언트가 하나의 압축 파일에 포함)를 다운로드하세요: [discord.gg/DyCxXdZtnV](https://discord.gg/DyCxXdZtnV).
-2. Docker Desktop을 설치하고 "Engine running"이 표시될 때까지 기다리세요. 버전 2.2.175부터 서버는 Docker 없이도 실행됩니다(시험 버전). 이 단계를 건너뛰고, 설치하기 전에 런처에서 **Settings -> HOW THE SERVER RUNS -> Without Docker (trial version)** 를 선택하면 됩니다.
+2. Docker Desktop을 설치하고 "Engine running"이 표시될 때까지 기다리세요. 버전 2.2.175부터 서버는 Docker 없이도 실행됩니다. 이 단계를 건너뛰고, 설치하기 전에 런처에서 **Settings -> HOW THE SERVER RUNS -> Without Docker** 를 선택하면 됩니다. Windows 10/11 64비트를 쓰는 새 플레이어에게 권장하는 방법이며, 아직 손님용 미리보기만 없습니다.
 3. 패키지를 일반 폴더에 압축 해제하세요. 예: `C:\Games\Metin2 Singleplayer` (OneDrive가 동기화하는 바탕 화면이나 문서 폴더는 피하세요). 그런 다음 `Serwer\Metin2-Launcher-GUI.bat`을 실행하세요.
 4. 런처가 업데이트를 제안하면 **Update everything**(모두 업데이트)을 선택하세요. 전체 패키지는 최신 릴리스보다 오래되었기 때문입니다.
 5. **1. INSTALL / PREPARE**(설치 / 준비)를 누른 다음 **2. PLAY**(플레이)를 누르세요. 첫 실행 시 준비된 파일로 Docker 안에 서버를 구성하므로 몇 분 걸리고, 이후에는 금방 시작됩니다.

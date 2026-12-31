@@ -1,24 +1,24 @@
 {
   "schema": 1,
   "channel": "stable",
-  "statusMessage": "2.2.183 / klient 2.0.183 • Boty w Grocie Wygnańców, także z Tobą jako liderem, Szlachetny Egzekutor, nagrody z wypraw dla każdego. Zwoje żywiołu na Wyspach wypadają rzadziej. Zaktualizuj najpierw serwer, potem klienta.",
+  "statusMessage": "2.2.184 / klient 2.0.184 • Smoczy Żar na Wyspach Przylądka, boty nie odciągają już bossów, Dane celu z Twoimi bonusami, tańsze ulepszacze. Zamknij grę, zaktualizuj serwer, potem klienta wraz z plikiem gry (EXE 40).",
   "server": {
-    "version": "2.2.183",
-    "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.183/metin2-server-protected-migration-2.2.183.zip",
-    "sha256": "8525DD6C34DEC7C5A9396B0E717FE1D7C041C8966629BB6DB67899F56C6E6E3B",
-    "size": 203155972
+    "version": "2.2.184",
+    "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.184/metin2-server-protected-migration-2.2.184.zip",
+    "sha256": "A29B9D16C354B1BA3238FED06AC3F2D5759D84CB764B64B76A1F62701FEB9506",
+    "size": 203224842
   },
   "serverProtected": {
-    "version": "2.2.183",
-    "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.183/metin2-server-protected-update-2.2.183.zip",
-    "sha256": "488B49618B1B459B478AC1131AB1E91BB14B62C2B4A198262EE4B63D59912AC5",
-    "size": 193199492
+    "version": "2.2.184",
+    "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.184/metin2-server-protected-update-2.2.184.zip",
+    "sha256": "004F7922C37148F46F4E956987457A6FBD38584FB8924A8393EA0FEFA072BDFA",
+    "size": 193268362
   },
   "serverNative": {
-    "version": "2.2.183",
-    "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.183/metin2-server-native-2.2.183.zip",
-    "sha256": "3F6AB62054EB13AF5CE7D118EF62F9822639731FFBBFEC0990CCBA45D1773C58",
-    "size": 63989573
+    "version": "2.2.184",
+    "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.184/metin2-server-native-2.2.184.zip",
+    "sha256": "2A05E99E5AA52444804EF9EFD29B84243316D975A8549546CFC933D595AA8573",
+    "size": 64025812
   },
   "protectedFrom": "2.2.39",
   "support": {
@@ -27,10 +27,10 @@
     "reportUrl": "https://script.google.com/macros/s/AKfycbweM8tWcvm59Va8BJxnS1z0o9L2GgtL0NXj6Yu_olAvJ7sPjnpckyGY6JB5fXH3lJYisA/exec?k=m2-7f3k9q"
   },
   "client": {
-    "version": "2.0.183",
-    "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.183/metin2-client-update-2.0.183.zip",
-    "sha256": "5CD0C9296BA55185DA0021E66A3F864EADAAFF66F0FD82307E00912F40A400A0",
-    "size": 762328850,
+    "version": "2.0.184",
+    "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.184/metin2-client-update-2.0.184.zip",
+    "sha256": "B304E2260FC2627DEC2B660B0C1C56E9190F5F1BEA9DB40D6CCD3D8B18964C79",
+    "size": 774878098,
     "requiresClientExe": true,
     "architecture": "x64",
     "nativeRuntime": [
@@ -116,7 +116,7 @@
       }
     ],
     "supplement": {
-      "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.183/metin2-client-update-2.0.183-supplement.zip",
+      "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.184/metin2-client-update-2.0.184-supplement.zip",
       "sha256": "325F053D8BECF30070E4D1BEBD161408A7770E7B1E11D1CFBE008F315CB13D51",
       "size": 4060,
       "files": [
@@ -127,9 +127,9 @@
     }
   },
   "clientExe": {
-    "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.175/metin2client.exe",
-    "sha256": "F4C800BBC6EF713D55B131D31F724E66D32DAF60A5E3A930795EC85A8FF7422E",
-    "size": 11122176,
+    "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.184/metin2client.exe",
+    "sha256": "C1B5F5C3F260B09F2C4D4DDCBE483BDCEA2FB94945879156086AE709AFB85BD5",
+    "size": 11134976,
     "replaces": [
       "8263F81BFACDFA4A664C1F2A8CE846AEE14F19E584DB40A43F3184FEF1A59531",
       "752623560AB54E2F3F84FF9ADB8961D73E2E289634075118D3FBEA984CFCEFB1",
@@ -196,10 +196,11 @@
       "DC4E2C96BBBAB8EF68295228405CBC7F16CD5F28903CA37B9135A0E3B39D65F6",
       "0505AA6BF0CDAE2A81507379C1B9A2B461F69B0729C1900D9D28157E4CF68661",
       "F09CFC55FEEB9E7AB277D5AE8FB35068571E96238173D9D93BA8B8EAE4A3B217",
-      "8544FEE95B61919ED9BFEB3A94CECB6BEDDEAF0255DC4D2414492697C2B14D7D"
+      "8544FEE95B61919ED9BFEB3A94CECB6BEDDEAF0255DC4D2414492697C2B14D7D",
+      "F4C800BBC6EF713D55B131D31F724E66D32DAF60A5E3A930795EC85A8FF7422E"
     ],
-    "build": 39
+    "build": 40
   },
-  "statusMessageEn": "2.2.183 / client 2.0.183 • Bots in the Grotto of Exile, also with you as the leader, the Noble Executioner, expedition rewards for everyone. Element scrolls drop less often on the Islands. Update the server first, then the client.",
-  "publishedAt": "2026-12-30T21:16:12Z"
+  "statusMessageEn": "2.2.184 / client 2.0.184 • The Dragon Ember on the Cape Islands, bots no longer drag bosses away, Target details with your bonuses, cheaper materials. Close the game, update the server, then the client with the game file (EXE 40).",
+  "publishedAt": "2026-12-31T13:05:05Z"
 }

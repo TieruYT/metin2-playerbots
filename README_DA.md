@@ -21,7 +21,7 @@ Spilklienten findes på tretten sprog, også dansk: den danske version af spille
 ## 📥 Sådan spiller du
 
 1. Hent den **fulde pakke** (server og klient i ét arkiv) fra projektets Discord-server: [discord.gg/DyCxXdZtnV](https://discord.gg/DyCxXdZtnV).
-2. Installér Docker Desktop, og vent, til den viser "Engine running". Siden version 2.2.175 kører serveren også uden Docker (prøveversion): du kan springe dette trin over og før installationen vælge **Indstillinger -> SÅDAN KØRER SERVEREN -> Uden Docker (prøveversion)** i launcheren.
+2. Installér Docker Desktop, og vent, til den viser "Engine running". Siden version 2.2.175 kører serveren også uden Docker: du kan springe dette trin over og før installationen vælge **Indstillinger -> SÅDAN KØRER SERVEREN -> Uden Docker** i launcheren. Det er det anbefalede valg for nye spillere på Windows 10/11 64-bit; kun forhåndsvisningen for gæster mangler der endnu.
 3. Pak pakken ud i en almindelig mappe, f.eks. `C:\Games\Metin2 Singleplayer` (ikke på Skrivebordet eller i Dokumenter, der synkroniseres af OneDrive), og kør `Serwer\Metin2-Launcher-GUI.bat`.
 4. Når launcheren tilbyder en opdatering, så vælg **Update everything** (opdatér alt): den fulde pakke er ældre end den nyeste udgivelse.
 5. Klik på **1. INSTALL / PREPARE** (installér / forbered) og derefter på **2. PLAY** (spil). Første start samler serveren i Docker af færdige filer og tager et par minutter; de senere starter tager kun et øjeblik.

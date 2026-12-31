@@ -21,7 +21,7 @@ Botlar harici programlar değildir. Sunucu motorunun içinde yapay zekâ tarafı
 ## 📥 Nasıl oynanır
 
 1. **Tam paketi** (sunucu ve istemci tek arşivde) projenin Discord sunucusundan indir: [discord.gg/DyCxXdZtnV](https://discord.gg/DyCxXdZtnV).
-2. Docker Desktop'ı kur ve „Engine running” yazısını görene kadar bekle. 2.2.175 sürümünden beri sunucu Docker olmadan da çalışır (deneme sürümü): bu adımı atlayıp kurulumdan önce launcher'da **Ayarlar -> SUNUCUNUN ÇALIŞMA ŞEKLİ -> Docker'sız (deneme sürümü)** seçeneğini seçebilirsin.
+2. Docker Desktop'ı kur ve „Engine running” yazısını görene kadar bekle. 2.2.175 sürümünden beri sunucu Docker olmadan da çalışır: bu adımı atlayıp kurulumdan önce launcher'da **Ayarlar -> SUNUCUNUN ÇALIŞMA ŞEKLİ -> Docker'sız** seçeneğini seçebilirsin. Windows 10/11 64-bit kullanan yeni oyuncular için önerilen seçenek budur; orada yalnızca misafir önizlemesi henüz yok.
 3. Paketi sıradan bir klasöre çıkar, örneğin `C:\Oyunlar\Metin2 Singleplayer` (Masaüstüne ya da OneDrive ile eşitlenen Belgeler klasörüne değil) ve `Serwer\Metin2-Launcher-GUI.bat` dosyasını çalıştır.
 4. Launcher güncelleme önerdiğinde **Tümünü güncelle** (Lehçe arayüzde: Aktualizuj wszystko) seçeneğini seç: tam paket en yeni sürümden daha eskidir.
 5. Önce **1. KUR / HAZIRLA** (Lehçe arayüzde: 1. ZAINSTALUJ / PRZYGOTUJ), sonra **2. OYNA** (Lehçe arayüzde: 2. GRAJ) düğmesine tıkla. İlk başlatmada sunucu Docker içinde hazır dosyalardan kurulur ve birkaç dakika sürer; sonraki başlatmalar kısa sürer.

@@ -23,7 +23,7 @@ Die Bots sind keine externen Programme. Es sind vollwertige, von einer KI gesteu
 Die Namen der Schaltflächen stehen unten so, wie der Launcher sie zeigt (auf Polnisch), die deutsche Bedeutung steht in Klammern.
 
 1. Lade das **vollständige Paket** (Server und Client in einem Archiv) vom Discord-Server des Projekts herunter: [discord.gg/DyCxXdZtnV](https://discord.gg/DyCxXdZtnV).
-2. Installiere Docker Desktop und warte, bis es „Engine running“ anzeigt. Seit Version 2.2.175 läuft der Server auch ohne Docker (Testversion): Du kannst diesen Schritt auslassen und vor der Installation im Launcher **Einstellungen -> SO LÄUFT DER SERVER -> Ohne Docker (Testversion)** wählen.
+2. Installiere Docker Desktop und warte, bis es „Engine running“ anzeigt. Seit Version 2.2.175 läuft der Server auch ohne Docker: Du kannst diesen Schritt auslassen und vor der Installation im Launcher **Einstellungen -> SO LÄUFT DER SERVER -> Ohne Docker** wählen. Das ist die empfohlene Wahl für neue Spieler unter Windows 10/11 64-Bit; es fehlt dort nur noch die Gästevorschau.
 3. Entpacke das Paket in einen gewöhnlichen Ordner, z. B. `C:\Spiele\Metin2 Singleplayer` (nicht auf den Desktop und nicht in die mit OneDrive synchronisierten Dokumente), und starte `Serwer\Metin2-Launcher-GUI.bat`.
 4. Wenn der Launcher ein Update anbietet, wähle **Aktualizuj wszystko** (Alles aktualisieren): Das vollständige Paket ist älter als das neueste Release.
 5. Klicke auf **1. ZAINSTALUJ / PRZYGOTUJ** (Installieren / Vorbereiten) und danach auf **2. GRAJ** (Spielen). Beim ersten Start wird der Server in Docker aus fertigen Dateien zusammengesetzt, das dauert einige Minuten, die nächsten Starts dauern nur einen Moment.

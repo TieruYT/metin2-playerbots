@@ -23,7 +23,7 @@ Boții nu sunt programe externe. Sunt personaje cu drepturi depline, conduse de 
 Numele butoanelor sunt scrise mai jos așa cum apar în launcher (în poloneză), iar sensul lor în română este în paranteză.
 
 1. Descarcă **pachetul complet** (server și client într-o singură arhivă) de pe serverul de Discord al proiectului: [discord.gg/DyCxXdZtnV](https://discord.gg/DyCxXdZtnV).
-2. Instalează Docker Desktop și așteaptă până când afișează „Engine running”. Începând cu versiunea 2.2.175, serverul merge și fără Docker (versiune de probă): poți sări peste acest pas și, înainte de instalare, alege în launcher **Setari -> CUM RULEAZA SERVERUL -> Fara Docker (versiune de proba)**.
+2. Instalează Docker Desktop și așteaptă până când afișează „Engine running”. Începând cu versiunea 2.2.175, serverul merge și fără Docker: poți sări peste acest pas și, înainte de instalare, alege în launcher **Setari -> CUM RULEAZA SERVERUL -> Fara Docker**. Este alegerea recomandată pentru jucătorii noi pe Windows 10/11 pe 64 de biți; acolo lipsește încă doar previzualizarea pentru vizitatori.
 3. Dezarhivează pachetul într-un folder obișnuit, de exemplu `C:\Jocuri\Metin2 Singleplayer` (nu pe Desktop și nici în Documentele sincronizate cu OneDrive), și pornește `Serwer\Metin2-Launcher-GUI.bat`.
 4. Când launcherul propune o actualizare, alege **Aktualizuj wszystko** (Actualizează tot): pachetul complet este mai vechi decât cea mai nouă versiune.
 5. Apasă **1. ZAINSTALUJ / PRZYGOTUJ** (Instalează / Pregătește), apoi **2. GRAJ** (Joacă). Prima pornire asamblează serverul în Docker din fișiere gata făcute și durează câteva minute, următoarele durează o clipă.

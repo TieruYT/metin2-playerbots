@@ -21,7 +21,7 @@ Herní klient je dostupný ve třinácti jazycích, včetně češtiny: česká 
 ## 📥 Jak hrát
 
 1. Stáhni si **plný balíček** (server a klient v jednom archivu) z Discord serveru projektu: [discord.gg/DyCxXdZtnV](https://discord.gg/DyCxXdZtnV).
-2. Nainstaluj Docker Desktop a počkej, až zobrazí "Engine running". Od verze 2.2.175 server běží i bez Dockeru (zkušební verze): tento krok můžeš přeskočit a před instalací zvolit v launcheru **Nastavení -> JAK SERVER BĚŽÍ -> Bez Dockeru (zkušební verze)**.
+2. Nainstaluj Docker Desktop a počkej, až zobrazí "Engine running". Od verze 2.2.175 server běží i bez Dockeru: tento krok můžeš přeskočit a před instalací zvolit v launcheru **Nastavení -> JAK SERVER BĚŽÍ -> Bez Dockeru**. Pro nové hráče na 64bitových Windows 10/11 je to doporučená volba; chybí tam už jen náhled pro hosty.
 3. Rozbal balíček do obyčejné složky, např. `C:\Games\Metin2 Singleplayer` (ne na Plochu ani do Dokumentů synchronizovaných přes OneDrive), a spusť `Serwer\Metin2-Launcher-GUI.bat`.
 4. Když launcher nabídne aktualizaci, zvol **Update everything** (Aktualizovat vše): plný balíček je starší než nejnovější vydání.
 5. Klikni na **1. INSTALL / PREPARE** (Instalovat / připravit) a potom na **2. PLAY** (Hrát). První spuštění sestaví server v Dockeru z hotových souborů a trvá několik minut; další spuštění už jen chvilku.

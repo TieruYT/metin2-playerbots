@@ -21,7 +21,7 @@ A játékkliens tizenhárom nyelven érhető el, köztük magyarul is: a játék
 ## 📥 Hogyan játssz
 
 1. Töltsd le a **teljes csomagot** (szerver és kliens egy archívumban) a projekt Discord-szerveréről: [discord.gg/DyCxXdZtnV](https://discord.gg/DyCxXdZtnV).
-2. Telepítsd a Docker Desktopot, és várd meg, amíg megjelenik az "Engine running" felirat. A 2.2.175-ös verzió óta a szerver Docker nélkül is fut (próbaverzió): ezt a lépést kihagyhatod, és a telepítés előtt a launcherben válaszd ezt: **Beállítások -> HOGYAN FUT A SZERVER -> Docker nélkül (próbaverzió)**.
+2. Telepítsd a Docker Desktopot, és várd meg, amíg megjelenik az "Engine running" felirat. A 2.2.175-ös verzió óta a szerver Docker nélkül is fut: ezt a lépést kihagyhatod, és a telepítés előtt a launcherben válaszd ezt: **Beállítások -> HOGYAN FUT A SZERVER -> Docker nélkül**. Új játékosoknak 64 bites Windows 10/11 rendszeren ez az ajánlott választás; ott már csak a vendégek előnézete hiányzik.
 3. Csomagold ki a csomagot egy közönséges mappába, pl. `C:\Games\Metin2 Singleplayer` (ne az Asztalra vagy a OneDrive által szinkronizált Dokumentumok mappába), és indítsd el a `Serwer\Metin2-Launcher-GUI.bat` fájlt.
 4. Amikor a launcher frissítést ajánl fel, válaszd az **Update everything** (Minden frissítése) lehetőséget: a teljes csomag régebbi a legújabb kiadásnál.
 5. Kattints az **1. INSTALL / PREPARE** (Telepítés / előkészítés), majd a **2. PLAY** (Játék) gombra. Az első indításkor a szerver kész fájlokból áll össze a Dockerben, ez néhány percig tart; a későbbi indítások csak egy pillanatig.
