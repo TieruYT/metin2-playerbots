@@ -17,6 +17,32 @@ every version here.
 
 ---
 
+## 2.2.184 (2026-12-31)
+
+- **Smoczy Żar.** Nowa kuźnia na Wyspach Przylądka. Baek-Ryong na Przylądku Smoczego Ognia przekuwa najwyżej ulepszony sprzęt od Jae-Seon Kima w broń i zbroje Smoczego Żaru, dla wszystkich klas. Materiały zdobywasz na Wyspach i w tamtejszych wyprawach, a potem ulepszasz nowy sprzęt u tego samego kowala. Od +7 na kamieniach broni i zbroi pali się płomień, z każdym ulepszeniem mocniejszy, a zbroja +9 zostawia za Tobą żarzące się ślady stóp. Kuźnia działa, gdy masz włączone Wyspy; wyłączysz ją w panelu, w Dodatkach. Potrzebny jest nowy klient z nowym plikiem gry (wykonanie: NerrVoVy).
+
+- **Boty i bossy.** Wcześniej ranny bot uciekał daleko, boss szedł za nim, wracał na swoje miejsce i odzyskiwał całe życie. Teraz ranny bot odskakuje na bok, a boss zostaje tam, gdzie walczy reszta grupy. Wspólna walka z bossem nie zaczyna się już od nowa (zgłoszenie: sitophilia).
+- **Dane celu nie znikają w walce.** Okienko pod „i” na pasku celu zamykało się, gdy biłeś grupę potworów. Teraz zostaje i pokazuje potwora, którego właśnie bijesz, dopóki sam go nie zamkniesz (zgłoszenie: Charlie).
+- **Dane celu pokazują Twoje bonusy.** Wcześniej okienko mówiło tylko, jakie bonusy pasują do potwora. Teraz widzisz, ile naprawdę dają Ci w walce z nim Twoja siła i odporności, także te od zwierzaka. Włączysz je w opcjach gry jako „Dane celu” (pomysł: NerrVoVy).
+- **Zwierzak: Ochrona Żywiołów.** Chroniła tylko przed lodem, ziemią i mrokiem. Teraz działa na wszystkie sześć żywiołów, a na Wyspach Przylądka dodaje się ponad limit odporności z ekwipunku. Zwierzak, który już ją zna, dostaje to sam (pomysł i zasady: NerrVoVy).
+- **Nowy Towarzysz pyta o pierwsze umiejętności.** Wcześniej jego punkty czekały, aż sam otworzysz okno. Teraz zapyta Cię na priv, czy dać po jednym w każdą umiejętność. Odpisz „tak” albo „nie”, dalsze punkty rozdajesz Ty.
+- **Towarzysz bez umiejętności ataku** nie biega już w kółko, gdy Cię nie ma. Poluje w spokojniejszym miejscu, a po Twoim wejściu do gry mówi, czego mu brakuje.
+- **Magazyn Kolekcjonera.** Gdy wybierzesz kategorię, „Dołóż pasujące” odkłada z plecaka tylko rzeczy z tej kategorii, a reszta zostaje przy Tobie (pomysł: Charlie).
+- **Znak „?” przy skrzyniach z zadań.** Piekielna Szkatułka i Skrzynia Zarazy pokazują teraz to, co naprawdę dostaniesz za zadanie.
+- **Zamknięta Grota Wygnańców.** Po wyłączeniu Groty w panelu nadal dostawało się zadania, których bez niej nie da się zrobić. Teraz te zadania czekają, a dalsze dostajesz bez nich. Gdy Grota zostanie otwarta, wracają z zapisanym postępem i możesz je nadrobić (zgłoszenie i zasady: Drip).
+- **Klątwa Świątyni Hwang wyłączona?** Wtedy nie ma też Listów Gończych ani Nabiry, bo prowadzą do maski potrzebnej tylko przy klątwie. Zadanie w toku zaliczy się samo, a po włączeniu klątwy w panelu wszystko wraca (zasady: Kary).
+- **Komunikaty w Twoim języku.** Wykrywacz Metinów i zakładanie przedmiotu ze stosu odpisywały czasem po angielsku. Już nie.
+- **Pozwolenia na ladach.** Boty oddawały Pozwolenia na Zaczarowanie i na Wzmocnienie Przedmiotu handlarzowi za grosze. Teraz kupisz je w ich sklepach.
+- **Tańsze ulepszacze.** Kolejne materiały kupisz u botów taniej, a z nimi trochę potaniał wykuwany ekwipunek. W młodym świecie część z nich trzyma dawną cenę (zasady: Kary).
+- **Mikstury i ryby w walce.** Boty piją mikstury dobrane do swojej klasy, a w pojedynkach i wojnach gildii jedzą też ryby, które na to odkładały. Będą trudniejszym przeciwnikiem (zasady: Kary).
+- **Mniej śmieci w plecakach.** Boty nie noszą już tygodniami Listów Gończych ani mikstur, których żadna klasa nie używa. Na ladach zostaje miejsce na rzeczy, które się przydają (zasady: Kary).
+- **Medale Konne.** Boty zbierały je bez końca, nawet gdy nikt ich nie kupował. Teraz idą po nie dopiero wtedy, gdy zaczyna ich brakować na ladach (zasady: Kary).
+- **Wykrywacze Metinów botów.** Wcześniej leżały nieużywane w plecakach. Teraz bot sam poszuka kamienia na swój poziom i pójdzie go rozbić, o ile nikt inny się nim nie zajmuje (zasady: Kary).
+- **Boty po restarcie serwera.** Świat zapełnia się od razu botami, które już w nim grały, zamiast długo stać pusty.
+- **Edytor umiejętności w panelu.** Nowy efekt dodany bez czasu trwania nie działał w grze. Teraz przejmuje czas głównego efektu, a o starych wpisach panel ostrzega (zgłoszenie: Drip).
+
+Klient 2.0.184, nowy plik gry (EXE 40).
+
 ## 2.2.183 (2026-12-30)
 
 - **Boty w Grocie Wygnańców.** Wcześniej bot wchodził tam sam i często ginął. Teraz boty od 80 poziomu zbierają się po trzy do pięciu, najchętniej z Szamanem, zajmują jedną salę i walczą w niej razem (zasady: NerrVoVy).
