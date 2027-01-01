@@ -1,24 +1,24 @@
 {
   "schema": 1,
   "channel": "stable",
-  "statusMessage": "2.2.184 / klient 2.0.184 • Smoczy Żar na Wyspach Przylądka, boty nie odciągają już bossów, Dane celu z Twoimi bonusami, tańsze ulepszacze. Zamknij grę, zaktualizuj serwer, potem klienta wraz z plikiem gry (EXE 40).",
+  "statusMessage": "2.2.185 / klient 2.0.185 • Gildia górników, świat jak dawniej, więcej opcji Towarzysza, mikstury już nie przepadają przy zakupie. Zamknij grę, zaktualizuj najpierw serwer, potem klienta. Plik gry bez zmian.",
   "server": {
-    "version": "2.2.184",
-    "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.184/metin2-server-protected-migration-2.2.184.zip",
-    "sha256": "A29B9D16C354B1BA3238FED06AC3F2D5759D84CB764B64B76A1F62701FEB9506",
-    "size": 203224842
+    "version": "2.2.185",
+    "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.185/metin2-server-protected-migration-2.2.185.zip",
+    "sha256": "633EFD971BA28B708E6A11897F08A5A1D7570A10D047426C177178624524F249",
+    "size": 203744695
   },
   "serverProtected": {
-    "version": "2.2.184",
-    "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.184/metin2-server-protected-update-2.2.184.zip",
-    "sha256": "004F7922C37148F46F4E956987457A6FBD38584FB8924A8393EA0FEFA072BDFA",
-    "size": 193268362
+    "version": "2.2.185",
+    "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.185/metin2-server-protected-update-2.2.185.zip",
+    "sha256": "2AF92DA0F1EBC7E9C1E1831ACBA35D9FD12F3C39C0C08C01C5B014B236D3BD33",
+    "size": 193788215
   },
   "serverNative": {
-    "version": "2.2.184",
-    "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.184/metin2-server-native-2.2.184.zip",
-    "sha256": "2A05E99E5AA52444804EF9EFD29B84243316D975A8549546CFC933D595AA8573",
-    "size": 64025812
+    "version": "2.2.185",
+    "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.185/metin2-server-native-2.2.185.zip",
+    "sha256": "218E1BF1B343511735EA642AD02D0B11EAF81328E3A3929B239C545FB91E301D",
+    "size": 64183109
   },
   "protectedFrom": "2.2.39",
   "support": {
@@ -27,10 +27,10 @@
     "reportUrl": "https://script.google.com/macros/s/AKfycbweM8tWcvm59Va8BJxnS1z0o9L2GgtL0NXj6Yu_olAvJ7sPjnpckyGY6JB5fXH3lJYisA/exec?k=m2-7f3k9q"
   },
   "client": {
-    "version": "2.0.184",
-    "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.184/metin2-client-update-2.0.184.zip",
-    "sha256": "B304E2260FC2627DEC2B660B0C1C56E9190F5F1BEA9DB40D6CCD3D8B18964C79",
-    "size": 774878098,
+    "version": "2.0.185",
+    "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.185/metin2-client-update-2.0.185.zip",
+    "sha256": "5AD09BAF2DEEBBFB0C144D2E1125BA5EE1D1E42D3A0C406007CC451EB697466E",
+    "size": 774917196,
     "requiresClientExe": true,
     "architecture": "x64",
     "nativeRuntime": [
@@ -116,7 +116,7 @@
       }
     ],
     "supplement": {
-      "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.184/metin2-client-update-2.0.184-supplement.zip",
+      "url": "https://github.com/TieruYT/metin2-playerbots/releases/download/v2.2.185/metin2-client-update-2.0.185-supplement.zip",
       "sha256": "325F053D8BECF30070E4D1BEBD161408A7770E7B1E11D1CFBE008F315CB13D51",
       "size": 4060,
       "files": [
@@ -201,6 +201,6 @@
     ],
     "build": 40
   },
-  "statusMessageEn": "2.2.184 / client 2.0.184 • The Dragon Ember on the Cape Islands, bots no longer drag bosses away, Target details with your bonuses, cheaper materials. Close the game, update the server, then the client with the game file (EXE 40).",
-  "publishedAt": "2026-12-31T13:05:05Z"
+  "statusMessageEn": "2.2.185 / client 2.0.185 • The Miners' Guild, an oldschool world, more Companion options, potions no longer get lost when bought. Close the game, update the server first, then the client. The game file is unchanged.",
+  "publishedAt": "2027-01-01T22:03:44Z"
 }
